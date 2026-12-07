@@ -19,3 +19,6 @@
 - Roster reduced to names, rarity, faction and copies (201 unique). Stats are in git history before this commit.
 - CLAUDE.md updated for the names-only roster.
 - research/2026-12-07-youtube-pass.md: recent-video signals per owned champion, plus teams built from them.
+
+## 2026-12-07 (plan rewrite)
+- plan/team-plan.md rewritten names-only with Hydra, clan bosses and Faction Wars first; new Chimera, Hard FK/IG, arena teams; Stonebound Thisbe in Hydra Key 3; Valeria in Barbarians; Peydma + Gorlos Hellmaw for Demonspawn; Argonites dropped (no crypt in 2026).

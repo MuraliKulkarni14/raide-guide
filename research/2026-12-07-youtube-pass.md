@@ -41,3 +41,9 @@ Not on the roster, but recurring this month: Wixwell (Demon Lord), Owein (arena)
 
 ## Not checked
 The contents of any video (team lists, gear, speeds). Channel names come from search results, and "age" is YouTube's relative date as of 2026-12-07.
+
+## Second pass (Hydra, clan bosses, Faction Wars)
+- Hydra: YST "If You Have This EPIC... BUILD Her for HYDRA! | Stonebound Thisbe Guide" (3d). Most record videos rely on Titus, Trunda or Lion + Mavara (CoolKids "ALL MY HYDRA TEAMS! … Lion & Mavara Duo", 2mo); Titus, Trunda and Mavara aren't owned.
+- Demon Lord: this month's videos are Wixwell (EPYRE Cob, hours ago), double-Maneater unkillable (Zakk_OPT, 2d), and a "F2P Billion damage clan boss team without Titus" (DeadSoul, 3w; contents unread).
+- Chimera: Suiceyy "30 Mythic Materials Full Auto!? Chimera Insta-Battle Team" (2w); CoolKids "Scarecrow Makes The BEST BUDGET Titus CHIMERA & HYDRA Team" (1mo).
+- Faction Wars: King Vegeta Normal 1–21 full clears for Barbarians, Sacred Order, Dwarves, Banner Lords, Knights Revenant (1–20), Undead Hordes, Skinwalkers, Shadowkin, Orcs, Demonspawn, Lizardmen, High Elves (2d–12d). RAID News & Guides "No Argonite Faction Crypt in 2026" (3mo). Dennis Cowfish "Peydma Can Actually Do DAMAGE?! Demonspawn FWH" (2mo).
