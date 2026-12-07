@@ -96,6 +96,7 @@ MODES = {
         ("block_debuffs", 3, "Stops Provoke/Decrease ATK landing"),
         ("aura_acc", 2, "ACC targets (410 Nightmare)"),
     ]},
+    "Hydra (Nightmare)": None,  # filled below: Hydra needs with the ACC aura weighted up (410 ACC target)
     "Demon Lord (killable, Quick Battle)": {"rating": "Demon Lord", "size": 5, "needs": [
         ("decrease_def", 10, "Damage"),
         ("weaken", 9, "Damage"),
@@ -146,6 +147,13 @@ MODES = {
         ("block_debuffs", 4, "Survival"),
     ]},
 }
+MODES["Hydra (Nightmare)"] = {"rating": "Hydra", "size": 6, "needs": [
+    (r, 6 if r == "aura_acc" else w, "Nightmare heads need ~410 ACC; an ACC aura covers a big part of it" if r == "aura_acc" else why)
+    for r, w, why in MODES["Hydra"]["needs"]]}
+# Head counters a Hydra key cannot go without (HellHades head guides): each uncovered one is worth +15 on top of its
+# weight, so neither stars nor synergy can push it out of a key.
+MUST = {"Hydra": {"block_buffs", "hex", "perfect_veil", "provoke", "decrease_atk"}}
+MUST["Hydra (Nightmare)"] = MUST["Hydra"]
 ABBR = {"def": "DEF", "atk": "ATK", "acc": "ACC", "spd": "SPD", "res": "RES", "hp": "HP", "tm": "TM"}
 
 
@@ -167,6 +175,136 @@ def roles_of(kit):
     return out
 
 
+# ---------------------------------------------------------------------------------------------------------
+# Synergy (user, 2026-12-07: "consider synergies before recommending teams"). Roles say what a champion brings
+# alone; synergy says what two champions do together. Every rule reads the kit (AyumiLove tags or skill text);
+# the reason string is shown next to the team so each bonus can be checked.
+OZ = {"Dorothy Gale", "The Tin Woodman", "The Cowardly Lion", "The Scarecrow"}  # Oz Unity; Tin Woodman shares 30% damage with them
+A1_EFFECTS = {"decrease_def": "Decrease DEF", "weaken": "Weaken", "poison": "Poison", "hp_burn": "HP Burn",
+              "decrease_atk": "Decrease ATK", "decrease_spd": "Decrease SPD", "decrease_acc": "Decrease ACC",
+              "hex": "Hex", "block_buffs": "Block Buffs", "leech": "Leech", "debuff_any": "Decrease RES"}
+
+
+def a1_text(kit):
+    """The default skill: the skill text before the first skill with a cooldown or a passive."""
+    m = re.split(r"\n[^\n]*\((?:Cooldown|Passive)", kit.get("skills", ""), maxsplit=1)
+    return m[0] if m else ""
+
+
+def traits(name, kit, roles):
+    tags = " ".join(kit.get("abilities", []))
+    text = kit.get("skills", "")
+    a1 = a1_text(kit)
+    t = set()
+    if any(f"[{e}]" in a1 for e in A1_EFFECTS.values()) or "RSL_Target_Poison_2.5%" in tags:
+        t.add("a1_debuff")
+    if re.search(r"Poison_Activate|PoisonSensitivity|IncreasePoisonDuration", tags):
+        t.add("poison_amp")
+    if re.search(r"HpBurn_Activate", tags):
+        t.add("burn_amp")
+    if re.search(r"RSL_(Aoe|Target)_CounterAttack", tags):
+        t.add("gives_counter")
+    if re.search(r"AllyJoinAttack|Ally_BasicAreaAttack", tags):
+        t.add("ally_attack")
+    if re.search(r"RSL_(Aoe|Target)_(DecreaseSkillCooldown|ResetSkillCooldown)", tags):
+        t.add("cd_reset")
+    if re.search(r"RSL_(Aoe|Target)_IncreaseDebuffDuration", tags):
+        t.add("debuff_extend")
+    if re.search(r"RSL_(Aoe|Target|Random)_IncreaseBuffDuration", tags):
+        t.add("buff_extend")
+    if re.search(r"(damage|ATK)[^.]{0,60}for each debuff|for each debuff[^.]{0,80}damage", text, re.I):
+        t.add("per_debuff")
+    if roles & {"decrease_def", "weaken", "poison", "hp_burn", "hex", "block_buffs", "decrease_atk"}:
+        t.add("debuffer")
+    if roles & {"shield", "block_debuffs", "increase_atk", "increase_def", "strengthen", "perfect_veil", "ally_protection",
+                "block_damage", "unkillable"}:
+        t.add("buffer")
+    if roles & {"hex", "block_buffs", "perfect_veil", "provoke", "decrease_def", "revive", "block_damage"}:
+        t.add("key_cooldown")
+    if "hp_burn" in roles:
+        t.add("burner")
+    if "poison" in roles:
+        t.add("poisoner")
+    if re.search(r"cannot be resisted if this Champion is under a \[(?:Veil|Perfect Veil)", text):
+        t.add("needs_veil")
+    if "Fear] or [True Fear] is placed on this Champion" in text:
+        t.add("fear_lover")
+    partners = set(re.findall(r"Only available when ([\w' ]+?) is on the same team", text))
+    return t, partners
+
+
+def pair_synergy(a, b, champs, mode):
+    """Points and reasons for champions a and b in the same team (order-free)."""
+    A, B = champs[a], champs[b]
+    out = []
+    for x, y, X, Y in ((a, b, A, B), (b, a, B, A)):
+        if y in X["partners"]:
+            out.append((6, f"{x} + {y}: partner passive (only works together)"))
+        if "needs_veil" in X["traits"] and "perfect_veil" in Y["roles"]:
+            out.append((3, f"{y}'s team Veil makes {x}'s debuffs unresistable"))
+        if "poison_amp" in X["traits"] and "poisoner" in Y["traits"]:
+            out.append((4, f"{x} boosts or detonates {y}'s Poison"))
+        if "burn_amp" in X["traits"] and "burner" in Y["traits"]:
+            out.append((4, f"{x} detonates {y}'s HP Burn"))
+        if "ally_attack" in X["traits"] and "a1_debuff" in Y["traits"]:
+            out.append((3, f"{x}'s team-up attack makes {y} use a debuffing A1"))
+        if "gives_counter" in X["traits"] and "a1_debuff" in Y["traits"]:
+            out.append((2, f"{x}'s Counterattack makes {y} hit back with a debuffing A1"))
+        if "cd_reset" in X["traits"] and "key_cooldown" in Y["traits"]:
+            out.append((2, f"{x} cuts cooldowns, so {y}'s key skill comes back sooner"))
+        if "debuff_extend" in X["traits"] and "debuffer" in Y["traits"]:
+            out.append((1.5, f"{x} extends {y}'s debuffs"))
+        if "buff_extend" in X["traits"] and "buffer" in Y["traits"]:
+            out.append((1.5, f"{x} extends {y}'s buffs"))
+        if "per_debuff" in X["traits"] and "debuffer" in Y["traits"]:
+            out.append((1, f"{x} hits harder for each debuff {y} places"))
+    if a in OZ and b in OZ:
+        out.append((2, f"{a} + {b}: Oz allies (Oz Unity; Tin Woodman takes 30% of their damage)"))
+    if "burner" in A["traits"] and "burner" in B["traits"]:
+        out.append((-2, f"{a} + {b}: only one HP Burn per enemy, so the second burner is wasted"))
+    return out
+
+
+def synergy(name, team, champs, mode):
+    pts = sum(p for m in team if m != name for p, _ in pair_synergy(name, m, champs, mode))
+    if mode.startswith("Hydra") and "fear_lover" in champs[name]["traits"]:
+        pts += 2  # Torment's Fear resets this champion's cooldowns and gives an instant turn
+    return pts
+
+
+def compact(syn):
+    """'X's team-up attack makes A use…', '…makes B use…' -> 'X's team-up attack makes A, B use…'."""
+    groups = {}
+    for p, why in syn:
+        m = re.match(r"(.+?(?:'s team-up attack makes|'s Counterattack makes|cuts cooldowns, so|extends|boosts or detonates|"
+                     r"detonates|hits harder for each debuff)) (.+?)((?:'s|) (?:use a debuffing A1|hit back with a debuffing A1|"
+                     r"key skill comes back sooner|debuffs|buffs|Poison|HP Burn|places))$", why)
+        key = (m.group(1), m.group(3), p) if m else (why, "", p)
+        groups.setdefault(key, []).append(m.group(2) if m else "")
+    out = []
+    for (head, tail, p), who in sorted(groups.items(), key=lambda kv: -kv[0][2] * len(kv[1])):
+        out.append(f"{head} {', '.join(who)}{tail} ({p:+g} each)" if tail else f"{head} ({p:+g})")
+    return out
+
+
+def team_synergies(team, champs, mode):
+    out = []
+    for i, a in enumerate(team):
+        for b in team[i + 1:]:
+            out += pair_synergy(a, b, champs, mode)
+        if mode.startswith("Hydra") and "fear_lover" in champs[a]["traits"]:
+            out.append((2, f"{a}: Torment's Fear resets their cooldowns and gives an instant turn"))
+    return sorted(out, key=lambda x: -x[0])
+
+
+def latest_levels():
+    """Main-copy level per champion from the newest collection read (pipeline/header_reader.py)."""
+    snaps = sorted((ROOT / "data" / "account-snapshots").glob("*-collection.json"))
+    if not snaps:
+        return {}
+    return {n: c[0]["level"] for n, c in json.loads(snaps[-1].read_text())["champions"].items() if c}
+
+
 def load_owned():
     kits = json.loads((ROOT / "data" / "kits.json").read_text())
     copies, awake = {}, {}
@@ -175,27 +313,32 @@ def load_owned():
             copies[r["Name"]] = int(r.get("Copies") or 1)
             a = (r.get("Awakening") or "").strip()
             awake[r["Name"]] = int(a) if a.isdigit() else None  # 0-6 awakening stars; None = not recorded
+    level = latest_levels()
     champs = {}
     for name, k in kits.items():
         if "error" in k or not k.get("abilities"):
             continue
-        champs[name] = {"roles": roles_of(k), "ratings": k.get("ratings", {}), "copies": copies.get(name, 1),
+        roles = roles_of(k)
+        tr, partners = traits(name, k, roles)
+        champs[name] = {"roles": roles, "traits": tr, "partners": partners, "level": level.get(name), "ratings": k.get("ratings", {}), "copies": copies.get(name, 1),
                         "faction": k.get("faction", ""), "awakening": awake.get(name),
                         "rarity": k.get("rarity", ""), "url": k["url"]}
     return champs
 
 
-def score_pick(c, mode, covered):
+def score_pick(c, mode, covered, name=None, team=(), champs=None):
     need = dict((r, w) for r, w, _ in MODES[mode]["needs"])
-    gain = sum(w for r, w in need.items() if r in c["roles"] and r not in covered)
+    gain = sum(w + (15 if r in MUST.get(mode, ()) else 0) for r, w in need.items() if r in c["roles"] and r not in covered)
     overlap = sum(w * 0.25 for r, w in need.items() if r in c["roles"] and r in covered)
     stars = c["ratings"].get(MODES[mode]["rating"], 0)
     # Awakened champions hit harder and survive more: 0.5 per awakening star (max 3 = one AyumiLove star), a
     # tie-breaker that never outweighs a missing boss role. Unknown awakening counts as 0.
-    return gain + overlap + stars * 3 + (c.get("awakening") or 0) * 0.5
+    # Capped at 6, so synergy decides between champions that cover the boss, never instead of a missing counter.
+    syn = min(6, synergy(name, team, champs, mode)) if champs and name else 0
+    return gain + overlap + stars * 3 + (c.get("awakening") or 0) * 0.5 + syn
 
 
-def build(mode, champs, available, lead=None):
+def build(mode, champs, available, lead=None, bias=lambda n: 0):
     team, covered = [], set()
     if lead:
         team.append(lead)
@@ -204,7 +347,7 @@ def build(mode, champs, available, lead=None):
         pool = [n for n in available if n not in team]
         if not pool:
             break
-        best = max(pool, key=lambda n: score_pick(champs[n], mode, covered))
+        best = max(pool, key=lambda n: score_pick(champs[n], mode, covered, n, team, champs) + bias(n))
         team.append(best)
         covered |= champs[best]["roles"]
     return team, covered
@@ -217,9 +360,13 @@ def explain(team, mode, champs):
         c = champs[n]
         mine = [label(r) for r, _, _ in needs if r in c["roles"]]
         aw = f", awakened {c['awakening']}" if c.get("awakening") is not None else ""
-        lines.append(f"- **{n}** ({MODES[mode]['rating']} {c['ratings'].get(MODES[mode]['rating'], '?')}★{aw}): "
+        lv = f", lvl {c['level']}" if c.get("level") else ""
+        lines.append(f"- **{n}** ({MODES[mode]['rating']} {c['ratings'].get(MODES[mode]['rating'], '?')}★{aw}{lv}): "
                      + (", ".join(mine) if mine else "damage / filler"))
     covered = set().union(*(champs[n]["roles"] for n in team)) if team else set()
+    syn = team_synergies(team, champs, mode)
+    if syn:
+        lines.append("- *Synergies:* " + "; ".join(compact(syn)))
     gaps = [f"{label(r)} ({why})" for r, w, why in needs if w >= 6 and r not in covered]
     if gaps:
         lines.append(f"- *Not covered:* " + "; ".join(gaps))
@@ -232,22 +379,35 @@ def role_teams():
            "Built by `pipeline/roles.py` from AyumiLove kits (ability tags + per-mode star ratings) and the boss",
            "mechanics listed in that script. Each pick is the owned champion that covers the most still-uncovered",
            "required roles, plus 3 points per AyumiLove star for that mode. Treat these as a starting point to check, not a verdict.", ""]
-    # Hydra: 3 keys, every copy usable once.
-    # Hydra: the 3 keys draft in turns (snake order) so no key hoards a scarce role like Hex.
-    # Second copies are not built unless config says so (user: duplicates waste resources for now).
+    # Hydra: the Nightmare key picks first from the whole roster (user, 2026-12-07: clear Nightmare with one key),
+    # then the two Hard keys draft the rest in turns (snake order) so neither hoards a scarce role like Hex.
+    # Each champion fights one Hydra battle a week. Second copies are not built unless config says so.
     dupes = CONFIG.get("build_duplicates", False)
     pool = Counter({n: (c["copies"] if dupes else 1) for n, c in champs.items()})
-    keys, cov = [[], [], []], [set(), set(), set()]
+
+    def ready(n):  # Nightmare heads need ~410 ACC and real HP/DEF: an underlevelled champion can't carry a role there
+        lv = champs[n].get("level")
+        return -5 if lv is None else 0 if lv >= 60 else -3 if lv >= 50 else -10
+
+    ideal, _ = build("Hydra (Nightmare)", champs, list(pool))
+    nm, _ = build("Hydra (Nightmare)", champs, list(pool), bias=ready)
+    for n in nm:
+        pool[n] -= 1
+    keys, cov = [[], []], [set(), set()]
     for rnd in range(MODES["Hydra"]["size"]):
-        for i in (range(3) if rnd % 2 == 0 else range(2, -1, -1)):
+        for i in ((0, 1) if rnd % 2 == 0 else (1, 0)):
             avail = [n for n, k in pool.items() if k > 0 and n not in keys[i]]
-            best = max(avail, key=lambda n: score_pick(champs[n], "Hydra", cov[i]))
+            best = max(avail, key=lambda n: score_pick(champs[n], "Hydra", cov[i], n, keys[i], champs))
             keys[i].append(best)
             cov[i] |= champs[best]["roles"]
             pool[best] -= 1
     out.append("## Hydra (3 keys, 18 different champions)")
+    out += ["", "### Key 1, Nightmare (ready now: champions at level 60 preferred, under 50 avoided): " + ", ".join(nm)]
+    out += explain(nm, "Hydra (Nightmare)", champs)
+    if set(ideal) != set(nm):
+        out += ["", "#### Nightmare key once everyone is levelled: " + ", ".join(ideal)] + explain(ideal, "Hydra (Nightmare)", champs)
     for i, team in enumerate(keys):
-        out += ["", f"### Key {i + 1}: " + ", ".join(team)] + explain(team, "Hydra", champs)
+        out += ["", f"### Key {i + 2}, Hard: " + ", ".join(team)] + explain(team, "Hydra", champs)
     for mode in ("Demon Lord (killable, Quick Battle)", "Chimera"):
         team, _ = build(mode, champs, list(champs))
         out += ["", f"## {mode}: " + ", ".join(team)] + explain(team, mode, champs)

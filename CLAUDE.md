@@ -43,6 +43,8 @@ Duplicate copies of a champion are separate roster rows. **Don't plan around sec
 - Check recent YouTube videos and Plarium patch notes (forum.plarium.com, RAID on X) for changes after Oct 2026.
 - Cite the source for each rating or claim. Say plainly when something could not be checked.
 - Only recommend champions that are in `data/roster.csv` unless the user asks about pulls or fusions.
+- **Consider synergy before recommending a team** (user, 2026-12-07). Roles first: a team must cover the mode's needs. Then prefer the champions that work together, judged from kit text: team-up attacks firing debuffing A1s, poison/HP Burn detonators, Veil-dependent debuffs, cooldown cutters, the Oz four and partner passives. Avoid stacked HP Burners. `pipeline/roles.py` scores this and lists the pairs; say the synergy in one line per team.
+- **Current focus** (user, 2026-12-07): clear **Nightmare Hydra with one key** first, then Faction Wars.
 - **Pick by role, not by name** (user's instruction, 2026-12-07): work out what a mode demands (e.g. the Hydra heads' Hex / Veil / Provoke / Decrease ATK / Block Buffs needs), find out *why* each champion in a meta team is there, and replace missing ones with owned champions covering the same roles. Use `data/kits.json` and `pipeline/roles.py`.
 
 ## Answer style

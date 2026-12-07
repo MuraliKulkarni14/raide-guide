@@ -58,3 +58,9 @@
 - Awakening filled into the roster: 9 champions at 5 (Dorothy, Ezio, Cowardly Lion, Skeuramis…), 3 at 4 (incl. Fahrakin, still level 9), 14 at 3, 7 at 2, 30 at 1. 10 Epics the first roster pass missed were added (Fayne, Hope, Carlinia, Corpse Collector, Defiled Sinner, Kytis, Skullcrown, Alika, Old Hermit Jorrg, Frostbringer). The roster is now 211.
 - Awakening weight in roles.py cut to 0.5/star after 1.5 knocked Veil and Hex out of two Hydra keys. Plan: Pythion into Hydra K1, Scarecrow into K3 (all keys now have an ACC aura). New Demon Lord team: Fahrakin, Brogni, Fayne, Khamir, Ezio. Chimera A: Siegfrund, Ruella, Jeroboam, Khamir, Pythion. FW table refreshed. Build order now notes levels: Siegfrund 8, Gaellut 1, Fahrakin/Searsha/Dhukk 9.
 - Hydra and Demon Lord progress from the recording are in account-state. Gemini's wrong dry run was discarded.
+
+## 2026-12-07 (synergy + Nightmare focus)
+- pipeline/roles.py scores **synergy** from kit text: partner passives, poison/HP Burn detonators, team-up/ally attacks firing debuffing A1s, Veil-dependent debuffs (Ezio), cooldown cutters, buff/debuff extenders, Oz Unity, a penalty for stacked HP Burners. Capped at +6 per pick; every team lists the pairs it found.
+- The Hydra head counters (Hex, Veil, Provoke, Decrease ATK, Block Buffs) are now mandatory in every key.
+- Hydra plan is Nightmare-first: Key 1 (Nightmare) = Stonebound Thisbe, Theimios (lead, 60 ACC aura), Brogni, Ezio, Mighty Ukko, Wallmaster Othorion; Keys 2-3 (Hard) drafted from the rest. Levels from the collection read decide only who must be levelled (Thisbe, Theimios, Ukko 50 → 60 first).
+- Build order reordered for Nightmare first, then Faction Wars.
