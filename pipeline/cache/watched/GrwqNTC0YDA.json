@@ -1,0 +1,141 @@
+{
+ "video_id": "GrwqNTC0YDA",
+ "url": "https://www.youtube.com/watch?v=GrwqNTC0YDA",
+ "title": "CONAN TESTED!!! (NOT WHAT I EXPECTED!!) | RAID: Shadow Legends",
+ "channel": "Nub Raids",
+ "published": "2026-11-23T15:00:00Z",
+ "age_days": 13,
+ "views": 47776,
+ "tags": [
+  "faction_wars"
+ ],
+ "model": "gemini-3.6-flash",
+ "watched_on": "2026-12-07",
+ "extraction": {
+  "teams": [
+   {
+    "mode": "dungeon",
+    "champions": [
+     {
+      "name": "Siphi",
+      "role": "Support"
+     },
+     {
+      "name": "Conan",
+      "role": "Damage"
+     },
+     {
+      "name": "Narses",
+      "role": "Damage"
+     }
+    ],
+    "confidence": "high",
+    "difficulty": "Dragon's Lair Stage 10",
+    "result": "Defeat",
+    "strategy": "Damage comparison testing on Dragon's Lair stage 10.",
+    "timestamp": "00:05"
+   },
+   {
+    "mode": "dungeon",
+    "champions": [
+     {
+      "name": "Siphi",
+      "role": "Support"
+     },
+     {
+      "name": "Conan",
+      "role": "Damage"
+     },
+     {
+      "name": "Narses",
+      "role": "Damage"
+     },
+     {
+      "name": "Valeria",
+      "role": "Support"
+     }
+    ],
+    "confidence": "high",
+    "difficulty": "Dragon's Lair Stage 10",
+    "result": "Defeat",
+    "strategy": "Testing Conan's synergy and damage boost with Valeria.",
+    "timestamp": "06:08"
+   },
+   {
+    "mode": "faction_wars",
+    "champions": [
+     {
+      "name": "Thor",
+      "role": "Damage"
+     },
+     {
+      "name": "Scyl",
+      "role": "Support / Revive"
+     },
+     {
+      "name": "Freyja",
+      "role": "Support / Shield"
+     },
+     {
+      "name": "Valeria",
+      "role": "Support / Turn Meter"
+     },
+     {
+      "name": "Conan",
+      "role": "Damage / Taunt"
+     }
+    ],
+    "confidence": "high",
+    "difficulty": "Stage 21",
+    "faction_crypt": "Barbarians",
+    "result": "Victory",
+    "strategy": "Testing Conan versus Thor in wave content and long boss fights in Barbarians Faction Wars Stage 21.",
+    "timestamp": "11:21"
+   },
+   {
+    "mode": "arena",
+    "champions": [
+     {
+      "name": "Mavara",
+      "role": "Speed Aura / Support"
+     },
+     {
+      "name": "Valeria",
+      "role": "Support / Turn Meter"
+     },
+     {
+      "name": "Conan",
+      "role": "Damage"
+     },
+     {
+      "name": "Marius",
+      "role": "Control / Strip"
+     }
+    ],
+    "confidence": "high",
+    "difficulty": "Classic Arena",
+    "result": "Victory",
+    "strategy": "Testing Conan and Valeria synergy in Classic Arena PvP combat.",
+    "timestamp": "23:45"
+   }
+  ],
+  "summary": "This video features test server performance testing of Conan the Barbarian and Valeria in RAID: Shadow Legends across Dungeons, Barbarians Faction Wars Stage 21, and Classic Arena PvP.",
+  "usage": {
+   "promptTokenCount": 214350,
+   "candidatesTokenCount": 805,
+   "totalTokenCount": 216463,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 593
+    },
+    {
+     "modality": "VIDEO",
+     "tokenCount": 213757
+    }
+   ],
+   "thoughtsTokenCount": 1308,
+   "serviceTier": "standard"
+  }
+ }
+}

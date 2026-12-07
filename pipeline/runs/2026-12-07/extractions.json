@@ -1,0 +1,984 @@
+[
+ {
+  "video_id": "hyrmeyGJZPk",
+  "url": "https://www.youtube.com/watch?v=hyrmeyGJZPk",
+  "title": "DON'T Build VALERIA Until You Watch This",
+  "channel": "ASH: RAID Shadow Legends",
+  "published": "2026-11-28T20:44:48Z",
+  "age_days": 8,
+  "views": 102633,
+  "tags": [
+   "champion:Valeria raid"
+  ],
+  "model": "gemini-3.8-flash",
+  "watched_on": "2026-12-07",
+  "extraction": {
+   "teams": [
+    {
+     "mode": "demon_lord",
+     "champions": [
+      {
+       "name": "Valeria",
+       "role": "Support",
+       "build_notes": "Gear showcased in 9-piece Protection set; prioritizes Speed, Accuracy, and survivability stats"
+      },
+      {
+       "name": "Conan the Barbarian",
+       "role": "Damage Dealer"
+      },
+      {
+       "name": "Lydia the Soulseeker",
+       "role": "Debuffer / Support"
+      },
+      {
+       "name": "Michinaki",
+       "role": "Damage Dealer / Debuffer"
+      },
+      {
+       "name": "Gnut",
+       "role": "Damage Dealer / Enemy MAX HP Nuker"
+      }
+     ],
+     "confidence": "high",
+     "timestamp": "08:08"
+    },
+    {
+     "mode": "arena",
+     "champions": [
+      {
+       "name": "Siphi the Lost Bride",
+       "role": "Support"
+      },
+      {
+       "name": "Conan the Barbarian",
+       "role": "Damage Dealer"
+      },
+      {
+       "name": "Valeria",
+       "role": "Turn Meter Control / Skill Cooldown Increase / Decrease SPD"
+      },
+      {
+       "name": "unclear",
+       "role": "Damage Dealer"
+      }
+     ],
+     "confidence": "medium",
+     "timestamp": "03:14"
+    }
+   ],
+   "summary": "Ash provides a comprehensive guide for the legendary champion Valeria, showcasing her skills in Clan Boss and Classic Arena gameplay clips alongside gear builds (Shield/Perception, Protection, Relentless, All-Out Speed, Stone Skin/Supersonic, and Mercurial), masteries, relics, and blessings.",
+   "unclear": [
+    "Fourth champion in the arena battle clip is not clearly identifiable."
+   ],
+   "usage": {
+    "promptTokenCount": 104261,
+    "candidatesTokenCount": 470,
+    "totalTokenCount": 109088,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 103914
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 347
+     }
+    ],
+    "thoughtsTokenCount": 4357,
+    "serviceTier": "standard"
+   }
+  }
+ },
+ {
+  "video_id": "Wc-Y6PMMIqw",
+  "url": "https://www.youtube.com/watch?v=Wc-Y6PMMIqw",
+  "title": "You're Sleeping on FREE Damage",
+  "channel": "ASH: RAID Shadow Legends",
+  "published": "2026-11-30T19:00:02Z",
+  "age_days": 6,
+  "views": 67757,
+  "tags": [
+   "champion:Siegfrund the Nephilim"
+  ],
+  "model": "gemini-3.6-flash",
+  "watched_on": "2026-12-07",
+  "extraction": {
+   "teams": [],
+   "summary": "The video is a general guide discussing methods to maximize team damage in RAID: Shadow Legends, including gear sets, masteries, blessings, relics, and team synergy concepts. No active gameplay or battle teams were presented.",
+   "usage": {
+    "promptTokenCount": 134408,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 135257,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 134040
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 368
+     }
+    ],
+    "thoughtsTokenCount": 799,
+    "serviceTier": "standard"
+   }
+  }
+ },
+ {
+  "video_id": "mRZh8NTxIJ4",
+  "url": "https://www.youtube.com/watch?v=mRZh8NTxIJ4",
+  "title": "If You Have This EPIC... BUILD Her for HYDRA! | Stonebound Thisbe Guide",
+  "channel": "YST",
+  "published": "2026-12-03T16:31:27Z",
+  "age_days": 3,
+  "views": 18710,
+  "tags": [
+   "champion:Stonebound Thisbe",
+   "hydra"
+  ],
+  "model": "gemini-3.6-flash",
+  "watched_on": "2026-12-07",
+  "extraction": {
+   "teams": [
+    {
+     "mode": "dungeon",
+     "champions": [
+      {
+       "name": "Glaicad",
+       "role": "Support / Turn Meter / Shields"
+      },
+      {
+       "name": "Stonebound Thisbe",
+       "role": "Hex / Block Buffs / Turn Meter / Heal",
+       "build_notes": "Built in 9-piece Feral set with high ACC (297+), Speed (260), and HP/DEF."
+      },
+      {
+       "name": "Artak",
+       "role": "HP Burn / Debuffer"
+      },
+      {
+       "name": "Michelangelo",
+       "role": "Damage / Debuffer"
+      },
+      {
+       "name": "Gnut",
+       "role": "Main Nuker / Max HP Damage"
+      }
+     ],
+     "confidence": "high",
+     "difficulty": "Spider Hard Stage 10",
+     "result": "Victory (38s)",
+     "strategy": "Stonebound Thisbe applies Hex and Block Buffs to enable splash damage onto all spiderlings when Gnut and Mikey deal massive single-target/AOE nukes.",
+     "timestamp": "07:50"
+    },
+    {
+     "mode": "hydra",
+     "champions": [
+      {
+       "name": "Dorothy Gale",
+       "role": "Decrease ACC / Decrease DEF / Buff Steal"
+      },
+      {
+       "name": "Eostrid Dreamsong",
+       "role": "Weaken / Decrease Speed / Increase Speed"
+      },
+      {
+       "name": "Harima",
+       "role": "Damage Dealer"
+      },
+      {
+       "name": "Ash'nar",
+       "role": "Provoker / Damage Dealer"
+      },
+      {
+       "name": "Stonebound Thisbe",
+       "role": "Block Buffs / Hex / Turn Meter Fill / Heal"
+      },
+      {
+       "name": "Mavara the Web Diviner",
+       "role": "Perfect Veil / Backup Reviver / Equalize HP"
+      }
+     ],
+     "confidence": "high",
+     "difficulty": "Nightmare",
+     "result": "486.41M Damage Dealt",
+     "strategy": "Full auto run using Stonebound Thisbe's Hex and passive damage increase combined with Block Buffs to stop Hydra heads from spreading or gaining buffs.",
+     "timestamp": "09:33"
+    },
+    {
+     "mode": "hydra",
+     "champions": [
+      {
+       "name": "Stonebound Thisbe",
+       "role": "Block Buffs / Hex / Turn Meter Fill"
+      },
+      {
+       "name": "Graazur",
+       "role": "Tank / Support / Shield"
+      },
+      {
+       "name": "Mavara the Web Diviner",
+       "role": "Perfect Veil / Reviver"
+      },
+      {
+       "name": "Lydia the Deathsiren",
+       "role": "Weaken / Decrease DEF / Support"
+      },
+      {
+       "name": "Lady Mikage",
+       "role": "Ally Attack / Buff Extension"
+      },
+      {
+       "name": "Ninja",
+       "role": "Primary Damage Dealer"
+      }
+     ],
+     "confidence": "high",
+     "difficulty": "Brutal",
+     "result": "604.95M Damage Dealt",
+     "strategy": "Quick Battle test substituting Stonebound Thisbe in place of Lamassu to provide Hex and Block Buffs, enabling Ninja to deal massive damage.",
+     "timestamp": "15:43"
+    },
+    {
+     "mode": "other",
+     "champions": [
+      {
+       "name": "Duchess Lilitu",
+       "role": "Veil / Revive / Support"
+      },
+      {
+       "name": "Stonebound Thisbe",
+       "role": "Block Buffs / Hex / Turn Meter"
+      },
+      {
+       "name": "Vulkanos Fjurm",
+       "role": "Damage Dealer"
+      },
+      {
+       "name": "Karnage the Anarchist",
+       "role": "Damage / Debuffer"
+      },
+      {
+       "name": "Cruetraxa",
+       "role": "Single Target Nuker"
+      }
+     ],
+     "confidence": "high",
+     "difficulty": "Floor 119",
+     "result": "Victory (2m 14s)",
+     "strategy": "Wave clear showcase in Doom Tower using Stonebound Thisbe to lock down enemy wave buffs and speed up wave clearance.",
+     "timestamp": "17:09"
+    }
+   ],
+   "summary": "This video is a detailed champion guide for Stonebound Thisbe in Raid: Shadow Legends, highlighting her kit, masteries, gear builds, and showcasing her utility in Spider Hard 10, Hydra Clan Boss (Nightmare & Brutal), and Doom Tower Hard Floor 119.",
+   "unclear": [],
+   "usage": {
+    "promptTokenCount": 121016,
+    "candidatesTokenCount": 1205,
+    "totalTokenCount": 123355,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 436
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 120580
+     }
+    ],
+    "thoughtsTokenCount": 1134,
+    "serviceTier": "standard"
+   }
+  }
+ },
+ {
+  "video_id": "AIrqHIGiG78",
+  "url": "https://www.youtube.com/watch?v=AIrqHIGiG78",
+  "title": "NEW FREE LEGENDARY FOR ALL! (and more)",
+  "channel": "ASH: RAID Shadow Legends",
+  "published": "2026-11-23T12:30:24Z",
+  "age_days": 13,
+  "views": 97463,
+  "tags": [
+   "champion:Valeria raid"
+  ],
+  "model": "gemini-3.6-flash",
+  "watched_on": "2026-12-07",
+  "extraction": {
+   "teams": [],
+   "summary": "This video is an overview of the RAID x Conan the Barbarian collaboration, showcasing the kit details and event info for new Legendary champions Valeria and Conan the Barbarian. No teams are used in actual battle during the video.",
+   "usage": {
+    "promptTokenCount": 65978,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 66453,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 65608
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 370
+     }
+    ],
+    "thoughtsTokenCount": 416,
+    "serviceTier": "standard"
+   }
+  }
+ },
+ {
+  "video_id": "_Em6eIkht3U",
+  "url": "https://www.youtube.com/watch?v=_Em6eIkht3U",
+  "title": "TRY THESE 3 BUILDS! FREE LOGIN VALERIA SHOWCASE AND GUIDE! | RAID: SHADOW LEGENDS",
+  "channel": "Boozor",
+  "published": "2026-11-29T11:00:39Z",
+  "age_days": 7,
+  "views": 18592,
+  "tags": [
+   "champion:Valeria raid",
+   "faction_wars"
+  ],
+  "model": "gemini-3.6-flash",
+  "watched_on": "2026-12-07",
+  "extraction": {
+   "teams": [
+    {
+     "mode": "dungeon",
+     "champions": [
+      {
+       "name": "Valeria",
+       "role": "Support / Lockout / Turn Meter Control",
+       "build_notes": "Perception, Feral, and Protection sets, Brimstone blessing, Golden Elixir relic"
+      },
+      {
+       "name": "Dracomorph",
+       "role": "Debuffer / Damage"
+      },
+      {
+       "name": "Harima",
+       "role": "Damage / Control"
+      },
+      {
+       "name": "Lady Mikage",
+       "role": "Support / Ally Attack"
+      },
+      {
+       "name": "Mavara",
+       "role": "Support"
+      }
+     ],
+     "confidence": "high",
+     "difficulty": "Hard Stage 10",
+     "result": "Victory",
+     "timestamp": "07:41"
+    },
+    {
+     "mode": "dungeon",
+     "champions": [
+      {
+       "name": "Valeria",
+       "role": "Support / Turn Meter Control / Increase SPD"
+      },
+      {
+       "name": "Coldheart",
+       "role": "Turn Meter Control / Max HP Damage"
+      },
+      {
+       "name": "Coldheart",
+       "role": "Turn Meter Control / Max HP Damage"
+      },
+      {
+       "name": "Michinaki",
+       "role": "Debuffer / Damage"
+      },
+      {
+       "name": "Lady Mikage",
+       "role": "Support / Ally Attack"
+      }
+     ],
+     "confidence": "high",
+     "difficulty": "Stage 25",
+     "result": "Victory",
+     "timestamp": "09:19"
+    },
+    {
+     "mode": "faction_wars",
+     "champions": [
+      {
+       "name": "Valeria",
+       "role": "Support / Lockout / Turn Meter Boost",
+       "build_notes": "Relentless and Impulse sets, Harp of Kasbiel relic"
+      },
+      {
+       "name": "Freyja",
+       "role": "Turn Meter Boost / Support"
+      },
+      {
+       "name": "Armanz",
+       "role": "Control / Stun"
+      },
+      {
+       "name": "Thor",
+       "role": "Damage"
+      },
+      {
+       "name": "Donatello",
+       "role": "Support"
+      }
+     ],
+     "confidence": "high",
+     "difficulty": "Stage 21",
+     "faction_crypt": "Barbarians",
+     "timestamp": "12:57"
+    },
+    {
+     "mode": "arena",
+     "champions": [
+      {
+       "name": "Marius",
+       "role": "Leader / Control / Damage"
+      },
+      {
+       "name": "Valeria",
+       "role": "Support / Lockout / Cleanse",
+       "build_notes": "High Speed, Intimidating Presence blessing, Hallowed Hilt relic"
+      },
+      {
+       "name": "Marius",
+       "role": "Damage / Control"
+      },
+      {
+       "name": "Donnie",
+       "role": "Support / Control"
+      }
+     ],
+     "confidence": "high",
+     "result": "Victory",
+     "timestamp": "18:27"
+    },
+    {
+     "mode": "arena",
+     "champions": [
+      {
+       "name": "Marius",
+       "role": "Leader / Control"
+      },
+      {
+       "name": "Valeria",
+       "role": "Support / Lockout / Turn Meter Boost"
+      },
+      {
+       "name": "Conan",
+       "role": "Damage / Nuker"
+      },
+      {
+       "name": "Donnie",
+       "role": "Support / Protect"
+      }
+     ],
+     "confidence": "high",
+     "result": "Victory",
+     "timestamp": "27:03"
+    },
+    {
+     "mode": "arena",
+     "champions": [
+      {
+       "name": "Marius",
+       "role": "Leader / Control"
+      },
+      {
+       "name": "Valeria",
+       "role": "Support / Lockout / Cleanse"
+      },
+      {
+       "name": "Conan",
+       "role": "Damage / Nuker"
+      },
+      {
+       "name": "Donnie",
+       "role": "Support / Protect"
+      }
+     ],
+     "confidence": "high",
+     "result": "Victory",
+     "timestamp": "29:08"
+    }
+   ],
+   "summary": "Showcase and testing of Valeria in Dragon Hard Stage 10, Fire Knight Stage 25, Faction Wars Stage 21, and Classic Arena.",
+   "usage": {
+    "promptTokenCount": 181272,
+    "candidatesTokenCount": 616,
+    "totalTokenCount": 185175,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 730
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 180542
+     }
+    ],
+    "thoughtsTokenCount": 3287,
+    "serviceTier": "standard"
+   }
+  }
+ },
+ {
+  "video_id": "eAPMlvz2D0k",
+  "url": "https://www.youtube.com/watch?v=eAPMlvz2D0k",
+  "title": "WE 4X'd HIS CLAN BOSS DAMAGE! Hydra Takeover Tips - (Also Cooking With Cob)",
+  "channel": "EPYRE Cob - RAID Shadow Legends",
+  "published": "2026-11-30T23:54:40Z",
+  "age_days": 6,
+  "views": 29153,
+  "tags": [
+   "hydra"
+  ],
+  "model": "gemini-3.6-flash",
+  "watched_on": "2026-12-07",
+  "extraction": {
+   "teams": [
+    {
+     "mode": "hydra",
+     "champions": [
+      {
+       "name": "Authoratrix Lamasu",
+       "role": "Speed Aura, Block Buffs, Turn Meter Boost, Cooldown Reset"
+      },
+      {
+       "name": "Bayek",
+       "role": "Provoke, Decrease ACC, Decrease RES"
+      },
+      {
+       "name": "Mavara the Web Diviner",
+       "role": "Increase RES, Strengthen, Fervor"
+      },
+      {
+       "name": "Pelops",
+       "role": "Shields, HP Burn"
+      },
+      {
+       "name": "Glorious Pallas",
+       "role": "Cleanse, Block Debuffs, Fervor"
+      },
+      {
+       "name": "Mikey",
+       "role": "Debuff Spread, Decrease ATK"
+      }
+     ],
+     "confidence": "high",
+     "difficulty": "nightmare",
+     "result": "6.33M Damage Dealt",
+     "strategy": "Defensive survival team lacking direct damage dealer focus, leading to low overall damage before champions get devoured.",
+     "timestamp": "03:33"
+    },
+    {
+     "mode": "hydra",
+     "champions": [
+      {
+       "name": "Authoratrix Lamasu",
+       "role": "Speed Aura, Block Buffs, Turn Meter Boost, Cooldown Reset"
+      },
+      {
+       "name": "Bayek",
+       "role": "Provoke, Decrease ACC, Decrease RES",
+       "build_notes": "9-piece Feral set"
+      },
+      {
+       "name": "Mavara the Web Diviner",
+       "role": "Fervor, Ally Attack support, Increase RES, Strengthen",
+       "build_notes": "9-piece Protection set, 294 SPD, Harp of Kasbiel relic"
+      },
+      {
+       "name": "The Cowardly Lion",
+       "role": "Damage, Increase DEF, Fervor, Counterattack, Reflect Damage",
+       "build_notes": "Savage gear"
+      },
+      {
+       "name": "The Tin Woodman",
+       "role": "Main Damage Dealer / Nuker",
+       "build_notes": "Savage set, 285% Crit DMG, Malefic Talon relic"
+      },
+      {
+       "name": "Uugo",
+       "role": "Decrease DEF, Block Buffs, Heal/Revive",
+       "build_notes": "Cursed set for Hex debuff"
+      }
+     ],
+     "confidence": "high",
+     "difficulty": "nightmare",
+     "result": "220.69M Damage Dealt",
+     "strategy": "High-offense Hydra composition combining huge nuking from The Tin Woodman and The Cowardly Lion with Fervor ally attacks and Cursed set Hex from Uugo.",
+     "timestamp": "19:22"
+    }
+   ],
+   "summary": "The video showcases a Hydra takeover where an initial 6.33M Nightmare Hydra run is revamped into a 220.69M damage team by slotting in high damage dealers (The Tin Woodman, The Cowardly Lion) and adding Hex via Uugo in a Cursed set.",
+   "usage": {
+    "promptTokenCount": 135521,
+    "candidatesTokenCount": 787,
+    "totalTokenCount": 137930,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 135036
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 485
+     }
+    ],
+    "thoughtsTokenCount": 1622,
+    "serviceTier": "standard"
+   }
+  }
+ },
+ {
+  "video_id": "YP8t0OhNDwc",
+  "url": "https://www.youtube.com/watch?v=YP8t0OhNDwc",
+  "title": "DID I WASTE MY TIME Maxing THIS Legendary? Raid Shadow Legends",
+  "channel": "EPYRE Cob - RAID Shadow Legends",
+  "published": "2026-11-29T01:56:02Z",
+  "age_days": 7,
+  "views": 31073,
+  "tags": [
+   "faction_wars"
+  ],
+  "model": "gemini-3.6-flash",
+  "watched_on": "2026-12-07",
+  "extraction": {
+   "teams": [
+    {
+     "mode": "arena",
+     "champions": [
+      {
+       "name": "Olynyx",
+       "role": "Speed Lead, Block Active Skills"
+      },
+      {
+       "name": "Queen of Hearts",
+       "role": "Ally Attack"
+      },
+      {
+       "name": "Theimios the Everdrinker",
+       "role": "Provoke, Buff Strip, Poison",
+       "build_notes": "9-piece Mercurial set, Wand of Submission relic, High Speed/Accuracy"
+      },
+      {
+       "name": "He-Man",
+       "role": "Damage"
+      }
+     ],
+     "confidence": "high",
+     "result": "Defeat",
+     "strategy": "Live Arena battle using Queen of Hearts ally attack to trigger Theimios A1 double-hit provokes through God-stacks.",
+     "timestamp": "02:48"
+    },
+    {
+     "mode": "arena",
+     "champions": [
+      {
+       "name": "Olynyx",
+       "role": "Block Active Skills, Control"
+      },
+      {
+       "name": "Queen of Hearts",
+       "role": "Ally Attack"
+      },
+      {
+       "name": "Theimios the Everdrinker",
+       "role": "Provoke, Poison, Evade",
+       "build_notes": "9-piece Mercurial set, Wand of Submission relic"
+      },
+      {
+       "name": "Mavara the Web Diviner",
+       "role": "Speed Lead, Revive, Healer"
+      }
+     ],
+     "confidence": "high",
+     "result": "Victory",
+     "strategy": "Live Arena stall and control strategy relying on Theimios passive evasion boosted by poison debuffs to outlast the enemy team.",
+     "timestamp": "07:00"
+    },
+    {
+     "mode": "arena",
+     "champions": [
+      {
+       "name": "Karnage the Anarchist",
+       "role": "Speed Lead, Damage"
+      },
+      {
+       "name": "Eostrid Dreamsong",
+       "role": "Turn Meter Boost, Speed Buff"
+      },
+      {
+       "name": "Theimios the Everdrinker",
+       "role": "Provoke, Buff Strip"
+      },
+      {
+       "name": "Embrys",
+       "role": "Control, Damage"
+      }
+     ],
+     "confidence": "high",
+     "result": "Victory",
+     "strategy": "Classic Arena fast offense team utilizing Eostrid for turn meter control and Karnage for high burst damage.",
+     "timestamp": "11:35"
+    },
+    {
+     "mode": "arena",
+     "champions": [
+      {
+       "name": "Karnage the Anarchist",
+       "role": "Speed Lead, Damage"
+      },
+      {
+       "name": "Eostrid Dreamsong",
+       "role": "Turn Meter Boost, Speed Buff"
+      },
+      {
+       "name": "Theimios the Everdrinker",
+       "role": "Provoke, Poison, Evade"
+      },
+      {
+       "name": "Embrys",
+       "role": "Control, Damage"
+      }
+     ],
+     "confidence": "high",
+     "result": "Victory",
+     "strategy": "Classic Arena battle against high power team, using Theimios provokes and high evade chance to wear down enemy damage dealers.",
+     "timestamp": "13:48"
+    }
+   ],
+   "summary": "Showcase and testing of Theimios the Everdrinker in Live Arena and Classic Arena, highlighting his double-hit A1 provoke and passive evasion scaling with poison debuffs.",
+   "usage": {
+    "promptTokenCount": 98934,
+    "candidatesTokenCount": 905,
+    "totalTokenCount": 101788,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 98464
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 470
+     }
+    ],
+    "thoughtsTokenCount": 1949,
+    "serviceTier": "standard"
+   }
+  }
+ },
+ {
+  "video_id": "wNc5YmHc5iI",
+  "url": "https://www.youtube.com/watch?v=wNc5YmHc5iI",
+  "title": "TAKEN TOO FAR? CHIMERA TRICK FOR MAX RELICS | RAID SHADOW LEGENDS",
+  "channel": "Cold Brew Gaming",
+  "published": "2026-12-04T14:00:20Z",
+  "age_days": 2,
+  "views": 16959,
+  "tags": [
+   "chimera"
+  ],
+  "model": "gemini-3.6-flash",
+  "watched_on": "2026-12-07",
+  "extraction": {
+   "teams": [
+    {
+     "mode": "chimera",
+     "champions": [
+      {
+       "name": "Elva Autumnborn",
+       "role": "Leader / Speed Aura / Support / Revive",
+       "build_notes": "High speed and resistance, protective gear"
+      },
+      {
+       "name": "Marius the Gallant",
+       "role": "Turn Meter Control / Defense / Support"
+      },
+      {
+       "name": "Helicath",
+       "role": "Block Damage / Shield / Defense"
+      },
+      {
+       "name": "Riho Bone-spear",
+       "role": "Cleanse / Debuffs / Heal"
+      },
+      {
+       "name": "Lydia the Death-siren",
+       "role": "Decrease DEF / Weaken / Support"
+      }
+     ],
+     "confidence": "high",
+     "difficulty": "Ultra-Nightmare",
+     "result": "119.37M Damage (13 Trials Completed, 25 Mythic Materials)",
+     "strategy": "Automated Smart Battle via Gestal Optimizer with custom conditions to fulfill required Chimera trials and maximize materials.",
+     "timestamp": "14:58"
+    }
+   ],
+   "summary": "Cold Brew showcases how to use the Gestal Optimizer Smart Battle feature to run Chimera on Ultra-Nightmare difficulty, successfully achieving 13 trials and 25 Mythic relic crafting materials.",
+   "unclear": [],
+   "usage": {
+    "promptTokenCount": 102737,
+    "candidatesTokenCount": 352,
+    "totalTokenCount": 103823,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 352
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 102385
+     }
+    ],
+    "thoughtsTokenCount": 734,
+    "serviceTier": "standard"
+   }
+  }
+ },
+ {
+  "video_id": "GrwqNTC0YDA",
+  "url": "https://www.youtube.com/watch?v=GrwqNTC0YDA",
+  "title": "CONAN TESTED!!! (NOT WHAT I EXPECTED!!) | RAID: Shadow Legends",
+  "channel": "Nub Raids",
+  "published": "2026-11-23T15:00:00Z",
+  "age_days": 13,
+  "views": 47776,
+  "tags": [
+   "faction_wars"
+  ],
+  "model": "gemini-3.6-flash",
+  "watched_on": "2026-12-07",
+  "extraction": {
+   "teams": [
+    {
+     "mode": "dungeon",
+     "champions": [
+      {
+       "name": "Siphi",
+       "role": "Support"
+      },
+      {
+       "name": "Conan",
+       "role": "Damage"
+      },
+      {
+       "name": "Narses",
+       "role": "Damage"
+      }
+     ],
+     "confidence": "high",
+     "difficulty": "Dragon's Lair Stage 10",
+     "result": "Defeat",
+     "strategy": "Damage comparison testing on Dragon's Lair stage 10.",
+     "timestamp": "00:05"
+    },
+    {
+     "mode": "dungeon",
+     "champions": [
+      {
+       "name": "Siphi",
+       "role": "Support"
+      },
+      {
+       "name": "Conan",
+       "role": "Damage"
+      },
+      {
+       "name": "Narses",
+       "role": "Damage"
+      },
+      {
+       "name": "Valeria",
+       "role": "Support"
+      }
+     ],
+     "confidence": "high",
+     "difficulty": "Dragon's Lair Stage 10",
+     "result": "Defeat",
+     "strategy": "Testing Conan's synergy and damage boost with Valeria.",
+     "timestamp": "06:08"
+    },
+    {
+     "mode": "faction_wars",
+     "champions": [
+      {
+       "name": "Thor",
+       "role": "Damage"
+      },
+      {
+       "name": "Scyl",
+       "role": "Support / Revive"
+      },
+      {
+       "name": "Freyja",
+       "role": "Support / Shield"
+      },
+      {
+       "name": "Valeria",
+       "role": "Support / Turn Meter"
+      },
+      {
+       "name": "Conan",
+       "role": "Damage / Taunt"
+      }
+     ],
+     "confidence": "high",
+     "difficulty": "Stage 21",
+     "faction_crypt": "Barbarians",
+     "result": "Victory",
+     "strategy": "Testing Conan versus Thor in wave content and long boss fights in Barbarians Faction Wars Stage 21.",
+     "timestamp": "11:21"
+    },
+    {
+     "mode": "arena",
+     "champions": [
+      {
+       "name": "Mavara",
+       "role": "Speed Aura / Support"
+      },
+      {
+       "name": "Valeria",
+       "role": "Support / Turn Meter"
+      },
+      {
+       "name": "Conan",
+       "role": "Damage"
+      },
+      {
+       "name": "Marius",
+       "role": "Control / Strip"
+      }
+     ],
+     "confidence": "high",
+     "difficulty": "Classic Arena",
+     "result": "Victory",
+     "strategy": "Testing Conan and Valeria synergy in Classic Arena PvP combat.",
+     "timestamp": "23:45"
+    }
+   ],
+   "summary": "This video features test server performance testing of Conan the Barbarian and Valeria in RAID: Shadow Legends across Dungeons, Barbarians Faction Wars Stage 21, and Classic Arena PvP.",
+   "usage": {
+    "promptTokenCount": 214350,
+    "candidatesTokenCount": 805,
+    "totalTokenCount": 216463,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 593
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 213757
+     }
+    ],
+    "thoughtsTokenCount": 1308,
+    "serviceTier": "standard"
+   }
+  }
+ }
+]

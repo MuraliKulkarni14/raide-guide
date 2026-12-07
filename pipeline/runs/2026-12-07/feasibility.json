@@ -1,0 +1,1071 @@
+[
+ {
+  "video_id": "_Em6eIkht3U",
+  "url": "https://www.youtube.com/watch?v=_Em6eIkht3U",
+  "title": "TRY THESE 3 BUILDS! FREE LOGIN VALERIA SHOWCASE AND GUIDE! | RAID: SHADOW LEGENDS",
+  "channel": "Boozor",
+  "age_days": 7,
+  "team_index": 1,
+  "mode": "dungeon",
+  "difficulty": "Stage 25",
+  "faction_crypt": null,
+  "timestamp": "09:19",
+  "confidence": "high",
+  "strategy": null,
+  "owned": 3,
+  "size": 5,
+  "champions": [
+   {
+    "name": "Valeria",
+    "role": "Support / Turn Meter Control / Increase SPD",
+    "status": "owned",
+    "owned_as": "Valeria"
+   },
+   {
+    "name": "Coldheart",
+    "role": "Turn Meter Control / Max HP Damage",
+    "status": "owned",
+    "owned_as": "Coldheart"
+   },
+   {
+    "name": "Coldheart",
+    "role": "Turn Meter Control / Max HP Damage",
+    "status": "owned",
+    "owned_as": "Coldheart"
+   },
+   {
+    "name": "Michinaki",
+    "role": "Debuffer / Damage",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Lady Mikage",
+    "role": "Support / Ally Attack",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "GrwqNTC0YDA",
+  "url": "https://www.youtube.com/watch?v=GrwqNTC0YDA",
+  "title": "CONAN TESTED!!! (NOT WHAT I EXPECTED!!) | RAID: Shadow Legends",
+  "channel": "Nub Raids",
+  "age_days": 13,
+  "team_index": 2,
+  "mode": "faction_wars",
+  "difficulty": "Stage 21",
+  "faction_crypt": "Barbarians",
+  "timestamp": "11:21",
+  "confidence": "high",
+  "strategy": "Testing Conan versus Thor in wave content and long boss fights in Barbarians Faction Wars Stage 21.",
+  "owned": 2,
+  "size": 5,
+  "champions": [
+   {
+    "name": "Thor",
+    "role": "Damage",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Scyl",
+    "role": "Support / Revive",
+    "status": "owned",
+    "owned_as": "Scyl of the Drakes"
+   },
+   {
+    "name": "Freyja",
+    "role": "Support / Shield",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Valeria",
+    "role": "Support / Turn Meter",
+    "status": "owned",
+    "owned_as": "Valeria"
+   },
+   {
+    "name": "Conan",
+    "role": "Damage / Taunt",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "mRZh8NTxIJ4",
+  "url": "https://www.youtube.com/watch?v=mRZh8NTxIJ4",
+  "title": "If You Have This EPIC... BUILD Her for HYDRA! | Stonebound Thisbe Guide",
+  "channel": "YST",
+  "age_days": 3,
+  "team_index": 1,
+  "mode": "hydra",
+  "difficulty": "Nightmare",
+  "faction_crypt": null,
+  "timestamp": "09:33",
+  "confidence": "high",
+  "strategy": "Full auto run using Stonebound Thisbe's Hex and passive damage increase combined with Block Buffs to stop Hydra heads from spreading or gaining buffs.",
+  "owned": 2,
+  "size": 6,
+  "champions": [
+   {
+    "name": "Dorothy Gale",
+    "role": "Decrease ACC / Decrease DEF / Buff Steal",
+    "status": "owned",
+    "owned_as": "Dorothy Gale"
+   },
+   {
+    "name": "Eostrid Dreamsong",
+    "role": "Weaken / Decrease Speed / Increase Speed",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Harima",
+    "role": "Damage Dealer",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Ash'nar",
+    "role": "Provoker / Damage Dealer",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Stonebound Thisbe",
+    "role": "Block Buffs / Hex / Turn Meter Fill / Heal",
+    "status": "owned",
+    "owned_as": "Stonebound Thisbe"
+   },
+   {
+    "name": "Mavara the Web Diviner",
+    "role": "Perfect Veil / Backup Reviver / Equalize HP",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "eAPMlvz2D0k",
+  "url": "https://www.youtube.com/watch?v=eAPMlvz2D0k",
+  "title": "WE 4X'd HIS CLAN BOSS DAMAGE! Hydra Takeover Tips - (Also Cooking With Cob)",
+  "channel": "EPYRE Cob - RAID Shadow Legends",
+  "age_days": 6,
+  "team_index": 1,
+  "mode": "hydra",
+  "difficulty": "nightmare",
+  "faction_crypt": null,
+  "timestamp": "19:22",
+  "confidence": "high",
+  "strategy": "High-offense Hydra composition combining huge nuking from The Tin Woodman and The Cowardly Lion with Fervor ally attacks and Cursed set Hex from Uugo.",
+  "owned": 2,
+  "size": 6,
+  "champions": [
+   {
+    "name": "Authoratrix Lamasu",
+    "role": "Speed Aura, Block Buffs, Turn Meter Boost, Cooldown Reset",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Bayek",
+    "role": "Provoke, Decrease ACC, Decrease RES",
+    "build_notes": "9-piece Feral set",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Mavara the Web Diviner",
+    "role": "Fervor, Ally Attack support, Increase RES, Strengthen",
+    "build_notes": "9-piece Protection set, 294 SPD, Harp of Kasbiel relic",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "The Cowardly Lion",
+    "role": "Damage, Increase DEF, Fervor, Counterattack, Reflect Damage",
+    "build_notes": "Savage gear",
+    "status": "owned",
+    "owned_as": "The Cowardly Lion"
+   },
+   {
+    "name": "The Tin Woodman",
+    "role": "Main Damage Dealer / Nuker",
+    "build_notes": "Savage set, 285% Crit DMG, Malefic Talon relic",
+    "status": "owned",
+    "owned_as": "The Tin Woodman"
+   },
+   {
+    "name": "Uugo",
+    "role": "Decrease DEF, Block Buffs, Heal/Revive",
+    "build_notes": "Cursed set for Hex debuff",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "hyrmeyGJZPk",
+  "url": "https://www.youtube.com/watch?v=hyrmeyGJZPk",
+  "title": "DON'T Build VALERIA Until You Watch This",
+  "channel": "ASH: RAID Shadow Legends",
+  "age_days": 8,
+  "team_index": 1,
+  "mode": "arena",
+  "difficulty": null,
+  "faction_crypt": null,
+  "timestamp": "03:14",
+  "confidence": "medium",
+  "strategy": null,
+  "owned": 1,
+  "size": 4,
+  "champions": [
+   {
+    "name": "Siphi the Lost Bride",
+    "role": "Support",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Conan the Barbarian",
+    "role": "Damage Dealer",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Valeria",
+    "role": "Turn Meter Control / Skill Cooldown Increase / Decrease SPD",
+    "status": "owned",
+    "owned_as": "Valeria"
+   },
+   {
+    "name": "unclear",
+    "role": "Damage Dealer",
+    "status": "unclear",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "_Em6eIkht3U",
+  "url": "https://www.youtube.com/watch?v=_Em6eIkht3U",
+  "title": "TRY THESE 3 BUILDS! FREE LOGIN VALERIA SHOWCASE AND GUIDE! | RAID: SHADOW LEGENDS",
+  "channel": "Boozor",
+  "age_days": 7,
+  "team_index": 3,
+  "mode": "arena",
+  "difficulty": null,
+  "faction_crypt": null,
+  "timestamp": "18:27",
+  "confidence": "high",
+  "strategy": null,
+  "owned": 1,
+  "size": 4,
+  "champions": [
+   {
+    "name": "Marius",
+    "role": "Leader / Control / Damage",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Valeria",
+    "role": "Support / Lockout / Cleanse",
+    "build_notes": "High Speed, Intimidating Presence blessing, Hallowed Hilt relic",
+    "status": "owned",
+    "owned_as": "Valeria"
+   },
+   {
+    "name": "Marius",
+    "role": "Damage / Control",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Donnie",
+    "role": "Support / Control",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "_Em6eIkht3U",
+  "url": "https://www.youtube.com/watch?v=_Em6eIkht3U",
+  "title": "TRY THESE 3 BUILDS! FREE LOGIN VALERIA SHOWCASE AND GUIDE! | RAID: SHADOW LEGENDS",
+  "channel": "Boozor",
+  "age_days": 7,
+  "team_index": 4,
+  "mode": "arena",
+  "difficulty": null,
+  "faction_crypt": null,
+  "timestamp": "27:03",
+  "confidence": "high",
+  "strategy": null,
+  "owned": 1,
+  "size": 4,
+  "champions": [
+   {
+    "name": "Marius",
+    "role": "Leader / Control",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Valeria",
+    "role": "Support / Lockout / Turn Meter Boost",
+    "status": "owned",
+    "owned_as": "Valeria"
+   },
+   {
+    "name": "Conan",
+    "role": "Damage / Nuker",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Donnie",
+    "role": "Support / Protect",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "_Em6eIkht3U",
+  "url": "https://www.youtube.com/watch?v=_Em6eIkht3U",
+  "title": "TRY THESE 3 BUILDS! FREE LOGIN VALERIA SHOWCASE AND GUIDE! | RAID: SHADOW LEGENDS",
+  "channel": "Boozor",
+  "age_days": 7,
+  "team_index": 5,
+  "mode": "arena",
+  "difficulty": null,
+  "faction_crypt": null,
+  "timestamp": "29:08",
+  "confidence": "high",
+  "strategy": null,
+  "owned": 1,
+  "size": 4,
+  "champions": [
+   {
+    "name": "Marius",
+    "role": "Leader / Control",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Valeria",
+    "role": "Support / Lockout / Cleanse",
+    "status": "owned",
+    "owned_as": "Valeria"
+   },
+   {
+    "name": "Conan",
+    "role": "Damage / Nuker",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Donnie",
+    "role": "Support / Protect",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "YP8t0OhNDwc",
+  "url": "https://www.youtube.com/watch?v=YP8t0OhNDwc",
+  "title": "DID I WASTE MY TIME Maxing THIS Legendary? Raid Shadow Legends",
+  "channel": "EPYRE Cob - RAID Shadow Legends",
+  "age_days": 7,
+  "team_index": 0,
+  "mode": "arena",
+  "difficulty": null,
+  "faction_crypt": null,
+  "timestamp": "02:48",
+  "confidence": "high",
+  "strategy": "Live Arena battle using Queen of Hearts ally attack to trigger Theimios A1 double-hit provokes through God-stacks.",
+  "owned": 1,
+  "size": 4,
+  "champions": [
+   {
+    "name": "Olynyx",
+    "role": "Speed Lead, Block Active Skills",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Queen of Hearts",
+    "role": "Ally Attack",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Theimios the Everdrinker",
+    "role": "Provoke, Buff Strip, Poison",
+    "build_notes": "9-piece Mercurial set, Wand of Submission relic, High Speed/Accuracy",
+    "status": "owned",
+    "owned_as": "Theimios the Everdrinker"
+   },
+   {
+    "name": "He-Man",
+    "role": "Damage",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "YP8t0OhNDwc",
+  "url": "https://www.youtube.com/watch?v=YP8t0OhNDwc",
+  "title": "DID I WASTE MY TIME Maxing THIS Legendary? Raid Shadow Legends",
+  "channel": "EPYRE Cob - RAID Shadow Legends",
+  "age_days": 7,
+  "team_index": 1,
+  "mode": "arena",
+  "difficulty": null,
+  "faction_crypt": null,
+  "timestamp": "07:00",
+  "confidence": "high",
+  "strategy": "Live Arena stall and control strategy relying on Theimios passive evasion boosted by poison debuffs to outlast the enemy team.",
+  "owned": 1,
+  "size": 4,
+  "champions": [
+   {
+    "name": "Olynyx",
+    "role": "Block Active Skills, Control",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Queen of Hearts",
+    "role": "Ally Attack",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Theimios the Everdrinker",
+    "role": "Provoke, Poison, Evade",
+    "build_notes": "9-piece Mercurial set, Wand of Submission relic",
+    "status": "owned",
+    "owned_as": "Theimios the Everdrinker"
+   },
+   {
+    "name": "Mavara the Web Diviner",
+    "role": "Speed Lead, Revive, Healer",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "YP8t0OhNDwc",
+  "url": "https://www.youtube.com/watch?v=YP8t0OhNDwc",
+  "title": "DID I WASTE MY TIME Maxing THIS Legendary? Raid Shadow Legends",
+  "channel": "EPYRE Cob - RAID Shadow Legends",
+  "age_days": 7,
+  "team_index": 2,
+  "mode": "arena",
+  "difficulty": null,
+  "faction_crypt": null,
+  "timestamp": "11:35",
+  "confidence": "high",
+  "strategy": "Classic Arena fast offense team utilizing Eostrid for turn meter control and Karnage for high burst damage.",
+  "owned": 1,
+  "size": 4,
+  "champions": [
+   {
+    "name": "Karnage the Anarchist",
+    "role": "Speed Lead, Damage",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Eostrid Dreamsong",
+    "role": "Turn Meter Boost, Speed Buff",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Theimios the Everdrinker",
+    "role": "Provoke, Buff Strip",
+    "status": "owned",
+    "owned_as": "Theimios the Everdrinker"
+   },
+   {
+    "name": "Embrys",
+    "role": "Control, Damage",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "YP8t0OhNDwc",
+  "url": "https://www.youtube.com/watch?v=YP8t0OhNDwc",
+  "title": "DID I WASTE MY TIME Maxing THIS Legendary? Raid Shadow Legends",
+  "channel": "EPYRE Cob - RAID Shadow Legends",
+  "age_days": 7,
+  "team_index": 3,
+  "mode": "arena",
+  "difficulty": null,
+  "faction_crypt": null,
+  "timestamp": "13:48",
+  "confidence": "high",
+  "strategy": "Classic Arena battle against high power team, using Theimios provokes and high evade chance to wear down enemy damage dealers.",
+  "owned": 1,
+  "size": 4,
+  "champions": [
+   {
+    "name": "Karnage the Anarchist",
+    "role": "Speed Lead, Damage",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Eostrid Dreamsong",
+    "role": "Turn Meter Boost, Speed Buff",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Theimios the Everdrinker",
+    "role": "Provoke, Poison, Evade",
+    "status": "owned",
+    "owned_as": "Theimios the Everdrinker"
+   },
+   {
+    "name": "Embrys",
+    "role": "Control, Damage",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "GrwqNTC0YDA",
+  "url": "https://www.youtube.com/watch?v=GrwqNTC0YDA",
+  "title": "CONAN TESTED!!! (NOT WHAT I EXPECTED!!) | RAID: Shadow Legends",
+  "channel": "Nub Raids",
+  "age_days": 13,
+  "team_index": 3,
+  "mode": "arena",
+  "difficulty": "Classic Arena",
+  "faction_crypt": null,
+  "timestamp": "23:45",
+  "confidence": "high",
+  "strategy": "Testing Conan and Valeria synergy in Classic Arena PvP combat.",
+  "owned": 1,
+  "size": 4,
+  "champions": [
+   {
+    "name": "Mavara",
+    "role": "Speed Aura / Support",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Valeria",
+    "role": "Support / Turn Meter",
+    "status": "owned",
+    "owned_as": "Valeria"
+   },
+   {
+    "name": "Conan",
+    "role": "Damage",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Marius",
+    "role": "Control / Strip",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "GrwqNTC0YDA",
+  "url": "https://www.youtube.com/watch?v=GrwqNTC0YDA",
+  "title": "CONAN TESTED!!! (NOT WHAT I EXPECTED!!) | RAID: Shadow Legends",
+  "channel": "Nub Raids",
+  "age_days": 13,
+  "team_index": 1,
+  "mode": "dungeon",
+  "difficulty": "Dragon's Lair Stage 10",
+  "faction_crypt": null,
+  "timestamp": "06:08",
+  "confidence": "high",
+  "strategy": "Testing Conan's synergy and damage boost with Valeria.",
+  "owned": 1,
+  "size": 4,
+  "champions": [
+   {
+    "name": "Siphi",
+    "role": "Support",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Conan",
+    "role": "Damage",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Narses",
+    "role": "Damage",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Valeria",
+    "role": "Support",
+    "status": "owned",
+    "owned_as": "Valeria"
+   }
+  ]
+ },
+ {
+  "video_id": "hyrmeyGJZPk",
+  "url": "https://www.youtube.com/watch?v=hyrmeyGJZPk",
+  "title": "DON'T Build VALERIA Until You Watch This",
+  "channel": "ASH: RAID Shadow Legends",
+  "age_days": 8,
+  "team_index": 0,
+  "mode": "demon_lord",
+  "difficulty": null,
+  "faction_crypt": null,
+  "timestamp": "08:08",
+  "confidence": "high",
+  "strategy": null,
+  "owned": 1,
+  "size": 5,
+  "champions": [
+   {
+    "name": "Valeria",
+    "role": "Support",
+    "build_notes": "Gear showcased in 9-piece Protection set; prioritizes Speed, Accuracy, and survivability stats",
+    "status": "owned",
+    "owned_as": "Valeria"
+   },
+   {
+    "name": "Conan the Barbarian",
+    "role": "Damage Dealer",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Lydia the Soulseeker",
+    "role": "Debuffer / Support",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Michinaki",
+    "role": "Damage Dealer / Debuffer",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Gnut",
+    "role": "Damage Dealer / Enemy MAX HP Nuker",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "mRZh8NTxIJ4",
+  "url": "https://www.youtube.com/watch?v=mRZh8NTxIJ4",
+  "title": "If You Have This EPIC... BUILD Her for HYDRA! | Stonebound Thisbe Guide",
+  "channel": "YST",
+  "age_days": 3,
+  "team_index": 0,
+  "mode": "dungeon",
+  "difficulty": "Spider Hard Stage 10",
+  "faction_crypt": null,
+  "timestamp": "07:50",
+  "confidence": "high",
+  "strategy": "Stonebound Thisbe applies Hex and Block Buffs to enable splash damage onto all spiderlings when Gnut and Mikey deal massive single-target/AOE nukes.",
+  "owned": 1,
+  "size": 5,
+  "champions": [
+   {
+    "name": "Glaicad",
+    "role": "Support / Turn Meter / Shields",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Stonebound Thisbe",
+    "role": "Hex / Block Buffs / Turn Meter / Heal",
+    "build_notes": "Built in 9-piece Feral set with high ACC (297+), Speed (260), and HP/DEF.",
+    "status": "owned",
+    "owned_as": "Stonebound Thisbe"
+   },
+   {
+    "name": "Artak",
+    "role": "HP Burn / Debuffer",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Michelangelo",
+    "role": "Damage / Debuffer",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Gnut",
+    "role": "Main Nuker / Max HP Damage",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "_Em6eIkht3U",
+  "url": "https://www.youtube.com/watch?v=_Em6eIkht3U",
+  "title": "TRY THESE 3 BUILDS! FREE LOGIN VALERIA SHOWCASE AND GUIDE! | RAID: SHADOW LEGENDS",
+  "channel": "Boozor",
+  "age_days": 7,
+  "team_index": 0,
+  "mode": "dungeon",
+  "difficulty": "Hard Stage 10",
+  "faction_crypt": null,
+  "timestamp": "07:41",
+  "confidence": "high",
+  "strategy": null,
+  "owned": 1,
+  "size": 5,
+  "champions": [
+   {
+    "name": "Valeria",
+    "role": "Support / Lockout / Turn Meter Control",
+    "build_notes": "Perception, Feral, and Protection sets, Brimstone blessing, Golden Elixir relic",
+    "status": "owned",
+    "owned_as": "Valeria"
+   },
+   {
+    "name": "Dracomorph",
+    "role": "Debuffer / Damage",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Harima",
+    "role": "Damage / Control",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Lady Mikage",
+    "role": "Support / Ally Attack",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Mavara",
+    "role": "Support",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "_Em6eIkht3U",
+  "url": "https://www.youtube.com/watch?v=_Em6eIkht3U",
+  "title": "TRY THESE 3 BUILDS! FREE LOGIN VALERIA SHOWCASE AND GUIDE! | RAID: SHADOW LEGENDS",
+  "channel": "Boozor",
+  "age_days": 7,
+  "team_index": 2,
+  "mode": "faction_wars",
+  "difficulty": "Stage 21",
+  "faction_crypt": "Barbarians",
+  "timestamp": "12:57",
+  "confidence": "high",
+  "strategy": null,
+  "owned": 1,
+  "size": 5,
+  "champions": [
+   {
+    "name": "Valeria",
+    "role": "Support / Lockout / Turn Meter Boost",
+    "build_notes": "Relentless and Impulse sets, Harp of Kasbiel relic",
+    "status": "owned",
+    "owned_as": "Valeria"
+   },
+   {
+    "name": "Freyja",
+    "role": "Turn Meter Boost / Support",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Armanz",
+    "role": "Control / Stun",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Thor",
+    "role": "Damage",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Donatello",
+    "role": "Support",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "mRZh8NTxIJ4",
+  "url": "https://www.youtube.com/watch?v=mRZh8NTxIJ4",
+  "title": "If You Have This EPIC... BUILD Her for HYDRA! | Stonebound Thisbe Guide",
+  "channel": "YST",
+  "age_days": 3,
+  "team_index": 3,
+  "mode": "other",
+  "difficulty": "Floor 119",
+  "faction_crypt": null,
+  "timestamp": "17:09",
+  "confidence": "high",
+  "strategy": "Wave clear showcase in Doom Tower using Stonebound Thisbe to lock down enemy wave buffs and speed up wave clearance.",
+  "owned": 1,
+  "size": 5,
+  "champions": [
+   {
+    "name": "Duchess Lilitu",
+    "role": "Veil / Revive / Support",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Stonebound Thisbe",
+    "role": "Block Buffs / Hex / Turn Meter",
+    "status": "owned",
+    "owned_as": "Stonebound Thisbe"
+   },
+   {
+    "name": "Vulkanos Fjurm",
+    "role": "Damage Dealer",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Karnage the Anarchist",
+    "role": "Damage / Debuffer",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Cruetraxa",
+    "role": "Single Target Nuker",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "mRZh8NTxIJ4",
+  "url": "https://www.youtube.com/watch?v=mRZh8NTxIJ4",
+  "title": "If You Have This EPIC... BUILD Her for HYDRA! | Stonebound Thisbe Guide",
+  "channel": "YST",
+  "age_days": 3,
+  "team_index": 2,
+  "mode": "hydra",
+  "difficulty": "Brutal",
+  "faction_crypt": null,
+  "timestamp": "15:43",
+  "confidence": "high",
+  "strategy": "Quick Battle test substituting Stonebound Thisbe in place of Lamassu to provide Hex and Block Buffs, enabling Ninja to deal massive damage.",
+  "owned": 1,
+  "size": 6,
+  "champions": [
+   {
+    "name": "Stonebound Thisbe",
+    "role": "Block Buffs / Hex / Turn Meter Fill",
+    "status": "owned",
+    "owned_as": "Stonebound Thisbe"
+   },
+   {
+    "name": "Graazur",
+    "role": "Tank / Support / Shield",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Mavara the Web Diviner",
+    "role": "Perfect Veil / Reviver",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Lydia the Deathsiren",
+    "role": "Weaken / Decrease DEF / Support",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Lady Mikage",
+    "role": "Ally Attack / Buff Extension",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Ninja",
+    "role": "Primary Damage Dealer",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "wNc5YmHc5iI",
+  "url": "https://www.youtube.com/watch?v=wNc5YmHc5iI",
+  "title": "TAKEN TOO FAR? CHIMERA TRICK FOR MAX RELICS | RAID SHADOW LEGENDS",
+  "channel": "Cold Brew Gaming",
+  "age_days": 2,
+  "team_index": 0,
+  "mode": "chimera",
+  "difficulty": "Ultra-Nightmare",
+  "faction_crypt": null,
+  "timestamp": "14:58",
+  "confidence": "high",
+  "strategy": "Automated Smart Battle via Gestal Optimizer with custom conditions to fulfill required Chimera trials and maximize materials.",
+  "owned": 0,
+  "size": 5,
+  "champions": [
+   {
+    "name": "Elva Autumnborn",
+    "role": "Leader / Speed Aura / Support / Revive",
+    "build_notes": "High speed and resistance, protective gear",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Marius the Gallant",
+    "role": "Turn Meter Control / Defense / Support",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Helicath",
+    "role": "Block Damage / Shield / Defense",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Riho Bone-spear",
+    "role": "Cleanse / Debuffs / Heal",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Lydia the Death-siren",
+    "role": "Decrease DEF / Weaken / Support",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "GrwqNTC0YDA",
+  "url": "https://www.youtube.com/watch?v=GrwqNTC0YDA",
+  "title": "CONAN TESTED!!! (NOT WHAT I EXPECTED!!) | RAID: Shadow Legends",
+  "channel": "Nub Raids",
+  "age_days": 13,
+  "team_index": 0,
+  "mode": "dungeon",
+  "difficulty": "Dragon's Lair Stage 10",
+  "faction_crypt": null,
+  "timestamp": "00:05",
+  "confidence": "high",
+  "strategy": "Damage comparison testing on Dragon's Lair stage 10.",
+  "owned": 0,
+  "size": 3,
+  "champions": [
+   {
+    "name": "Siphi",
+    "role": "Support",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Conan",
+    "role": "Damage",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Narses",
+    "role": "Damage",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ },
+ {
+  "video_id": "eAPMlvz2D0k",
+  "url": "https://www.youtube.com/watch?v=eAPMlvz2D0k",
+  "title": "WE 4X'd HIS CLAN BOSS DAMAGE! Hydra Takeover Tips - (Also Cooking With Cob)",
+  "channel": "EPYRE Cob - RAID Shadow Legends",
+  "age_days": 6,
+  "team_index": 0,
+  "mode": "hydra",
+  "difficulty": "nightmare",
+  "faction_crypt": null,
+  "timestamp": "03:33",
+  "confidence": "high",
+  "strategy": "Defensive survival team lacking direct damage dealer focus, leading to low overall damage before champions get devoured.",
+  "owned": 0,
+  "size": 6,
+  "champions": [
+   {
+    "name": "Authoratrix Lamasu",
+    "role": "Speed Aura, Block Buffs, Turn Meter Boost, Cooldown Reset",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Bayek",
+    "role": "Provoke, Decrease ACC, Decrease RES",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Mavara the Web Diviner",
+    "role": "Increase RES, Strengthen, Fervor",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Pelops",
+    "role": "Shields, HP Burn",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Glorious Pallas",
+    "role": "Cleanse, Block Debuffs, Fervor",
+    "status": "missing",
+    "owned_as": null
+   },
+   {
+    "name": "Mikey",
+    "role": "Debuff Spread, Decrease ATK",
+    "status": "missing",
+    "owned_as": null
+   }
+  ]
+ }
+]

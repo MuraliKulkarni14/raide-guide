@@ -1,0 +1,167 @@
+{
+ "video_id": "mRZh8NTxIJ4",
+ "url": "https://www.youtube.com/watch?v=mRZh8NTxIJ4",
+ "title": "If You Have This EPIC... BUILD Her for HYDRA! | Stonebound Thisbe Guide",
+ "channel": "YST",
+ "published": "2026-12-03T16:31:27Z",
+ "age_days": 3,
+ "views": 18710,
+ "tags": [
+  "champion:Stonebound Thisbe",
+  "hydra"
+ ],
+ "model": "gemini-3.6-flash",
+ "watched_on": "2026-12-07",
+ "extraction": {
+  "teams": [
+   {
+    "mode": "dungeon",
+    "champions": [
+     {
+      "name": "Glaicad",
+      "role": "Support / Turn Meter / Shields"
+     },
+     {
+      "name": "Stonebound Thisbe",
+      "role": "Hex / Block Buffs / Turn Meter / Heal",
+      "build_notes": "Built in 9-piece Feral set with high ACC (297+), Speed (260), and HP/DEF."
+     },
+     {
+      "name": "Artak",
+      "role": "HP Burn / Debuffer"
+     },
+     {
+      "name": "Michelangelo",
+      "role": "Damage / Debuffer"
+     },
+     {
+      "name": "Gnut",
+      "role": "Main Nuker / Max HP Damage"
+     }
+    ],
+    "confidence": "high",
+    "difficulty": "Spider Hard Stage 10",
+    "result": "Victory (38s)",
+    "strategy": "Stonebound Thisbe applies Hex and Block Buffs to enable splash damage onto all spiderlings when Gnut and Mikey deal massive single-target/AOE nukes.",
+    "timestamp": "07:50"
+   },
+   {
+    "mode": "hydra",
+    "champions": [
+     {
+      "name": "Dorothy Gale",
+      "role": "Decrease ACC / Decrease DEF / Buff Steal"
+     },
+     {
+      "name": "Eostrid Dreamsong",
+      "role": "Weaken / Decrease Speed / Increase Speed"
+     },
+     {
+      "name": "Harima",
+      "role": "Damage Dealer"
+     },
+     {
+      "name": "Ash'nar",
+      "role": "Provoker / Damage Dealer"
+     },
+     {
+      "name": "Stonebound Thisbe",
+      "role": "Block Buffs / Hex / Turn Meter Fill / Heal"
+     },
+     {
+      "name": "Mavara the Web Diviner",
+      "role": "Perfect Veil / Backup Reviver / Equalize HP"
+     }
+    ],
+    "confidence": "high",
+    "difficulty": "Nightmare",
+    "result": "486.41M Damage Dealt",
+    "strategy": "Full auto run using Stonebound Thisbe's Hex and passive damage increase combined with Block Buffs to stop Hydra heads from spreading or gaining buffs.",
+    "timestamp": "09:33"
+   },
+   {
+    "mode": "hydra",
+    "champions": [
+     {
+      "name": "Stonebound Thisbe",
+      "role": "Block Buffs / Hex / Turn Meter Fill"
+     },
+     {
+      "name": "Graazur",
+      "role": "Tank / Support / Shield"
+     },
+     {
+      "name": "Mavara the Web Diviner",
+      "role": "Perfect Veil / Reviver"
+     },
+     {
+      "name": "Lydia the Deathsiren",
+      "role": "Weaken / Decrease DEF / Support"
+     },
+     {
+      "name": "Lady Mikage",
+      "role": "Ally Attack / Buff Extension"
+     },
+     {
+      "name": "Ninja",
+      "role": "Primary Damage Dealer"
+     }
+    ],
+    "confidence": "high",
+    "difficulty": "Brutal",
+    "result": "604.95M Damage Dealt",
+    "strategy": "Quick Battle test substituting Stonebound Thisbe in place of Lamassu to provide Hex and Block Buffs, enabling Ninja to deal massive damage.",
+    "timestamp": "15:43"
+   },
+   {
+    "mode": "other",
+    "champions": [
+     {
+      "name": "Duchess Lilitu",
+      "role": "Veil / Revive / Support"
+     },
+     {
+      "name": "Stonebound Thisbe",
+      "role": "Block Buffs / Hex / Turn Meter"
+     },
+     {
+      "name": "Vulkanos Fjurm",
+      "role": "Damage Dealer"
+     },
+     {
+      "name": "Karnage the Anarchist",
+      "role": "Damage / Debuffer"
+     },
+     {
+      "name": "Cruetraxa",
+      "role": "Single Target Nuker"
+     }
+    ],
+    "confidence": "high",
+    "difficulty": "Floor 119",
+    "result": "Victory (2m 14s)",
+    "strategy": "Wave clear showcase in Doom Tower using Stonebound Thisbe to lock down enemy wave buffs and speed up wave clearance.",
+    "timestamp": "17:09"
+   }
+  ],
+  "summary": "This video is a detailed champion guide for Stonebound Thisbe in Raid: Shadow Legends, highlighting her kit, masteries, gear builds, and showcasing her utility in Spider Hard 10, Hydra Clan Boss (Nightmare & Brutal), and Doom Tower Hard Floor 119.",
+  "unclear": [],
+  "usage": {
+   "promptTokenCount": 121016,
+   "candidatesTokenCount": 1205,
+   "totalTokenCount": 123355,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 436
+    },
+    {
+     "modality": "VIDEO",
+     "tokenCount": 120580
+    }
+   ],
+   "thoughtsTokenCount": 1134,
+   "serviceTier": "standard"
+  }
+ }
+}

@@ -79,23 +79,34 @@ class QuotaExhausted(Exception):
 
 
 class ModelBusy(Exception):
-    """503 overload on this model: try the next one."""
+    """503 overload, or 404 (model retired for new users): try the next one."""
+
+
+PRIORITY = ("hydra", "demon_lord", "chimera", "faction_wars")
 
 
 def select(cands):
-    per_mode = {}
-    chosen = []
-    for c in cands:  # already ranked by scout
-        if (CACHE / f"{c['video_id']}.json").exists():
-            continue
-        modes = {t.split(":")[0] for t in c["tags"]}
-        mode = next((m for m in CONFIG["modes"] if m in modes), "champion")
-        if per_mode.get(mode, 0) >= CONFIG["videos_to_watch_per_mode"]:
-            continue
-        per_mode[mode] = per_mode.get(mode, 0) + 1
-        chosen.append(c)
-        if len(chosen) >= CONFIG["max_videos_to_watch_total"]:
-            break
+    """Priority modes (Hydra, Demon Lord, Chimera, Faction Wars) get their slots first;
+    champion-query videos only fill what is left."""
+    fresh = [c for c in cands if not (CACHE / f"{c['video_id']}.json").exists()]
+
+    def mode_of(c):
+        tags = {t.split(":")[0] for t in c["tags"]}
+        return next((m for m in PRIORITY if m in tags), next((m for m in CONFIG["modes"] if m in tags), "champion"))
+
+    per_mode, chosen = {}, []
+    cap, total = CONFIG["videos_to_watch_per_mode"], CONFIG["max_videos_to_watch_total"]
+    for pass_modes in (PRIORITY, None):  # pass 1: priority modes only; pass 2: everything else
+        for c in fresh:  # already ranked by scout
+            if len(chosen) >= total or c in chosen:
+                continue
+            mode = mode_of(c)
+            if pass_modes and mode not in pass_modes:
+                continue
+            if per_mode.get(mode, 0) >= cap:
+                continue
+            per_mode[mode] = per_mode.get(mode, 0) + 1
+            chosen.append(c)
     return chosen
 
 
@@ -118,6 +129,8 @@ def watch(model, c):
             break
         except RuntimeError as e:
             msg = str(e)
+            if "HTTP 404" in msg:
+                raise ModelBusy(msg) from None  # retired / unavailable model
             if "HTTP 503" in msg:
                 if attempt == 1:
                     raise ModelBusy(msg) from None
@@ -138,8 +151,10 @@ def main(date):
     rd = run_dir(date)
     cands = json.loads((rd / "candidates.json").read_text())
     CACHE.mkdir(parents=True, exist_ok=True)
-    models = model_candidates()
+    all_models = model_candidates()
+    models = list(all_models)
     model = models.pop(0)
+    cycles = 0
     chosen = select(cands)
     print(f"watch: model {model}, {len(chosen)} new videos (free tier only: {CONFIG.get('free_tier_only', True)})")
     results = []
@@ -154,6 +169,13 @@ def main(date):
                 if models:
                     model = models.pop(0)
                     print(f"  model overloaded, trying {model}")
+                    continue
+                if cycles < 1:  # every model busy: wait, then try the list once more
+                    cycles += 1
+                    models = list(all_models)
+                    model = models.pop(0)
+                    print(f"  every model busy, waiting 120s and retrying with {model}")
+                    time.sleep(120)
                     continue
                 print(f"  FAILED {c['video_id']}: every model overloaded")
                 ext = False

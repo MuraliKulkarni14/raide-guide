@@ -1,0 +1,90 @@
+{
+ "video_id": "hyrmeyGJZPk",
+ "url": "https://www.youtube.com/watch?v=hyrmeyGJZPk",
+ "title": "DON'T Build VALERIA Until You Watch This",
+ "channel": "ASH: RAID Shadow Legends",
+ "published": "2026-11-28T20:44:48Z",
+ "age_days": 8,
+ "views": 102633,
+ "tags": [
+  "champion:Valeria raid"
+ ],
+ "model": "gemini-3.8-flash",
+ "watched_on": "2026-12-07",
+ "extraction": {
+  "teams": [
+   {
+    "mode": "demon_lord",
+    "champions": [
+     {
+      "name": "Valeria",
+      "role": "Support",
+      "build_notes": "Gear showcased in 9-piece Protection set; prioritizes Speed, Accuracy, and survivability stats"
+     },
+     {
+      "name": "Conan the Barbarian",
+      "role": "Damage Dealer"
+     },
+     {
+      "name": "Lydia the Soulseeker",
+      "role": "Debuffer / Support"
+     },
+     {
+      "name": "Michinaki",
+      "role": "Damage Dealer / Debuffer"
+     },
+     {
+      "name": "Gnut",
+      "role": "Damage Dealer / Enemy MAX HP Nuker"
+     }
+    ],
+    "confidence": "high",
+    "timestamp": "08:08"
+   },
+   {
+    "mode": "arena",
+    "champions": [
+     {
+      "name": "Siphi the Lost Bride",
+      "role": "Support"
+     },
+     {
+      "name": "Conan the Barbarian",
+      "role": "Damage Dealer"
+     },
+     {
+      "name": "Valeria",
+      "role": "Turn Meter Control / Skill Cooldown Increase / Decrease SPD"
+     },
+     {
+      "name": "unclear",
+      "role": "Damage Dealer"
+     }
+    ],
+    "confidence": "medium",
+    "timestamp": "03:14"
+   }
+  ],
+  "summary": "Ash provides a comprehensive guide for the legendary champion Valeria, showcasing her skills in Clan Boss and Classic Arena gameplay clips alongside gear builds (Shield/Perception, Protection, Relentless, All-Out Speed, Stone Skin/Supersonic, and Mercurial), masteries, relics, and blessings.",
+  "unclear": [
+   "Fourth champion in the arena battle clip is not clearly identifiable."
+  ],
+  "usage": {
+   "promptTokenCount": 104261,
+   "candidatesTokenCount": 470,
+   "totalTokenCount": 109088,
+   "promptTokensDetails": [
+    {
+     "modality": "VIDEO",
+     "tokenCount": 103914
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 347
+    }
+   ],
+   "thoughtsTokenCount": 4357,
+   "serviceTier": "standard"
+  }
+ }
+}

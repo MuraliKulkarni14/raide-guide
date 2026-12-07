@@ -29,3 +29,8 @@
 ## 2026-12-07 (first Gemini test)
 - Gemini watched "Fenax & Coldheart Beat Fire Knight Hard 10 in 7 Turns!" (SMZ Plays): actual team Thor Faehammer, Grand Oak Padraig, Coldheart, Mad Hatter, Fenax (3 not owned). Plan FK row corrected; title-only guesses are not reliable.
 - watch.py: 503 overload waits once, then falls back to the next model.
+
+## 2026-12-07 (first pipeline run)
+- First full weekly run: 9 videos watched, 23 teams extracted, and none can be copied with the owned roster (best: 2/6). Summary in `research/2026-12-07-weekly.md`.
+- Plan: no lineup changes. Added video-verified notes (Thisbe + Dorothy in Hydra, Tin Woodman as Hydra nuker, Scyl + Valeria at FW Stage 21). Valeria moves to the front of the FW gaps.
+- watch.py: a 404 (retired model) now falls back to the next model, with one wait-and-retry cycle when every model is busy. Selection fills the priority modes first.

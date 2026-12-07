@@ -1,0 +1,199 @@
+{
+ "video_id": "_Em6eIkht3U",
+ "url": "https://www.youtube.com/watch?v=_Em6eIkht3U",
+ "title": "TRY THESE 3 BUILDS! FREE LOGIN VALERIA SHOWCASE AND GUIDE! | RAID: SHADOW LEGENDS",
+ "channel": "Boozor",
+ "published": "2026-11-29T11:00:39Z",
+ "age_days": 7,
+ "views": 18592,
+ "tags": [
+  "champion:Valeria raid",
+  "faction_wars"
+ ],
+ "model": "gemini-3.6-flash",
+ "watched_on": "2026-12-07",
+ "extraction": {
+  "teams": [
+   {
+    "mode": "dungeon",
+    "champions": [
+     {
+      "name": "Valeria",
+      "role": "Support / Lockout / Turn Meter Control",
+      "build_notes": "Perception, Feral, and Protection sets, Brimstone blessing, Golden Elixir relic"
+     },
+     {
+      "name": "Dracomorph",
+      "role": "Debuffer / Damage"
+     },
+     {
+      "name": "Harima",
+      "role": "Damage / Control"
+     },
+     {
+      "name": "Lady Mikage",
+      "role": "Support / Ally Attack"
+     },
+     {
+      "name": "Mavara",
+      "role": "Support"
+     }
+    ],
+    "confidence": "high",
+    "difficulty": "Hard Stage 10",
+    "result": "Victory",
+    "timestamp": "07:41"
+   },
+   {
+    "mode": "dungeon",
+    "champions": [
+     {
+      "name": "Valeria",
+      "role": "Support / Turn Meter Control / Increase SPD"
+     },
+     {
+      "name": "Coldheart",
+      "role": "Turn Meter Control / Max HP Damage"
+     },
+     {
+      "name": "Coldheart",
+      "role": "Turn Meter Control / Max HP Damage"
+     },
+     {
+      "name": "Michinaki",
+      "role": "Debuffer / Damage"
+     },
+     {
+      "name": "Lady Mikage",
+      "role": "Support / Ally Attack"
+     }
+    ],
+    "confidence": "high",
+    "difficulty": "Stage 25",
+    "result": "Victory",
+    "timestamp": "09:19"
+   },
+   {
+    "mode": "faction_wars",
+    "champions": [
+     {
+      "name": "Valeria",
+      "role": "Support / Lockout / Turn Meter Boost",
+      "build_notes": "Relentless and Impulse sets, Harp of Kasbiel relic"
+     },
+     {
+      "name": "Freyja",
+      "role": "Turn Meter Boost / Support"
+     },
+     {
+      "name": "Armanz",
+      "role": "Control / Stun"
+     },
+     {
+      "name": "Thor",
+      "role": "Damage"
+     },
+     {
+      "name": "Donatello",
+      "role": "Support"
+     }
+    ],
+    "confidence": "high",
+    "difficulty": "Stage 21",
+    "faction_crypt": "Barbarians",
+    "timestamp": "12:57"
+   },
+   {
+    "mode": "arena",
+    "champions": [
+     {
+      "name": "Marius",
+      "role": "Leader / Control / Damage"
+     },
+     {
+      "name": "Valeria",
+      "role": "Support / Lockout / Cleanse",
+      "build_notes": "High Speed, Intimidating Presence blessing, Hallowed Hilt relic"
+     },
+     {
+      "name": "Marius",
+      "role": "Damage / Control"
+     },
+     {
+      "name": "Donnie",
+      "role": "Support / Control"
+     }
+    ],
+    "confidence": "high",
+    "result": "Victory",
+    "timestamp": "18:27"
+   },
+   {
+    "mode": "arena",
+    "champions": [
+     {
+      "name": "Marius",
+      "role": "Leader / Control"
+     },
+     {
+      "name": "Valeria",
+      "role": "Support / Lockout / Turn Meter Boost"
+     },
+     {
+      "name": "Conan",
+      "role": "Damage / Nuker"
+     },
+     {
+      "name": "Donnie",
+      "role": "Support / Protect"
+     }
+    ],
+    "confidence": "high",
+    "result": "Victory",
+    "timestamp": "27:03"
+   },
+   {
+    "mode": "arena",
+    "champions": [
+     {
+      "name": "Marius",
+      "role": "Leader / Control"
+     },
+     {
+      "name": "Valeria",
+      "role": "Support / Lockout / Cleanse"
+     },
+     {
+      "name": "Conan",
+      "role": "Damage / Nuker"
+     },
+     {
+      "name": "Donnie",
+      "role": "Support / Protect"
+     }
+    ],
+    "confidence": "high",
+    "result": "Victory",
+    "timestamp": "29:08"
+   }
+  ],
+  "summary": "Showcase and testing of Valeria in Dragon Hard Stage 10, Fire Knight Stage 25, Faction Wars Stage 21, and Classic Arena.",
+  "usage": {
+   "promptTokenCount": 181272,
+   "candidatesTokenCount": 616,
+   "totalTokenCount": 185175,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 730
+    },
+    {
+     "modality": "VIDEO",
+     "tokenCount": 180542
+    }
+   ],
+   "thoughtsTokenCount": 3287,
+   "serviceTier": "standard"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "video_id": "AIrqHIGiG78",
+ "url": "https://www.youtube.com/watch?v=AIrqHIGiG78",
+ "title": "NEW FREE LEGENDARY FOR ALL! (and more)",
+ "channel": "ASH: RAID Shadow Legends",
+ "published": "2026-11-23T12:30:24Z",
+ "age_days": 13,
+ "views": 97463,
+ "tags": [
+  "champion:Valeria raid"
+ ],
+ "model": "gemini-3.6-flash",
+ "watched_on": "2026-12-07",
+ "extraction": {
+  "teams": [],
+  "summary": "This video is an overview of the RAID x Conan the Barbarian collaboration, showcasing the kit details and event info for new Legendary champions Valeria and Conan the Barbarian. No teams are used in actual battle during the video.",
+  "usage": {
+   "promptTokenCount": 65978,
+   "candidatesTokenCount": 59,
+   "totalTokenCount": 66453,
+   "promptTokensDetails": [
+    {
+     "modality": "VIDEO",
+     "tokenCount": 65608
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 370
+    }
+   ],
+   "thoughtsTokenCount": 416,
+   "serviceTier": "standard"
+  }
+ }
+}

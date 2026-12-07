@@ -1,0 +1,68 @@
+{
+ "video_id": "wNc5YmHc5iI",
+ "url": "https://www.youtube.com/watch?v=wNc5YmHc5iI",
+ "title": "TAKEN TOO FAR? CHIMERA TRICK FOR MAX RELICS | RAID SHADOW LEGENDS",
+ "channel": "Cold Brew Gaming",
+ "published": "2026-12-04T14:00:20Z",
+ "age_days": 2,
+ "views": 16959,
+ "tags": [
+  "chimera"
+ ],
+ "model": "gemini-3.6-flash",
+ "watched_on": "2026-12-07",
+ "extraction": {
+  "teams": [
+   {
+    "mode": "chimera",
+    "champions": [
+     {
+      "name": "Elva Autumnborn",
+      "role": "Leader / Speed Aura / Support / Revive",
+      "build_notes": "High speed and resistance, protective gear"
+     },
+     {
+      "name": "Marius the Gallant",
+      "role": "Turn Meter Control / Defense / Support"
+     },
+     {
+      "name": "Helicath",
+      "role": "Block Damage / Shield / Defense"
+     },
+     {
+      "name": "Riho Bone-spear",
+      "role": "Cleanse / Debuffs / Heal"
+     },
+     {
+      "name": "Lydia the Death-siren",
+      "role": "Decrease DEF / Weaken / Support"
+     }
+    ],
+    "confidence": "high",
+    "difficulty": "Ultra-Nightmare",
+    "result": "119.37M Damage (13 Trials Completed, 25 Mythic Materials)",
+    "strategy": "Automated Smart Battle via Gestal Optimizer with custom conditions to fulfill required Chimera trials and maximize materials.",
+    "timestamp": "14:58"
+   }
+  ],
+  "summary": "Cold Brew showcases how to use the Gestal Optimizer Smart Battle feature to run Chimera on Ultra-Nightmare difficulty, successfully achieving 13 trials and 25 Mythic relic crafting materials.",
+  "unclear": [],
+  "usage": {
+   "promptTokenCount": 102737,
+   "candidatesTokenCount": 352,
+   "totalTokenCount": 103823,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 352
+    },
+    {
+     "modality": "VIDEO",
+     "tokenCount": 102385
+    }
+   ],
+   "thoughtsTokenCount": 734,
+   "serviceTier": "standard"
+  }
+ }
+}

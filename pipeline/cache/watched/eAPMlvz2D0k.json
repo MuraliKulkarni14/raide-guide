@@ -1,0 +1,109 @@
+{
+ "video_id": "eAPMlvz2D0k",
+ "url": "https://www.youtube.com/watch?v=eAPMlvz2D0k",
+ "title": "WE 4X'd HIS CLAN BOSS DAMAGE! Hydra Takeover Tips - (Also Cooking With Cob)",
+ "channel": "EPYRE Cob - RAID Shadow Legends",
+ "published": "2026-11-30T23:54:40Z",
+ "age_days": 6,
+ "views": 29153,
+ "tags": [
+  "hydra"
+ ],
+ "model": "gemini-3.6-flash",
+ "watched_on": "2026-12-07",
+ "extraction": {
+  "teams": [
+   {
+    "mode": "hydra",
+    "champions": [
+     {
+      "name": "Authoratrix Lamasu",
+      "role": "Speed Aura, Block Buffs, Turn Meter Boost, Cooldown Reset"
+     },
+     {
+      "name": "Bayek",
+      "role": "Provoke, Decrease ACC, Decrease RES"
+     },
+     {
+      "name": "Mavara the Web Diviner",
+      "role": "Increase RES, Strengthen, Fervor"
+     },
+     {
+      "name": "Pelops",
+      "role": "Shields, HP Burn"
+     },
+     {
+      "name": "Glorious Pallas",
+      "role": "Cleanse, Block Debuffs, Fervor"
+     },
+     {
+      "name": "Mikey",
+      "role": "Debuff Spread, Decrease ATK"
+     }
+    ],
+    "confidence": "high",
+    "difficulty": "nightmare",
+    "result": "6.33M Damage Dealt",
+    "strategy": "Defensive survival team lacking direct damage dealer focus, leading to low overall damage before champions get devoured.",
+    "timestamp": "03:33"
+   },
+   {
+    "mode": "hydra",
+    "champions": [
+     {
+      "name": "Authoratrix Lamasu",
+      "role": "Speed Aura, Block Buffs, Turn Meter Boost, Cooldown Reset"
+     },
+     {
+      "name": "Bayek",
+      "role": "Provoke, Decrease ACC, Decrease RES",
+      "build_notes": "9-piece Feral set"
+     },
+     {
+      "name": "Mavara the Web Diviner",
+      "role": "Fervor, Ally Attack support, Increase RES, Strengthen",
+      "build_notes": "9-piece Protection set, 294 SPD, Harp of Kasbiel relic"
+     },
+     {
+      "name": "The Cowardly Lion",
+      "role": "Damage, Increase DEF, Fervor, Counterattack, Reflect Damage",
+      "build_notes": "Savage gear"
+     },
+     {
+      "name": "The Tin Woodman",
+      "role": "Main Damage Dealer / Nuker",
+      "build_notes": "Savage set, 285% Crit DMG, Malefic Talon relic"
+     },
+     {
+      "name": "Uugo",
+      "role": "Decrease DEF, Block Buffs, Heal/Revive",
+      "build_notes": "Cursed set for Hex debuff"
+     }
+    ],
+    "confidence": "high",
+    "difficulty": "nightmare",
+    "result": "220.69M Damage Dealt",
+    "strategy": "High-offense Hydra composition combining huge nuking from The Tin Woodman and The Cowardly Lion with Fervor ally attacks and Cursed set Hex from Uugo.",
+    "timestamp": "19:22"
+   }
+  ],
+  "summary": "The video showcases a Hydra takeover where an initial 6.33M Nightmare Hydra run is revamped into a 220.69M damage team by slotting in high damage dealers (The Tin Woodman, The Cowardly Lion) and adding Hex via Uugo in a Cursed set.",
+  "usage": {
+   "promptTokenCount": 135521,
+   "candidatesTokenCount": 787,
+   "totalTokenCount": 137930,
+   "promptTokensDetails": [
+    {
+     "modality": "VIDEO",
+     "tokenCount": 135036
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 485
+    }
+   ],
+   "thoughtsTokenCount": 1622,
+   "serviceTier": "standard"
+  }
+ }
+}

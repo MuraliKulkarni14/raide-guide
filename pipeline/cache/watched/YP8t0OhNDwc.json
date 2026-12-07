@@ -1,0 +1,138 @@
+{
+ "video_id": "YP8t0OhNDwc",
+ "url": "https://www.youtube.com/watch?v=YP8t0OhNDwc",
+ "title": "DID I WASTE MY TIME Maxing THIS Legendary? Raid Shadow Legends",
+ "channel": "EPYRE Cob - RAID Shadow Legends",
+ "published": "2026-11-29T01:56:02Z",
+ "age_days": 7,
+ "views": 31073,
+ "tags": [
+  "faction_wars"
+ ],
+ "model": "gemini-3.6-flash",
+ "watched_on": "2026-12-07",
+ "extraction": {
+  "teams": [
+   {
+    "mode": "arena",
+    "champions": [
+     {
+      "name": "Olynyx",
+      "role": "Speed Lead, Block Active Skills"
+     },
+     {
+      "name": "Queen of Hearts",
+      "role": "Ally Attack"
+     },
+     {
+      "name": "Theimios the Everdrinker",
+      "role": "Provoke, Buff Strip, Poison",
+      "build_notes": "9-piece Mercurial set, Wand of Submission relic, High Speed/Accuracy"
+     },
+     {
+      "name": "He-Man",
+      "role": "Damage"
+     }
+    ],
+    "confidence": "high",
+    "result": "Defeat",
+    "strategy": "Live Arena battle using Queen of Hearts ally attack to trigger Theimios A1 double-hit provokes through God-stacks.",
+    "timestamp": "02:48"
+   },
+   {
+    "mode": "arena",
+    "champions": [
+     {
+      "name": "Olynyx",
+      "role": "Block Active Skills, Control"
+     },
+     {
+      "name": "Queen of Hearts",
+      "role": "Ally Attack"
+     },
+     {
+      "name": "Theimios the Everdrinker",
+      "role": "Provoke, Poison, Evade",
+      "build_notes": "9-piece Mercurial set, Wand of Submission relic"
+     },
+     {
+      "name": "Mavara the Web Diviner",
+      "role": "Speed Lead, Revive, Healer"
+     }
+    ],
+    "confidence": "high",
+    "result": "Victory",
+    "strategy": "Live Arena stall and control strategy relying on Theimios passive evasion boosted by poison debuffs to outlast the enemy team.",
+    "timestamp": "07:00"
+   },
+   {
+    "mode": "arena",
+    "champions": [
+     {
+      "name": "Karnage the Anarchist",
+      "role": "Speed Lead, Damage"
+     },
+     {
+      "name": "Eostrid Dreamsong",
+      "role": "Turn Meter Boost, Speed Buff"
+     },
+     {
+      "name": "Theimios the Everdrinker",
+      "role": "Provoke, Buff Strip"
+     },
+     {
+      "name": "Embrys",
+      "role": "Control, Damage"
+     }
+    ],
+    "confidence": "high",
+    "result": "Victory",
+    "strategy": "Classic Arena fast offense team utilizing Eostrid for turn meter control and Karnage for high burst damage.",
+    "timestamp": "11:35"
+   },
+   {
+    "mode": "arena",
+    "champions": [
+     {
+      "name": "Karnage the Anarchist",
+      "role": "Speed Lead, Damage"
+     },
+     {
+      "name": "Eostrid Dreamsong",
+      "role": "Turn Meter Boost, Speed Buff"
+     },
+     {
+      "name": "Theimios the Everdrinker",
+      "role": "Provoke, Poison, Evade"
+     },
+     {
+      "name": "Embrys",
+      "role": "Control, Damage"
+     }
+    ],
+    "confidence": "high",
+    "result": "Victory",
+    "strategy": "Classic Arena battle against high power team, using Theimios provokes and high evade chance to wear down enemy damage dealers.",
+    "timestamp": "13:48"
+   }
+  ],
+  "summary": "Showcase and testing of Theimios the Everdrinker in Live Arena and Classic Arena, highlighting his double-hit A1 provoke and passive evasion scaling with poison debuffs.",
+  "usage": {
+   "promptTokenCount": 98934,
+   "candidatesTokenCount": 905,
+   "totalTokenCount": 101788,
+   "promptTokensDetails": [
+    {
+     "modality": "VIDEO",
+     "tokenCount": 98464
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 470
+    }
+   ],
+   "thoughtsTokenCount": 1949,
+   "serviceTier": "standard"
+  }
+ }
+}

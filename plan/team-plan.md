@@ -20,6 +20,7 @@ Each champion fights one Hydra battle a week, and duplicate copies count as diff
 | 3 | Khamir Scald-eye (lead, revive), Pythion (2nd copy), Stonebound Thisbe, Theimios the Everdrinker, Ezio Auditore, Tuhanarak | Thisbe is a fresh Hydra pick ("If You Have This EPIC... BUILD Her for HYDRA!", YST, 3d). Theimios provokes and poisons. Tuhanarak cleanses ("Support Cleanser Power for Hydra and Clan Boss", Skies Realm, 3mo) |
 
 Bench: Seeker (provoke), Wallmaster Othorion, Vestele Riverthorn, Folan Silverhart, Siegehulk, Skraank, Mighty Ukko ("Build Guide for Faction Wars & Hydra", Skies Realm, 1mo).
+Video-verified (pipeline 2026-12-07): YST's Nightmare team uses Stonebound Thisbe with Dorothy Gale, and EPYRE Cob (6d) runs Tin Woodman as the main nuker next to Cowardly Lion. Neither full team is owned. See `research/2026-12-07-weekly.md`.
 Recent support for the core: "Legate Teox Build Guide for Hydra & Faction Wars" (Skies Realm, 1mo). Most Hydra record videos this month are built on Titus, Trunda or Mavara, and you don't own any of them.
 
 ## Demon Lord — killable, Quick Battle (no speed tune)
@@ -48,7 +49,7 @@ King Vegeta posted a "100% FREE-TO-PLAY … STAGES 1–21 (NORMAL) FULL CLEAR" f
 
 | Crypt | Stars | Team | Notes / recent video |
 |---|---|---|---|
-| Barbarians | 55 | Scyl of the Drakes, Tuhanarak, Yakarl the Scourge, High Khatun, Valeria (or Armina) | Valeria: "FREE LOGIN VALERIA SHOWCASE" (Boozor, 7d). King Vegeta full clear (5d) |
+| Barbarians | 55 | Scyl of the Drakes, Tuhanarak, Yakarl the Scourge, High Khatun, Valeria (or Armina) | Valeria: "FREE LOGIN VALERIA SHOWCASE" (Boozor, 7d). Video-verified: Nub Raids' Stage 21 team (13d) runs Scyl + Valeria too. King Vegeta full clear (5d) |
 | Sacred Order | 56 | Siegfrund the Nephilim, Ezio Auditore, Godseeker Aniri, Mordecai, Inquisitor Shamael | King Vegeta full clear (5d). Fenax and Lightsworn are the bench |
 | Dwarves | 49 | Underpriest Brogni, Geomancer, Keeyra the Watcher, Morag Bronzelock, Hilda Arnorndottr | King Vegeta full clear (7d) |
 | Banner Lords | 46 | Dorothy Gale, The Tin Woodman, Lady Annabelle, Ursala the Mourner, Archmage Hellmut | King Vegeta full clear (11d) |
@@ -84,7 +85,7 @@ Lydia guides: "GET LYDIA FAST! - Build Faction Wars Teams LIKE THIS" (EPYRE Cob,
 3. **Teodor, Pythion (both copies), Khamir, Legate Teox.** Hydra keys 1 and 3, plus the Knights Revenant crypt.
 4. **Stonebound Thisbe, Theimios, Doompriest, Whisper, Mordecai, Inquisitor Shamael.** These fill out the Hydra keys.
 5. **Rhazin Scarhide.** Demon Lord and Chimera swap after the rework.
-6. **Faction Wars gaps:** Valeria (Barbarians), Hilda (Dwarves), Archmage Hellmut (Banner Lords), Seeker (Undead), Jintoro + Lady Kimi (Shadowkin), Matriarch Zarguna + Kreela + Gaellut (Orcs), Peydma + Gorlos Hellmaw (Demonspawn).
+6. **Faction Wars gaps:** Valeria (Barbarians; the watched videos also use her in Demon Lord and dungeons, so build her first), Hilda (Dwarves), Archmage Hellmut (Banner Lords), Seeker (Undead), Jintoro + Lady Kimi (Shadowkin), Matriarch Zarguna + Kreela + Gaellut (Orcs), Peydma + Gorlos Hellmaw (Demonspawn).
 7. **Fuse Mithrala Lifebane** if a fusion or Champion Chase for her appears. None was found for December 2026.
 
 **Fusion tokens (3):** Gnut (PvE boss farmer) or Lord Entertainer Fabian (PvP). Don't spend them on Pythion, Brogni or Mighty Ukko, because you already own them.
