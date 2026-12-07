@@ -1,0 +1,33 @@
+# Weekly Raid meta pipeline — runbook
+
+This file is what the weekly scheduled session follows. Read `CLAUDE.md` first; its rules (names-only roster, game rules, research standards) apply throughout.
+
+## Stages
+
+| # | Stage | Who | Output |
+|---|---|---|---|
+| 1 | **Scout** — search the last 30 days of YouTube per priority mode (Hydra, Demon Lord, Chimera, Faction Wars) and per key champion; drop Shorts; rank by views, recency and query overlap | `pipeline/scout.py` (YouTube Data API v3) | `runs/<date>/candidates.json` |
+| 2 | **Watch** — send the top videos (3 per mode, 15 max, never one already watched) to Gemini, which processes the video and returns the teams actually used, with roles, timestamp and confidence | `pipeline/watch.py` (Gemini API) | `runs/<date>/extractions.json`, `cache/watched/<id>.json` |
+| 3 | **Feasibility** — match every champion against `data/roster.csv` | `pipeline/feasibility.py` | `runs/<date>/feasibility.md` / `.json` |
+| 4 | **Substitute + skeptic** — Claude's judgement, below | the weekly Claude session | `research/<date>-weekly.md`, plan edits |
+
+Run 1–3 with `bash pipeline/run.sh` (date defaults to today, UTC).
+
+## Stage 4 — what Claude does with `feasibility.md`
+
+1. **Keep** teams where every champion is owned. These are direct candidates.
+2. **Substitute** where 1–2 champions are missing: replace each with an owned champion that fills the *same role* (the `role` field: cleanse, Decrease DEF, Provoke, ally attack, Unkillable, etc.). Check the substitute's kit on its own AyumiLove or HellHades page. Mark every substitution as such. Three or more missing → not feasible; list it only under "Out of reach" with the missing names.
+3. **Skeptic pass** — for each candidate, try to break it before keeping it:
+   - Low-confidence extractions or any `unclear` champion → not used for a plan change; note only.
+   - Does a second source agree (another video this run or in `cache/watched/`, or the champion's own page)? One-video picks are labelled "single source".
+   - Game rules: Hydra keys need 18 different champions across 3 keys (second copies count separately); Demon Lord must be a **killable Quick Battle** team (no Maneater speed-tuned unkillable); the user's priorities are Hydra, clan bosses, Faction Wars.
+   - Does it actually beat what `plan/team-plan.md` already has? If not clearly better, don't change the plan.
+4. **Write** `research/<date>-weekly.md`: one short section per mode: proposed changes (team, what each champion brings, video link with `&t=` timestamp, single/multi source), then "Watched, not adopted" and "Out of reach" in one line each. Include Gemini token usage from the extractions.
+5. **Update** `plan/team-plan.md` only for picks that passed the skeptic pass, and add a CHANGELOG line. Commit and push to `main`.
+6. **Living doc** (https://claude.ai/artifact/RRgxeAW5H64wGscnxnwA8c): if the Claude Docs tools are available in the session, apply the same plan changes there; otherwise say in the summary that the doc wasn't updated.
+7. **Finish** with a short summary: what changed, what was watched, anything that failed (a missing key, a quota error, a video Gemini couldn't read).
+
+## Failure handling
+- HTTP 400/403 from googleapis.com or generativelanguage.googleapis.com → the API key is missing or invalid in the environment's Network secrets. Report it and stop; don't invent results.
+- YouTube quota exhausted (403 `quotaExceeded`) → use the candidates found so far.
+- A video that Gemini rejects (private, age-restricted, too long) is skipped; the rest continue.

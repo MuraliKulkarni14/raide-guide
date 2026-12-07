@@ -22,3 +22,6 @@
 
 ## 2026-12-07 (plan rewrite)
 - plan/team-plan.md rewritten names-only with Hydra, clan bosses and Faction Wars first; new Chimera, Hard FK/IG, arena teams; Stonebound Thisbe in Hydra Key 3; Valeria in Barbarians; Peydma + Gorlos Hellmaw for Demonspawn; Argonites dropped (no crypt in 2026).
+
+## 2026-12-07 (pipeline)
+- pipeline/: weekly scout (YouTube Data API) -> watch (Gemini) -> feasibility (roster match) -> Claude substitute + skeptic, per pipeline/RUNBOOK.md. Scheduled Sundays 02:13 UTC.

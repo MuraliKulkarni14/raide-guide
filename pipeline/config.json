@@ -1,0 +1,47 @@
+{
+  "max_age_days": 30,
+  "results_per_query": 15,
+  "min_duration_seconds": 240,
+  "videos_to_watch_per_mode": 3,
+  "max_videos_to_watch_total": 15,
+  "gemini_model": "auto",
+  "gemini_media_resolution": "MEDIA_RESOLUTION_LOW",
+  "modes": {
+    "hydra": [
+      "raid shadow legends hydra team",
+      "raid shadow legends hydra nightmare",
+      "raid shadow legends hydra f2p team"
+    ],
+    "demon_lord": [
+      "raid shadow legends clan boss 1 key UNM team",
+      "raid shadow legends demon lord team no unkillable"
+    ],
+    "chimera": [
+      "raid shadow legends chimera team",
+      "raid shadow legends chimera quick battle"
+    ],
+    "faction_wars": [
+      "raid shadow legends faction wars normal full clear",
+      "raid shadow legends faction wars guide lydia",
+      "raid shadow legends faction wars barbarians",
+      "raid shadow legends faction wars dark elves",
+      "raid shadow legends faction wars sacred order",
+      "raid shadow legends faction wars dwarves",
+      "raid shadow legends faction wars banner lords",
+      "raid shadow legends faction wars demonspawn",
+      "raid shadow legends faction wars orcs"
+    ]
+  },
+  "champion_queries": [
+    "Siegfrund the Nephilim",
+    "The Scarecrow raid",
+    "Dorothy Gale raid",
+    "Rhazin Scarhide",
+    "Stonebound Thisbe",
+    "Teodor the Savant",
+    "Legate Teox",
+    "Mighty Ukko",
+    "Visix the Unbowed",
+    "Valeria raid"
+  ]
+}

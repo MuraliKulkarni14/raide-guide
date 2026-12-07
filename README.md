@@ -13,3 +13,4 @@ Team-planning workspace for one account. Start with `CLAUDE.md` (rules, trust le
 | `CHANGELOG.md` | What changed and when |
 
 Living doc: https://claude.ai/artifact/RRgxeAW5H64wGscnxnwA8c
+| `pipeline/` | Weekly YouTube meta pipeline: scout, Gemini watch, feasibility, runbook |
