@@ -10,3 +10,7 @@
 - Imported the full workspace: CLAUDE.md, data/roster.{csv,json,md}, plan/team-plan.md, plan/account-state.md.
 - Dropped the seeded teams/ and roster/ files; plan/team-plan.md supersedes them.
 - Faction Wars snapshot folded into plan/account-state.md; crypt table kept as plan/faction-wars-2026-12-07.md.
+
+## 2026-12-07 (research pass)
+- research/2026-12-07-roster-audit-and-news.md: plan-vs-roster readiness audit, three Hydra keys built only from level 60s, suspect OCR values, and news (Update 12.00 Talent Tree / Abyss Devourer, 11.90 changes, Mithrala fusion status).
+- team-plan.md: readiness note added to the Hydra section.

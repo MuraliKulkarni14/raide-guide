@@ -44,6 +44,8 @@ On defence, put speed and RES before HP.
 | 2 (Hard) | The Scarecrow (lead, +60 ACC), Doompriest, Underpriest Brogni, Whisper, Mordecai, Inquisitor Shamael | Doompriest cleanses a debuff off each ally every turn; Shamael removes Fear and True Fear |
 | 3 (Normal/Hard) | Khamir Scald-eye (lead, revive), Pythion (2nd copy, level 22), Theimios, Seeker, Ezio Auditore, Tuhanarak | Seeker provokes; Theimios brings poisons and Provoke. Level the second Pythion |
 
+**Readiness (2026-12-07):** Key 1 has no debuffer at 410 ACC (Geomancer 338 is top), so it is a Hard team for now. Keys 2 and 3 lean on unbuilt champions (Doompriest, Whisper, Shamael, Theimios, Seeker, Pythion #2). Until they are built, run the three all-level-60 keys in `research/2026-12-07-roster-audit-and-news.md` §2.
+
 Bench subs: Wallmaster Othorion (Hydra 5), Folan Silverhart, Siegehulk, Stonebound Thisbe, Skraank, Vestele Riverthorn (Hydra 5), Mighty Ukko (Hydra 5).
 
 ## Chimera
