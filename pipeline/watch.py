@@ -78,6 +78,10 @@ class QuotaExhausted(Exception):
     pass
 
 
+class ModelBusy(Exception):
+    """503 overload on this model: try the next one."""
+
+
 def select(cands):
     per_mode = {}
     chosen = []
@@ -114,6 +118,11 @@ def watch(model, c):
             break
         except RuntimeError as e:
             msg = str(e)
+            if "HTTP 503" in msg:
+                if attempt == 1:
+                    raise ModelBusy(msg) from None
+                time.sleep(20)
+                continue
             if "HTTP 429" not in msg:
                 raise
             if "limit: 0" in msg or "PerDay" in msg or attempt == 1:
@@ -140,6 +149,14 @@ def main(date):
         while True:
             try:
                 ext = watch(model, c)
+                break
+            except ModelBusy:
+                if models:
+                    model = models.pop(0)
+                    print(f"  model overloaded, trying {model}")
+                    continue
+                print(f"  FAILED {c['video_id']}: every model overloaded")
+                ext = False
                 break
             except QuotaExhausted as e:
                 if models and "limit: 0" in str(e):

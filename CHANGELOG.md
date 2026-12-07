@@ -25,3 +25,7 @@
 
 ## 2026-12-07 (pipeline)
 - pipeline/: weekly scout (YouTube Data API) -> watch (Gemini) -> feasibility (roster match) -> Claude substitute + skeptic, per pipeline/RUNBOOK.md. Scheduled Sundays 02:13 UTC.
+
+## 2026-12-07 (first Gemini test)
+- Gemini watched "Fenax & Coldheart Beat Fire Knight Hard 10 in 7 Turns!" (SMZ Plays): actual team Thor Faehammer, Grand Oak Padraig, Coldheart, Mad Hatter, Fenax (3 not owned). Plan FK row corrected; title-only guesses are not reliable.
+- watch.py: 503 overload waits once, then falls back to the next model.

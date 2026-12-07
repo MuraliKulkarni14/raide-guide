@@ -73,7 +73,7 @@ Lydia guides: "GET LYDIA FAST! - Build Faction Wars Teams LIKE THIS" (EPYRE Cob,
 ## Dungeons (lower priority)
 | Dungeon | Team |
 |---|---|
-| Hard Fire Knight | Fenax, Coldheart, Legate Teox, The Tin Woodman, Pythion. "Fenax & Coldheart Beat Fire Knight Hard 10 in 7 Turns!" (1mo). SMZ Plays' 6-turn version uses two ally attacks to break the shield (2d) |
+| Hard Fire Knight | **Unverified — see note.** Video team (Gemini, 2026-12-07): Thor Faehammer, Grand Oak Padraig, Coldheart, Mad Hatter, Fenax. You own only Coldheart and Fenax; the weekly pipeline will look for owned substitutes. Until then: Criodan the Blue, Blizaar the Howler, Yakarl the Scourge, Legate Teox, Pythion |
 | Hard Ice Golem | Searsha the Charred solo ("SOLO Ice Golem Hard 10!", SnackBox, 3w). Fallback: Geomancer, Mordecai, Skraank, Archmage Hellmut, Tuhanarak (HP Burn) |
 | Hard Dragon | Teodor, Venomage, Madame Serris, Pythion, Ezio |
 | Hard Spider | Khamir, Mordecai, Geomancer, Siegehulk, Wallmaster Othorion |
