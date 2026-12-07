@@ -190,9 +190,9 @@ def score_pick(c, mode, covered):
     gain = sum(w for r, w in need.items() if r in c["roles"] and r not in covered)
     overlap = sum(w * 0.25 for r, w in need.items() if r in c["roles"] and r in covered)
     stars = c["ratings"].get(MODES[mode]["rating"], 0)
-    # Awakened champions hit harder and survive more (and Hard dungeons scale on it): a modest
+    # Awakened champions hit harder and survive more: 0.5 per awakening star (max 3 = one AyumiLove star), a
     # tie-breaker that never outweighs a missing boss role. Unknown awakening counts as 0.
-    return gain + overlap + stars * 3 + (c.get("awakening") or 0) * 1.5
+    return gain + overlap + stars * 3 + (c.get("awakening") or 0) * 0.5
 
 
 def build(mode, champs, available, lead=None):

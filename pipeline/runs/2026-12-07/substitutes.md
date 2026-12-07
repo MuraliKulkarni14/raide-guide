@@ -36,7 +36,7 @@ AyumiLove star rating for that mode.
 - ✘ Conan the Barbarian is there for **Decrease ATK, Decrease DEF** → **Dhukk the Pierced** covers Decrease ATK, Decrease DEF (alts: Tayrel, Rearguard Sergeant)
 - ✘ Lydia the Soulseeker is there for **Decrease DEF, Poison Sensitivity, Revive, Weaken** → **Jintoro** covers Decrease DEF, Weaken; loses Poison Sensitivity, Revive (alts: Rhazin Scarhide, Anax)
 - ✘ Michinaki is there for **Ally Attack, Aura DEF, Decrease ATK, Decrease DEF, HP Burn** → **Tayrel** covers Aura DEF, Decrease ATK, Decrease DEF; loses Ally Attack, HP Burn (alts: Fahrakin the Fat, Rhazin Scarhide)
-- ✘ Gnut is there for **Decrease ATK, Weaken** → **Keeyra the Watcher** covers Decrease ATK; loses Weaken (alts: Rhazin Scarhide, Tuhanarak)
+- ✘ Gnut is there for **Decrease ATK, Weaken** → **Fayne** covers Decrease ATK, Weaken (alts: Keeyra the Watcher, Rhazin Scarhide)
 
 ## faction_wars Stage 21 — [TRY THESE 3 BUILDS! FREE LOGIN VALERIA SHOWCASE AND GUIDE! | RAID: SHADOW LEGENDS](https://www.youtube.com/watch?v=_Em6eIkht3U) · Boozor
 

@@ -1,6 +1,6 @@
 # Roster — names only
 
-From the 2026-12-06 recording, plus Visix. Stats removed 2026-12-07 at the user's request (they are in git history before this commit).
+From the 2026-12-06 recording, plus Visix; 10 Epics the first pass missed were added on 2026-12-07 from the header read. Stats removed 2026-12-07 at the user's request (in git history). Awakening (red stars) from `data/account-snapshots/2026-12-07-collection.md`, shown as ★n.
 
 ## Mythical (1)
 
@@ -11,107 +11,117 @@ From the 2026-12-06 recording, plus Visix. Stats removed 2026-12-07 at the user'
 - Arix (Knights Revenant)
 - Blizaar the Howler (Ogryn Tribes)
 - Brewguard Jeroboam (Ogryn Tribes)
-- Dorothy Gale (Banner Lords)
+- Dorothy Gale (Banner Lords, ★5 awakened)
 - Elegaius (Undead Hordes)
-- Ezio Auditore (Sacred Order)
-- Folan Silverhart (Sylvan Watchers)
+- Ezio Auditore (Sacred Order, ★5 awakened)
+- Folan Silverhart (Sylvan Watchers, ★3 awakened)
 - Gaellut, Son of the Pact (Orcs)
 - Hephraak (Demonspawn)
-- Jintoro (Shadowkin)
+- Jintoro (Shadowkin, ★3 awakened)
 - Keberon the Underflame (Argonites)
 - Keeyra the Watcher (Dwarves)
-- Khamir Scald-eye (Ogryn Tribes, x2)
+- Khamir Scald-eye (Ogryn Tribes, ★3 awakened, 2 copies)
 - Korugar Death-Bell (Ogryn Tribes)
 - Kreela Witch-Arm (Orcs)
 - Lady Kimi (Shadowkin)
-- Legate Teox (Lizardmen)
+- Legate Teox (Lizardmen, ★1 awakened)
 - Lysanthir Beastbane (High Elves)
 - Matriarch Zarguna (Orcs)
-- Mighty Ukko (Skinwalkers, x2)
+- Mighty Ukko (Skinwalkers, 2 copies)
 - Nethril (Undead Hordes)
-- Pythion (Lizardmen, x2)
+- Pythion (Lizardmen, ★1 awakened, 2 copies)
 - Rhazin Scarhide (Lizardmen)
-- Scyl of the Drakes (Barbarians)
+- Scyl of the Drakes (Barbarians, ★2 awakened)
 - Searsha the Charred (Sylvan Watchers)
-- Skeletor (Knights Revenant)
-- Talenna Soulseer (High Elves)
+- Skeletor (Knights Revenant, ★5 awakened)
+- Talenna Soulseer (High Elves, ★1 awakened)
 - Tekteon Fissureflesh (Argonites)
 - Teodor the Savant (Knights Revenant)
-- The Cowardly Lion (Skinwalkers)
-- The Scarecrow (Undead Hordes)
-- The Tin Woodman (Banner Lords)
+- The Cowardly Lion (Skinwalkers, ★5 awakened)
+- The Scarecrow (Undead Hordes, ★3 awakened)
+- The Tin Woodman (Banner Lords, ★1 awakened)
 - Theimios the Everdrinker (Argonites)
-- Tuhanarak (Barbarians)
+- Tuhanarak (Barbarians, ★1 awakened)
 - Underpriest Brogni (Dwarves)
 - Valeria (Barbarians)
-- Vallaryn the Equalizer (Undead Hordes)
-- Vestele Riverthorn (Sylvan Watchers)
+- Vallaryn the Equalizer (Undead Hordes, ★5 awakened)
+- Vestele Riverthorn (Sylvan Watchers, ★1 awakened)
 - Visix the Unbowed (Dark Elves)
-- Wallmaster Othorion (High Elves)
+- Wallmaster Othorion (High Elves, ★1 awakened)
 - Yakarl the Scourge (Barbarians)
 
-## Epic (44)
+## Epic (54)
 
-- Anax (Undead Hordes)
-- Aox the Rememberer (Lizardmen, x2)
+- Anax (Undead Hordes, ★1 awakened)
+- Aox the Rememberer (Lizardmen, ★1 awakened, 2 copies)
 - Archmage Hellmut (Banner Lords)
-- Armina (Barbarians, x2)
-- Bowf the Rancid (Skinwalkers, x4)
-- Criodan the Blue (Sylvan Watchers)
+- Armina (Barbarians, ★3 awakened, 2 copies)
+- Bowf the Rancid (Skinwalkers, 4 copies)
+- Criodan the Blue (Sylvan Watchers, ★1 awakened)
 - Dawncaller Sabitha (Knights Revenant)
-- Dhukk the Pierced (Orcs, x2)
-- Doompriest (Knights Revenant)
-- Duedan the Runic (Sylvan Watchers, x2)
-- Fenax (Sacred Order)
-- Fenshi (Shadowkin, x2)
-- Fren'zi the Cackler (Skinwalkers, x2)
-- Geomancer (Dwarves)
-- Godseeker Aniri (Sacred Order)
+- Dhukk the Pierced (Orcs, 2 copies)
+- Doompriest (Knights Revenant, ★1 awakened)
+- Duedan the Runic (Sylvan Watchers, ★3 awakened, 2 copies)
+- Fenax (Sacred Order, ★1 awakened)
+- Fenshi (Shadowkin, 2 copies)
+- Fren'zi the Cackler (Skinwalkers, 2 copies)
+- Geomancer (Dwarves, ★1 awakened)
+- Godseeker Aniri (Sacred Order, ★1 awakened)
 - Haarken Greatblade (Barbarians)
-- High Khatun (Barbarians)
-- Hilda Arnorndottr (Dwarves, x2)
-- Hotatsu (Shadowkin, x2)
-- Inquisitor Shamael (Sacred Order)
-- Lady Annabelle (Banner Lords)
+- High Khatun (Barbarians, ★1 awakened)
+- Hilda Arnorndottr (Dwarves, 2 copies)
+- Hotatsu (Shadowkin, 2 copies)
+- Inquisitor Shamael (Sacred Order, ★3 awakened)
+- Lady Annabelle (Banner Lords, ★3 awakened)
 - Lightsworn (Sacred Order)
-- Lionsguard Galatea (Argonites)
-- Madame Serris (Dark Elves)
-- Maneater (Ogryn Tribes)
-- Morag Bronzelock (Dwarves, x2)
-- Mordecai (Sacred Order)
+- Lionsguard Galatea (Argonites, ★5 awakened)
+- Madame Serris (Dark Elves, ★1 awakened)
+- Maneater (Ogryn Tribes, ★1 awakened)
+- Morag Bronzelock (Dwarves, ★1 awakened, 2 copies)
+- Mordecai (Sacred Order, ★1 awakened)
 - Psylar (Dark Elves)
-- Rector Drath (Knights Revenant)
-- Seeker (Undead Hordes, x3)
-- Siegehulk (Ogryn Tribes, x2)
-- Skeuramis (High Elves)
-- Skraank (Ogryn Tribes, x2)
-- Stonebound Thisbe (Argonites)
-- Tagoar (Orcs)
+- Rector Drath (Knights Revenant, ★1 awakened)
+- Seeker (Undead Hordes, 3 copies)
+- Siegehulk (Ogryn Tribes, ★1 awakened, 2 copies)
+- Skeuramis (High Elves, ★5 awakened)
+- Skraank (Ogryn Tribes, ★1 awakened, 2 copies)
+- Stonebound Thisbe (Argonites, ★1 awakened)
+- Tagoar (Orcs, ★1 awakened)
 - Tayrel (High Elves)
-- Toragi the Frog (Shadowkin)
-- Ursala the Mourner (Banner Lords)
-- Vogoth (Undead Hordes)
+- Toragi the Frog (Shadowkin, ★2 awakened)
+- Ursala the Mourner (Banner Lords, ★1 awakened)
+- Vogoth (Undead Hordes, ★2 awakened)
 - Weregren Suncursed (Skinwalkers)
-- Whisper (Knights Revenant)
-- Wyrennon the Silken (Sylvan Watchers, x2)
-- Yuzan the Marooned (Skinwalkers, x2)
-- Zargala (Orcs, x2)
+- Whisper (Knights Revenant, ★3 awakened)
+- Wyrennon the Silken (Sylvan Watchers, ★1 awakened, 2 copies)
+- Yuzan the Marooned (Skinwalkers, 2 copies)
+- Zargala (Orcs, 2 copies)
+- Fayne (Skinwalkers, ★2 awakened)
+- Hope (Sacred Order)
+- Carlinia (Sacred Order)
+- Corpse Collector (Undead Hordes)
+- Defiled Sinner (Undead Hordes)
+- Kytis (Knights Revenant)
+- Skullcrown (Knights Revenant)
+- Alika (Barbarians)
+- Old Hermit Jorrg (Orcs)
+- Frostbringer (Sacred Order)
 
 ## Epic or Rare (106)
 
-- Adriel (x2)
+- Adriel (2 copies)
 - Aeila Lifebraid
-- Aeshma (x2)
+- Aeshma (2 copies)
 - Aina
 - Alaric the Hooded
-- Alure
-- Ambassador Lethelin (x2)
+- Alure (★2 awakened)
+- Ambassador Lethelin (2 copies)
 - Anchorite
 - Antigone Man-slayer
 - Arndulf
-- Atur (x2)
+- Atur (2 copies)
 - Baroth the Bloodsoaked
-- Basilisk (x3)
+- Basilisk (3 copies)
 - Bovos Sharphorn
 - Broadmaw
 - Broodlord
@@ -121,99 +131,99 @@ From the 2026-12-06 recording, plus Visix. Stats removed 2026-12-07 at the user'
 - Catacomb Councilor
 - Ceez
 - Chonoru
-- Conellia (x2)
+- Conellia (2 copies)
 - Crimson Helm
 - Crypt Witch
 - Dark Athel
 - Dark Elhain
 - Deathless
-- Deephook Nagis (x2)
+- Deephook Nagis (2 copies)
 - Djamarsa
 - Drake
 - Enda Moonbeam
-- Endalia (x3)
+- Endalia (3 copies)
 - Excruciator
-- Fahrakin the Fat
+- Fahrakin the Fat (★4 awakened)
 - Fodbor the Bard
 - Fylja
 - Fyr-gun Isbeil
-- Galapo the Recluse (x2)
+- Galapo the Recluse (2 copies)
 - Giscard the Sigiled
-- Gnarox Blackhorn (x3)
+- Gnarox Blackhorn (3 copies)
 - Gorlos Hellmaw
-- Grunch Killjoy (x2)
+- Grunch Killjoy (2 copies)
 - Hexia
 - Hoforees the Tusked
-- Jarang (x3)
+- Jarang (3 copies)
 - Jizoh
 - Kaiden
 - Kellan the Shrike
 - Kinagashi
 - Kunoichi
 - Lady Eresh
-- Lady Etessa (x2)
+- Lady Etessa (2 copies)
 - Lich
-- Locwain (x2)
-- Lordly Legionary (x3)
+- Locwain (2 copies)
+- Lordly Legionary (3 copies)
 - Magnarr
 - Malkith Bloodflock
 - Marksman
-- Masamoto
+- Masamoto (★3 awakened)
 - Masked Fearmonger
 - Mausoleum Mage
 - Melga Steelgirdle
 - Merouka
 - Miscreated Monster
-- Missionary (x2)
-- Mistress of Hymns
+- Missionary (2 copies)
+- Mistress of Hymns (★3 awakened)
 - Mistrider Daithi
-- Neldor Rimeblade (x2)
-- Nogoryo (x2)
+- Neldor Rimeblade (★2 awakened, 2 copies)
+- Nogoryo (2 copies)
 - Pann the Bowhorn
 - Peydma
-- Phranox (x2)
-- Pitiless One (x2)
+- Phranox (★1 awakened, 2 copies)
+- Pitiless One (2 copies)
 - Primus Atalact
 - Quargan the Crowned
-- Rearguard Sergeant
+- Rearguard Sergeant (★1 awakened)
 - Relickeeper
 - Ripper
 - Rowan
-- Ruella
+- Ruella (★1 awakened)
 - Sachi
-- Sanguinia (x2)
+- Sanguinia (2 copies)
 - Scabrius
 - Seneschal
 - Sepulcher Sentinel
-- Shatterbones (x2)
+- Shatterbones (2 copies)
 - Sikara
 - Sir Artimage
-- Skullcrusher (x2)
+- Skullcrusher (2 copies)
 - Souldrinker
-- Steelskull (x2)
+- Steelskull (2 copies)
 - Tainix Hateflower
-- Teshada (x3)
+- Teshada (3 copies)
 - Thenasil
 - Tidemaster Dexikos
-- Tomoe (x2)
+- Tomoe (2 copies)
 - Trumborr
 - Umetogi
-- Unblinking
+- Unblinking (★1 awakened)
 - Venomage (Lizardmen)
 - Vildrax
 - Woad-Painted
-- Xanthe Seaflower (x2)
-- Yelagirna (x2)
+- Xanthe Seaflower (2 copies)
+- Yelagirna (2 copies)
 - Zelotah
 
 ## Rare (9)
 
-- Acolyte of the Slither (Argonites)
-- Bellower (Ogryn Tribes)
-- Bladerider (Argonites)
-- Coldheart (Dark Elves)
-- Fellhound (Demonspawn)
-- Frozen Banshee (Undead Hordes)
-- Kael (Dark Elves)
-- Pain Keeper (Dark Elves)
-- Treeshield Knott (Sylvan Watchers)
+- Acolyte of the Slither (Argonites, ★2 awakened)
+- Bellower (Ogryn Tribes, ★3 awakened)
+- Bladerider (Argonites, ★5 awakened)
+- Coldheart (Dark Elves, ★4 awakened)
+- Fellhound (Demonspawn, ★4 awakened)
+- Frozen Banshee (Undead Hordes, ★2 awakened)
+- Kael (Dark Elves, ★3 awakened)
+- Pain Keeper (Dark Elves, ★3 awakened)
+- Treeshield Knott (Sylvan Watchers, ★5 awakened)

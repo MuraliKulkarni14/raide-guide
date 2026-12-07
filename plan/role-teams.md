@@ -6,129 +6,128 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 
 ## Hydra (3 keys, 18 different champions)
 
-### Key 1: Searsha the Charred, Siegfrund the Nephilim, Theimios the Everdrinker, Tuhanarak, Geomancer, Ursala the Mourner
-- **Searsha the Charred** (Hydra 5★): Block Buffs, Hex, Decrease DEF, HP Burn
-- **Siegfrund the Nephilim** (Hydra 4★): Cleanse, Revive, Block Damage, Ally Attack, Block Debuffs
-- **Theimios the Everdrinker** (Hydra 3★): Perfect Veil, Provoke, Shield, Poison, Aura ACC
-- **Tuhanarak** (Hydra 5★): Block Buffs, Cleanse, Decrease ATK, Aura ACC
-- **Geomancer** (Hydra 5★): Weaken, HP Burn, Decrease ACC
-- **Ursala the Mourner** (Hydra 4★): Decrease ATK, Revive, Increase ATK
+### Key 1: Searsha the Charred, Siegfrund the Nephilim, Theimios the Everdrinker, Tuhanarak, Geomancer, Pythion
+- **Searsha the Charred** (Hydra 5★, awakened 0): Block Buffs, Hex, Decrease DEF, HP Burn
+- **Siegfrund the Nephilim** (Hydra 4★, awakened 0): Cleanse, Revive, Block Damage, Ally Attack, Block Debuffs
+- **Theimios the Everdrinker** (Hydra 3★, awakened 0): Perfect Veil, Provoke, Shield, Poison, Aura ACC
+- **Tuhanarak** (Hydra 5★, awakened 1): Block Buffs, Cleanse, Decrease ATK, Aura ACC
+- **Geomancer** (Hydra 5★, awakened 1): Weaken, HP Burn, Decrease ACC
+- **Pythion** (Hydra 5★, awakened 1): Cleanse, Revive, Block Debuffs
 
 ### Key 2: Mighty Ukko, Underpriest Brogni, Ezio Auditore, Wallmaster Othorion, Brewguard Jeroboam, Stonebound Thisbe
-- **Mighty Ukko** (Hydra 5★): Block Buffs, Decrease ATK, Revive, Block Damage, Decrease ACC
-- **Underpriest Brogni** (Hydra 5★): Cleanse, HP Burn, Shield, Increase ATK, Block Debuffs
-- **Ezio Auditore** (Hydra 5★): Decrease DEF, Perfect Veil, Poison
-- **Wallmaster Othorion** (Hydra 5★): Block Buffs, Decrease ATK, Ally Attack, Enemy Max HP
-- **Brewguard Jeroboam** (Hydra 5★): Cleanse, Provoke, Shield
-- **Stonebound Thisbe** (Hydra 3★): Block Buffs, Hex, Decrease ATK, Aura ACC
+- **Mighty Ukko** (Hydra 5★, awakened 0): Block Buffs, Decrease ATK, Revive, Block Damage, Decrease ACC
+- **Underpriest Brogni** (Hydra 5★, awakened 0): Cleanse, HP Burn, Shield, Increase ATK, Block Debuffs
+- **Ezio Auditore** (Hydra 5★, awakened 5): Decrease DEF, Perfect Veil, Poison
+- **Wallmaster Othorion** (Hydra 5★, awakened 1): Block Buffs, Decrease ATK, Ally Attack, Enemy Max HP
+- **Brewguard Jeroboam** (Hydra 5★, awakened 0): Cleanse, Provoke, Shield
+- **Stonebound Thisbe** (Hydra 3★, awakened 1): Block Buffs, Hex, Decrease ATK, Aura ACC
 - *Not covered:* Weaken (Damage)
 
-### Key 3: Gaellut, Son of the Pact, Rector Drath, Lysanthir Beastbane, Fahrakin the Fat, Dhukk the Pierced, Pythion
-- **Gaellut, Son of the Pact** (Hydra 5★): Block Buffs, Decrease DEF, Cleanse, Shield
-- **Rector Drath** (Hydra 5★): Perfect Veil, Decrease ATK, Revive
-- **Lysanthir Beastbane** (Hydra 5★): Hex, Weaken
-- **Fahrakin the Fat** (Hydra 3★): Decrease DEF, HP Burn, Increase ATK, Ally Attack, Poison
-- **Dhukk the Pierced** (Hydra 4★): Decrease DEF, Provoke, Decrease ATK, Decrease ACC
-- **Pythion** (Hydra 5★): Cleanse, Revive, Block Debuffs
+### Key 3: Gaellut, Son of the Pact, Rector Drath, Fahrakin the Fat, Lysanthir Beastbane, Dhukk the Pierced, The Scarecrow
+- **Gaellut, Son of the Pact** (Hydra 5★, awakened 0): Block Buffs, Decrease DEF, Cleanse, Shield
+- **Rector Drath** (Hydra 5★, awakened 1): Perfect Veil, Decrease ATK, Revive
+- **Fahrakin the Fat** (Hydra 3★, awakened 4): Decrease DEF, HP Burn, Increase ATK, Ally Attack, Poison
+- **Lysanthir Beastbane** (Hydra 5★, awakened 0): Hex, Weaken
+- **Dhukk the Pierced** (Hydra 4★, awakened 0): Decrease DEF, Provoke, Decrease ATK, Decrease ACC
+- **The Scarecrow** (Hydra 4★, awakened 3): Revive, Block Damage, Decrease ACC, Aura ACC
 
-## Demon Lord (killable, Quick Battle): Fahrakin the Fat, Underpriest Brogni, Ursala the Mourner, Jintoro, Frozen Banshee
-- **Fahrakin the Fat** (Demon Lord 5★): Decrease DEF, Poison, HP Burn, Increase ATK, Ally Attack
-- **Underpriest Brogni** (Demon Lord 5★): HP Burn, Increase ATK, Block Debuffs, Cleanse, Shield, Heal
-- **Ursala the Mourner** (Demon Lord 5★): Decrease ATK, Increase ATK, Increase DEF, Revive
-- **Jintoro** (Demon Lord 5★): Decrease DEF, Weaken, Aura ATK
-- **Frozen Banshee** (Demon Lord 5★): Poison, Poison Sensitivity, TM Boost
+## Demon Lord (killable, Quick Battle): Fahrakin the Fat, Underpriest Brogni, Fayne, Khamir Scald-eye, Ezio Auditore
+- **Fahrakin the Fat** (Demon Lord 5★, awakened 4): Decrease DEF, Poison, HP Burn, Increase ATK, Ally Attack
+- **Underpriest Brogni** (Demon Lord 5★, awakened 0): HP Burn, Increase ATK, Block Debuffs, Cleanse, Shield, Heal
+- **Fayne** (Demon Lord 5★, awakened 2): Decrease DEF, Weaken, Decrease ATK, Poison
+- **Khamir Scald-eye** (Demon Lord 4★, awakened 3): Increase ATK, Increase DEF, Heal, Revive, TM Boost, Aura SPD
+- **Ezio Auditore** (Demon Lord 4★, awakened 5): Decrease DEF, Poison, Poison Sensitivity, Aura SPD
 
-## Chimera: Siegfrund the Nephilim, Ruella, Brewguard Jeroboam, Tuhanarak, Underpriest Brogni
-- **Siegfrund the Nephilim** (Chimera 4★): Block Debuffs, Revive, Cleanse, Block Damage, Heal, Ally Attack
-- **Ruella** (Chimera 4★): Decrease DEF, Weaken, Increase ATK, TM Boost
-- **Brewguard Jeroboam** (Chimera 3★): Shield, Cleanse, Cooldown Reset, Heal, Buff Extend, TM Boost
-- **Tuhanarak** (Chimera 5★): Cleanse, Heal, Increase DEF
-- **Underpriest Brogni** (Chimera 4★): Block Debuffs, Shield, Cleanse, Heal, Increase ATK
+## Chimera: Siegfrund the Nephilim, Ruella, Brewguard Jeroboam, Khamir Scald-eye, Pythion
+- **Siegfrund the Nephilim** (Chimera 4★, awakened 0): Block Debuffs, Revive, Cleanse, Block Damage, Heal, Ally Attack
+- **Ruella** (Chimera 4★, awakened 1): Decrease DEF, Weaken, Increase ATK, TM Boost
+- **Brewguard Jeroboam** (Chimera 3★, awakened 0): Shield, Cleanse, Cooldown Reset, Heal, Buff Extend, TM Boost
+- **Khamir Scald-eye** (Chimera 4★, awakened 3): Revive, Heal, Increase ATK, TM Boost, Increase DEF
+- **Pythion** (Chimera 4★, awakened 1): Block Debuffs, Revive, Cleanse, Heal, TM Boost
 
 ## Faction Wars, per crypt
 
 ### Banner Lords (13 owned): Dorothy Gale, Archmage Hellmut, Ursala the Mourner, Giscard the Sigiled, Lordly Legionary
-- **Dorothy Gale** (Faction Wars 5★): Crowd Control, Decrease DEF, Weaken, Buff Strip
-- **Archmage Hellmut** (Faction Wars 5★): Crowd Control, TM Reduce, Increase SPD, Increase ATK
-- **Ursala the Mourner** (Faction Wars 5★): TM Reduce, Revive, Increase ATK
-- **Giscard the Sigiled** (Faction Wars 5★): Crowd Control, Shield, Increase ATK
-- **Lordly Legionary** (Faction Wars 3★): TM Reduce, Heal
+- **Dorothy Gale** (Faction Wars 5★, awakened 5): Crowd Control, Decrease DEF, Weaken, Buff Strip
+- **Archmage Hellmut** (Faction Wars 5★, awakened 0): Crowd Control, TM Reduce, Increase SPD, Increase ATK
+- **Ursala the Mourner** (Faction Wars 5★, awakened 1): TM Reduce, Revive, Increase ATK
+- **Giscard the Sigiled** (Faction Wars 5★, awakened 0): Crowd Control, Shield, Increase ATK
+- **Lordly Legionary** (Faction Wars 3★, awakened 0): TM Reduce, Heal
 - *Not covered:* Cleanse (Survival)
 
-### Barbarians (15 owned): Scyl of the Drakes, Valeria, Baroth the Bloodsoaked, Fahrakin the Fat, Armina
-- **Scyl of the Drakes** (Faction Wars 5★): Crowd Control, TM Reduce, Heal, Revive, Increase SPD
-- **Valeria** (Faction Wars 5★): Cleanse, TM Boost, Increase SPD, Buff Strip
-- **Baroth the Bloodsoaked** (Faction Wars 4★): TM Reduce, Heal, Decrease DEF, Buff Strip, Shield
-- **Fahrakin the Fat** (Faction Wars 5★): Decrease DEF, Increase ATK
-- **Armina** (Faction Wars 5★): Crowd Control, TM Reduce, Decrease DEF
+### Barbarians (16 owned): Scyl of the Drakes, Valeria, Fahrakin the Fat, Baroth the Bloodsoaked, Armina
+- **Scyl of the Drakes** (Faction Wars 5★, awakened 2): Crowd Control, TM Reduce, Heal, Revive, Increase SPD
+- **Valeria** (Faction Wars 5★, awakened 0): Cleanse, TM Boost, Increase SPD, Buff Strip
+- **Fahrakin the Fat** (Faction Wars 5★, awakened 4): Decrease DEF, Increase ATK
+- **Baroth the Bloodsoaked** (Faction Wars 4★, awakened 0): TM Reduce, Heal, Decrease DEF, Buff Strip, Shield
+- **Armina** (Faction Wars 5★, awakened 3): Crowd Control, TM Reduce, Decrease DEF
 
-### Dark Elves (9 owned): Madame Serris, Visix the Unbowed, Crimson Helm, Captain Temila, Kaiden
-- **Madame Serris** (Faction Wars 5★): Crowd Control, Decrease DEF, Buff Strip, Shield, Block Debuffs
+### Dark Elves (9 owned): Madame Serris, Visix the Unbowed, Pain Keeper, Crimson Helm, Coldheart
+- **Madame Serris** (Faction Wars 5★, awakened 1): Crowd Control, Decrease DEF, Buff Strip, Shield, Block Debuffs
 - **Visix the Unbowed** (Faction Wars 5★): Crowd Control, TM Reduce, Shield
-- **Crimson Helm** (Faction Wars 4★): Crowd Control, Revive
-- **Captain Temila** (Faction Wars 4★): Heal
-- **Kaiden** (Faction Wars 5★): Crowd Control
+- **Pain Keeper** (Faction Wars 4★, awakened 3): Heal
+- **Crimson Helm** (Faction Wars 4★, awakened 0): Crowd Control, Revive
+- **Coldheart** (Faction Wars 5★, awakened 4): TM Reduce
 - *Not covered:* Cleanse (Survival)
 
-### Demonspawn (10 owned): Alure, Tainix Hateflower, Peydma, Magnarr, Excruciator
-- **Alure** (Faction Wars 5★): Crowd Control, TM Reduce, Decrease DEF
-- **Tainix Hateflower** (Faction Wars 5★): Heal
-- **Peydma** (Faction Wars 5★): Buff Strip
-- **Magnarr** (Faction Wars 5★): Crowd Control, Decrease DEF
-- **Excruciator** (Faction Wars 4★): TM Reduce
+### Demonspawn (10 owned): Alure, Tainix Hateflower, Peydma, Magnarr, Fellhound
+- **Alure** (Faction Wars 5★, awakened 2): Crowd Control, TM Reduce, Decrease DEF
+- **Tainix Hateflower** (Faction Wars 5★, awakened 0): Heal
+- **Peydma** (Faction Wars 5★, awakened 0): Buff Strip
+- **Magnarr** (Faction Wars 5★, awakened 0): Crowd Control, Decrease DEF
+- **Fellhound** (Faction Wars 4★, awakened 4): Heal
 - *Not covered:* Revive (Survival); Cleanse (Survival)
 
 ### Dwarves (11 owned): Underpriest Brogni, Geomancer, Fodbor the Bard, Conellia, Melga Steelgirdle
-- **Underpriest Brogni** (Faction Wars 5★): Heal, Cleanse, Buff Strip, Shield, Increase ATK, Block Debuffs
-- **Geomancer** (Faction Wars 5★): TM Reduce, Weaken, Buff Strip
-- **Fodbor the Bard** (Faction Wars 4★): Crowd Control, Decrease DEF, Buff Strip
-- **Conellia** (Faction Wars 5★): Crowd Control, TM Boost
-- **Melga Steelgirdle** (Faction Wars 5★): Heal, Cleanse, Shield
+- **Underpriest Brogni** (Faction Wars 5★, awakened 0): Heal, Cleanse, Buff Strip, Shield, Increase ATK, Block Debuffs
+- **Geomancer** (Faction Wars 5★, awakened 1): TM Reduce, Weaken, Buff Strip
+- **Fodbor the Bard** (Faction Wars 4★, awakened 0): Crowd Control, Decrease DEF, Buff Strip
+- **Conellia** (Faction Wars 5★, awakened 0): Crowd Control, TM Boost
+- **Melga Steelgirdle** (Faction Wars 5★, awakened 0): Heal, Cleanse, Shield
 - *Not covered:* Revive (Survival)
 
-### Knights Revenant (16 owned): Arix, Dawncaller Sabitha, Miscreated Monster, Skeletor, Teodor the Savant
-- **Arix** (Faction Wars 5★): Crowd Control, Cleanse, Buff Strip
-- **Dawncaller Sabitha** (Faction Wars 5★): Heal, Revive, Increase ATK
-- **Miscreated Monster** (Faction Wars 5★): Crowd Control, Decrease DEF, Shield
-- **Skeletor** (Faction Wars 4★): Crowd Control, TM Reduce, Buff Strip
-- **Teodor the Savant** (Faction Wars 5★): Increase SPD
+### Knights Revenant (18 owned): Skeletor, Doompriest, Miscreated Monster, Dawncaller Sabitha, Whisper
+- **Skeletor** (Faction Wars 4★, awakened 5): Crowd Control, TM Reduce, Buff Strip
+- **Doompriest** (Faction Wars 5★, awakened 1): Heal, Cleanse, Increase ATK
+- **Miscreated Monster** (Faction Wars 5★, awakened 0): Crowd Control, Decrease DEF, Shield
+- **Dawncaller Sabitha** (Faction Wars 5★, awakened 0): Heal, Revive, Increase ATK
+- **Whisper** (Faction Wars 4★, awakened 3): Decrease DEF, Weaken
 
-### Orcs (9 owned): Gaellut, Son of the Pact, Tagoar, Kreela Witch-Arm, Dhukk the Pierced, Zargala
-- **Gaellut, Son of the Pact** (Faction Wars 5★): Crowd Control, TM Reduce, Heal, Decrease DEF, Cleanse, Shield
-- **Tagoar** (Faction Wars 4★): Heal, Revive, Increase SPD, Shield
-- **Kreela Witch-Arm** (Faction Wars 5★): Crowd Control, Shield, Increase ATK
-- **Dhukk the Pierced** (Faction Wars 5★): Crowd Control, Decrease DEF
-- **Zargala** (Faction Wars 4★): Decrease DEF, Weaken
+### Orcs (10 owned): Gaellut, Son of the Pact, Tagoar, Old Hermit Jorrg, Kreela Witch-Arm, Dhukk the Pierced
+- **Gaellut, Son of the Pact** (Faction Wars 5★, awakened 0): Crowd Control, TM Reduce, Heal, Decrease DEF, Cleanse, Shield
+- **Tagoar** (Faction Wars 4★, awakened 1): Heal, Revive, Increase SPD, Shield
+- **Old Hermit Jorrg** (Faction Wars 5★, awakened 0): TM Boost, Increase ATK
+- **Kreela Witch-Arm** (Faction Wars 5★, awakened 0): Crowd Control, Shield, Increase ATK
+- **Dhukk the Pierced** (Faction Wars 5★, awakened 0): Crowd Control, Decrease DEF
 
-### Sacred Order (15 owned): Siegfrund the Nephilim, Mordecai, Ezio Auditore, Inquisitor Shamael, Anchorite
-- **Siegfrund the Nephilim** (Faction Wars 5★): Heal, Revive, Cleanse, Block Debuffs
-- **Mordecai** (Faction Wars 5★): TM Reduce, TM Boost, Increase ATK
-- **Ezio Auditore** (Faction Wars 5★): Decrease DEF, Buff Strip
-- **Inquisitor Shamael** (Faction Wars 5★): Crowd Control
-- **Anchorite** (Faction Wars 5★): Heal, Cleanse, Increase ATK
+### Sacred Order (18 owned): Siegfrund the Nephilim, Mordecai, Ezio Auditore, Inquisitor Shamael, Hope
+- **Siegfrund the Nephilim** (Faction Wars 5★, awakened 0): Heal, Revive, Cleanse, Block Debuffs
+- **Mordecai** (Faction Wars 5★, awakened 1): TM Reduce, TM Boost, Increase ATK
+- **Ezio Auditore** (Faction Wars 5★, awakened 5): Decrease DEF, Buff Strip
+- **Inquisitor Shamael** (Faction Wars 5★, awakened 3): Crowd Control
+- **Hope** (Faction Wars 5★, awakened 0): Buff Strip, Shield
 
 ### Shadowkin (14 owned): Lady Kimi, Jintoro, Toragi the Frog, Hotatsu, Tomoe
-- **Lady Kimi** (Faction Wars 5★): TM Reduce, TM Boost, Increase SPD, Buff Strip
-- **Jintoro** (Faction Wars 5★): TM Reduce, Decrease DEF, Weaken
-- **Toragi the Frog** (Faction Wars 5★): Crowd Control, Shield
-- **Hotatsu** (Faction Wars 5★): Heal
-- **Tomoe** (Faction Wars 4★): TM Boost, Buff Strip, Increase ATK
+- **Lady Kimi** (Faction Wars 5★, awakened 0): TM Reduce, TM Boost, Increase SPD, Buff Strip
+- **Jintoro** (Faction Wars 5★, awakened 3): TM Reduce, Decrease DEF, Weaken
+- **Toragi the Frog** (Faction Wars 5★, awakened 2): Crowd Control, Shield
+- **Hotatsu** (Faction Wars 5★, awakened 0): Heal
+- **Tomoe** (Faction Wars 4★, awakened 0): TM Boost, Buff Strip, Increase ATK
 - *Not covered:* Revive (Survival); Cleanse (Survival)
 
-### Skinwalkers (12 owned): Yuzan the Marooned, The Cowardly Lion, Mighty Ukko, Hoforees the Tusked, Scabrius
-- **Yuzan the Marooned** (Faction Wars 4★): Heal, Cleanse, Buff Strip, Block Debuffs
-- **The Cowardly Lion** (Faction Wars 5★): Crowd Control, TM Reduce
-- **Mighty Ukko** (Faction Wars 5★): Revive, Increase SPD, Buff Strip
-- **Hoforees the Tusked** (Faction Wars 5★): Crowd Control, Increase ATK
-- **Scabrius** (Faction Wars 4★): Weaken
-- *Not covered:* Decrease DEF (Damage)
+### Skinwalkers (13 owned): Yuzan the Marooned, The Cowardly Lion, Mighty Ukko, Fayne, Hoforees the Tusked
+- **Yuzan the Marooned** (Faction Wars 4★, awakened 0): Heal, Cleanse, Buff Strip, Block Debuffs
+- **The Cowardly Lion** (Faction Wars 5★, awakened 5): Crowd Control, TM Reduce
+- **Mighty Ukko** (Faction Wars 5★, awakened 0): Revive, Increase SPD, Buff Strip
+- **Fayne** (Faction Wars 4★, awakened 2): TM Reduce, Decrease DEF, Weaken
+- **Hoforees the Tusked** (Faction Wars 5★, awakened 0): Crowd Control, Increase ATK
 
-### Undead Hordes (15 owned): Mausoleum Mage, Nethril, Anax, Elegaius, Seeker
-- **Mausoleum Mage** (Faction Wars 5★): Heal, Cleanse, TM Boost, Increase ATK, Block Debuffs
-- **Nethril** (Faction Wars 5★): Crowd Control, TM Reduce
-- **Anax** (Faction Wars 4★): Decrease DEF, Weaken
-- **Elegaius** (Faction Wars 4★): TM Reduce, Buff Strip, Shield
-- **Seeker** (Faction Wars 5★): Crowd Control, TM Boost, Increase ATK
+### Undead Hordes (17 owned): Mausoleum Mage, Nethril, Anax, Elegaius, Vogoth
+- **Mausoleum Mage** (Faction Wars 5★, awakened 0): Heal, Cleanse, TM Boost, Increase ATK, Block Debuffs
+- **Nethril** (Faction Wars 5★, awakened 0): Crowd Control, TM Reduce
+- **Anax** (Faction Wars 4★, awakened 1): Decrease DEF, Weaken
+- **Elegaius** (Faction Wars 4★, awakened 0): TM Reduce, Buff Strip, Shield
+- **Vogoth** (Faction Wars 5★, awakened 2): Crowd Control, Heal
 - *Not covered:* Revive (Survival)
 
 ## Best priority mode per champion (AyumiLove stars, 4★+)
@@ -150,6 +149,7 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 | Broadmaw | 2 | 3 | 3 | 5 |  |
 | Coldheart | 3 | 4 | 3 | 5 | Poison |
 | Conellia | 1 | 1 | 1 | 5 |  |
+| Corpse Collector | 3 | 5 | 1 | 3 |  |
 | Dawncaller Sabitha | 3 | 4 | 3 | 5 | Revive |
 | Dhukk the Pierced | 4 | 5 | 4 | 5 | Provoke, Decrease DEF, Decrease ATK |
 | Djamarsa | 4 | 2 | 3 | 5 | Revive |
@@ -157,6 +157,7 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 | Dorothy Gale | 4 | 4 | 4 | 5 | Decrease DEF, Weaken |
 | Ezio Auditore | 5 | 4 | 4 | 5 | Perfect Veil, Decrease DEF, Poison |
 | Fahrakin the Fat | 3 | 5 | 4 | 5 | Decrease DEF, HP Burn, Poison, Ally Attack |
+| Fayne | 2 | 5 | 4 | 4 | Decrease DEF, Weaken, Decrease ATK, Poison |
 | Fenshi | 2 | 4 | 3 | 5 | Poison |
 | Frozen Banshee | 1 | 5 | 3 | 1 | Poison |
 | Gaellut, Son of the Pact | 5 | 4 | 4 | 5 | Block Buffs, Decrease DEF, Cleanse, Shield |
@@ -166,6 +167,7 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 | Grunch Killjoy | 1 | 2 | 2 | 5 | Block Buffs, Cleanse |
 | High Khatun | 2 | 4 | 3 | 5 |  |
 | Hoforees the Tusked | 2 | 3 | 3 | 5 |  |
+| Hope | 2 | 3 | 2 | 5 | Block Buffs, Shield |
 | Hotatsu | 4 | 5 | 3 | 5 | Decrease ATK |
 | Inquisitor Shamael | 5 | 4 | 4 | 5 |  |
 | Jintoro | 2 | 5 | 4 | 5 | Decrease DEF, Weaken |
@@ -193,6 +195,7 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 | Mordecai | 4 | 4 | 2 | 5 | HP Burn |
 | Neldor Rimeblade | 3 | 1 | 3 | 5 | Decrease ATK |
 | Nethril | 3 | 5 | 2 | 5 | Poison |
+| Old Hermit Jorrg | 3 | 4 | 3 | 5 | Perfect Veil, HP Burn |
 | Peydma | 3 | 5 | 2 | 5 | Decrease ATK |
 | Psylar | 4 | 1 | 2 | 5 |  |
 | Pythion | 5 | 4 | 4 | 5 | Cleanse, Revive, Block Debuffs |
@@ -235,18 +238,21 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 | Yelagirna | 4 | 3 | 4 | 5 | Block Buffs, Decrease ATK |
 | Acolyte of the Slither | 3 | 3 | 3 | 4 |  |
 | Alaric the Hooded | 1 | 2 | 2 | 4 | Decrease ATK |
+| Alika | 1 | 4 | 3 | 4 |  |
 | Arndulf | 2 | 3 | 1 | 4 | Provoke, Weaken |
 | Atur | 1 | 1 | 1 | 4 | Provoke |
 | Baroth the Bloodsoaked | 2 | 3 | 3 | 4 | Decrease DEF, Decrease ATK, Shield |
 | Bowf the Rancid | 3 | 4 | 3 | 4 | Cleanse |
 | Burangiri | 2 | 2 | 2 | 4 | Provoke, Shield |
 | Captain Temila | 2 | 3 | 2 | 4 |  |
+| Carlinia | 4 | 3 | 2 | 4 | Decrease ATK, HP Burn |
 | Ceez | 2 | 3 | 1 | 4 | Perfect Veil |
 | Chonoru | 2 | 2 | 2 | 4 | Block Buffs, Weaken |
 | Crimson Helm | 2 | 4 | 1 | 4 | Provoke, Decrease ATK, Revive |
 | Criodan the Blue | 1 | 3 | 3 | 4 |  |
 | Crypt Witch | 1 | 4 | 2 | 4 | Decrease DEF |
 | Dark Athel | 3 | 4 | 3 | 3 | Decrease DEF |
+| Defiled Sinner | 1 | 4 | 1 | 1 | Decrease DEF |
 | Duedan the Runic | 3 | 3 | 2 | 4 | Cleanse, Shield |
 | Elegaius | 2 | 1 | 2 | 4 | Block Buffs, Shield |
 | Excruciator | 2 | 3 | 2 | 4 |  |
@@ -280,6 +286,7 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 | Sir Artimage | 3 | 3 | 3 | 4 | Decrease DEF |
 | Skeletor | 3 | 3 | 3 | 4 | Decrease ATK |
 | Skeuramis | 4 | 2 | 2 | 4 | Provoke, Decrease ATK |
+| Skullcrown | 3 | 2 | 2 | 4 | Weaken |
 | Souldrinker | 1 | 1 | 1 | 4 |  |
 | Stonebound Thisbe | 3 | 3 | 3 | 4 | Block Buffs, Hex, Decrease ATK |
 | Tagoar | 4 | 4 | 3 | 4 | Revive, Shield |

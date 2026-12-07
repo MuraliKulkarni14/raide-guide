@@ -17,6 +17,7 @@ is `pipeline/roles.py`, and its full output with every alternative is in `plan/r
   - He is in more priority teams than anyone else who could hold it: Hydra Key 1, Chimera A, the Sacred Order crypt, and leading Arena B.
   - Runner-up: **Fahrakin the Fat** (4.3/7.3 ATK, no built-in Ignore DEF, so every stack counts). Pick him if Demon Lord damage matters more to you than everything else.
   - Weaker fits: Ezio (built-in 35%, plus a bonus hit that already ignores 100%) and Legate Teox (built-in up to 50%).
+  - **Until Siegfrund is levelled:** he's level 8 in the 2026-12-06 recording, so leave Cat's Gaze on its current holder or put it on Ezio (level 60, awakened 5). Move it once Siegfrund is built.
 - **Wand of Submission ×3:** Tuhanarak, Dorothy Gale, Visix the Unbowed (arena). Unchanged.
 
 ---
@@ -34,9 +35,9 @@ Block Buffs is the MVP role on four of the six heads. Every key below covers all
 
 | Key | Team | Hex | Veil | Provoke | Dec ATK | Block Buffs | Revive / cleanse |
 |---|---|---|---|---|---|---|---|
-| 1 | Searsha the Charred, Siegfrund the Nephilim (Cat's Gaze), Theimios the Everdrinker, Tuhanarak, Geomancer, Ursala the Mourner | Searsha | Theimios | Theimios | Tuhanarak, Ursala | Searsha, Tuhanarak | Siegfrund, Ursala / Siegfrund, Tuhanarak |
+| 1 | Searsha the Charred, Siegfrund the Nephilim (Cat's Gaze), Theimios the Everdrinker, Tuhanarak, Geomancer, Pythion | Searsha | Theimios | Theimios | Tuhanarak | Searsha, Tuhanarak | Siegfrund, Pythion / Siegfrund, Tuhanarak, Pythion |
 | 2 | Mighty Ukko, Underpriest Brogni, Ezio Auditore, Wallmaster Othorion, Brewguard Jeroboam, Stonebound Thisbe | Thisbe | Ezio | Jeroboam | Ukko, Othorion, Thisbe | Ukko, Othorion, Thisbe | Ukko / Brogni, Jeroboam |
-| 3 | Gaellut Son of the Pact, Rector Drath, Lysanthir Beastbane, Fahrakin the Fat, Dhukk the Pierced, Pythion | Lysanthir | Drath | Dhukk | Drath, Dhukk | Gaellut | Drath, Pythion / Gaellut, Pythion |
+| 3 | Gaellut Son of the Pact, Rector Drath, Lysanthir Beastbane, Fahrakin the Fat, Dhukk the Pierced, The Scarecrow | Lysanthir | Drath | Dhukk | Drath, Dhukk | Gaellut | Drath, Scarecrow / Gaellut |
 
 **No duplicate copies are built (user's choice).** Your second Mighty Ukko and second Pythion stay unbuilt. To change that, set `build_duplicates` in `pipeline/config.json`.
 
@@ -45,7 +46,7 @@ Damage per key:
 - **Key 2:** Ezio's Decrease DEF + poison, Othorion's ally attack + Enemy Max HP, Brogni's Increase ATK + HP Burn. No Weaken in this key.
 - **Key 3:** Fahrakin's Decrease DEF + poison + HP Burn + ally attack, Lysanthir's Weaken, Dhukk's Decrease DEF.
 
-ACC targets: ~410 for Nightmare, ~265 for Hard. Keys 1 and 2 have an ACC aura (Theimios/Tuhanarak, Thisbe). **Key 3 has none.** If its debuffs miss, swap Fahrakin for **Teodor the Savant**: you get an ACC aura and poisons, and Decrease DEF is still there from Gaellut and Dhukk.
+ACC targets: ~410 for Nightmare, ~265 for Hard. All three keys now carry an ACC aura (Key 1 Theimios/Tuhanarak, Key 2 Thisbe, Key 3 **The Scarecrow**, who is awakened 3 and also gives ACC + RES and cooldown cuts). Awakening (red stars from the 2026-12-06 recording) breaks ties between equal picks: Pythion (awakened 1) took Ursala's Key 1 slot, and Scarecrow (awakened 3) took Pythion's Key 3 slot.
 
 **Video-backed alternative.** EPYRE Cob's Nightmare team ("WE 4X'd HIS CLAN BOSS DAMAGE!", 6d) is Lamasu, Bayek, Mavara, Cowardly Lion, Tin Woodman, Uugo. Rebuilt by role from your roster:
 - **The Tin Woodman** and **The Cowardly Lion** stay as they are.
@@ -54,29 +55,30 @@ ACC targets: ~410 for Nightmare, ~265 for Hard. Keys 1 and 2 have an ACC aura (T
 - **Rector Drath** replaces Mavara (Perfect Veil, revive).
 - **Gaellut** replaces Uugo (Block Buffs, Decrease DEF, cleanse; loses Block Damage and revive).
 
-It's 6 of 6 owned, but it takes four champions out of Keys 1 and 3. Try it as Key 1 if the generated Key 1 underperforms. Then the leftovers (Searsha, Siegfrund, Geomancer, Ursala, Lysanthir, Fahrakin, Dhukk, Pythion…) re-form Key 3.
+It's 6 of 6 owned, but it takes four champions out of Keys 1 and 3. Try it as Key 1 if the generated Key 1 underperforms. Then the leftovers (Searsha, Siegfrund, Geomancer, Pythion, Lysanthir, Fahrakin, Dhukk, Scarecrow…) re-form Key 3.
 
 Bench, by role: Hex → none spare. Veil → none spare. Provoke → Skeuramis, Vogoth. Block Buffs → none spare. Damage → Teodor, Legate Teox, Dorothy Gale, Tin Woodman, Vestele (Hydra 5★, Weaken).
 
 ## Demon Lord — killable, Quick Battle (no speed tune)
-**Team:** Fahrakin the Fat, Underpriest Brogni, Ursala the Mourner, Jintoro, Frozen Banshee. Each has 5★ for Demon Lord on AyumiLove.
-- Fahrakin: Decrease DEF, poison, HP Burn, Increase ATK, ally attack. The engine of the team.
-- Jintoro: Decrease DEF + Weaken, ATK aura.
-- Frozen Banshee: poisons + Poison Sensitivity, Turn Meter boost.
-- Brogni: Increase ATK, HP Burn, Block Debuffs (stops the AoE stun), cleanse, shield, heal.
-- Ursala: Decrease ATK, Increase DEF, Increase ATK, revive.
+**Team:** Fahrakin the Fat, Underpriest Brogni, Fayne, Khamir Scald-eye, Ezio Auditore.
+- Fahrakin (Demon Lord 5★, awakened 4): Decrease DEF, poison, HP Burn, Increase ATK, ally attack. The engine of the team, but **he's level 9**, so level him first.
+- Fayne (Demon Lord 5★, awakened 2, level 40): Decrease DEF + Weaken + Decrease ATK + poison. She was missing from the first roster read; the 2026-12-06 recording shows her.
+- Brogni (Demon Lord 5★): Increase ATK, HP Burn, Block Debuffs (stops the AoE stun), cleanse, shield, heal.
+- Khamir (Demon Lord 4★, awakened 3, level 60): Increase ATK + Increase DEF, heal, revive, Turn Meter, SPD aura.
+- Ezio (Demon Lord 4★, awakened 5, level 60): Decrease DEF, poison + Poison Sensitivity.
+- The previous pick, Ursala, Jintoro and Frozen Banshee, still works. Jintoro is level 9; Frozen Banshee is level 60 and awakened 2, the best bench swap.
 
 Swaps: **Rhazin Scarhide** (Demon Lord 5★: Decrease DEF + Weaken + ally attack, and since Nov 2026 allies take 15% less damage from bosses) for Jintoro. **Teodor** (Demon Lord 5★, poisons + ACC aura) if poisons miss. **Vestele** (Demon Lord 5★, Weaken + Unkillable) if the team dies early.
 Previous team, still fine: Tin Woodman (Demon Lord 5★), Tuhanarak, Brogni, Dorothy, Vestele.
 
 ## Chimera — path to Embrys
 Chimera punishes debuffs and strips buffs, so the role-built team leans on Block Debuffs, shields, revives and cleanse.
-- **Option A (role-built):** Siegfrund the Nephilim, Ruella, Brewguard Jeroboam, Tuhanarak, Underpriest Brogni.
-  - Siegfrund: Block Debuffs, revive, cleanse, Block Damage, ally attack.
-  - Ruella: Decrease DEF + Weaken + Increase ATK.
+- **Option A (role-built):** Siegfrund the Nephilim, Ruella, Brewguard Jeroboam, Khamir Scald-eye, Pythion.
+  - Siegfrund: Block Debuffs, revive, cleanse, Block Damage, ally attack. **Level 8**: not usable until he's built; Tuhanarak (Chimera 5★, level 60) holds the slot until then.
+  - Ruella (awakened 1): Decrease DEF + Weaken + Increase ATK.
   - Jeroboam: shield, cooldown reset, buff extend.
-  - Tuhanarak: Chimera 5★, cleanse + heal + Increase DEF.
-  - Brogni: Block Debuffs + shield.
+  - Khamir (awakened 3): revive, heal, Increase ATK + DEF, Turn Meter.
+  - Pythion (awakened 1): Block Debuffs, cleanse, heal, revive.
 - **Option B (video titles):** Dorothy Gale, The Scarecrow, Godseeker Aniri, Ezio Auditore, The Cowardly Lion. This is the Oz Quick Battle style ("SCARECROW Chimera Quick Battle Team!", Bronko, 1mo). Scarecrow brings cooldown cuts + ACC/RES. Lion brings Counterattack/Reflect.
 - Cold Brew's UNM team (2d), rebuilt by role:
   - Elva → **Pythion** (Block Debuffs, cleanse, heal, revive, Turn Meter: a full match).
@@ -93,17 +95,17 @@ Teams are built only from champions of that faction (faction per AyumiLove), pic
 
 | Crypt | Stars | Team | Gap to watch |
 |---|---|---|---|
-| Barbarians | 55 | Scyl of the Drakes, Valeria, Baroth the Bloodsoaked, Fahrakin the Fat, Armina | Video-verified: Nub Raids' Stage 21 (13d) runs Scyl + Valeria |
-| Sacred Order | 56 | Siegfrund the Nephilim, Mordecai, Ezio Auditore, Inquisitor Shamael, Anchorite | No gap |
+| Barbarians | 55 | Scyl of the Drakes, Valeria, Fahrakin the Fat, Baroth the Bloodsoaked, Armina | Video-verified: Nub Raids' Stage 21 (13d) runs Scyl + Valeria; No gap |
+| Sacred Order | 56 | Siegfrund the Nephilim, Mordecai, Ezio Auditore, Inquisitor Shamael, Hope | No gap |
 | Dwarves | 49 | Underpriest Brogni, Geomancer, Fodbor the Bard, Conellia, Melga Steelgirdle | No revive |
-| Banner Lords | 46 | Dorothy Gale, Archmage Hellmut, Ursala the Mourner, Giscard the Sigiled, Lordly Legionary | No cleanse; Tin Woodman (FW 5★) instead of Legionary for damage |
-| Knights Revenant | 45 | Arix, Dawncaller Sabitha, Miscreated Monster, Skeletor, Teodor the Savant | No gap |
-| Dark Elves | 42 | Madame Serris, Visix the Unbowed, Crimson Helm, Captain Temila, Kaiden | No cleanse |
-| Undead Hordes | 41 | Mausoleum Mage, Nethril, Anax, Elegaius, Seeker | No revive; The Scarecrow (revive) instead of Elegaius |
-| Skinwalkers | 40 | Yuzan the Marooned, The Cowardly Lion, Mighty Ukko, Hoforees the Tusked, Scabrius | No Decrease DEF |
+| Banner Lords | 46 | Dorothy Gale, Archmage Hellmut, Ursala the Mourner, Giscard the Sigiled, Lordly Legionary | No cleanse |
+| Knights Revenant | 45 | Skeletor, Doompriest, Miscreated Monster, Dawncaller Sabitha, Whisper | No gap |
+| Dark Elves | 42 | Madame Serris, Visix the Unbowed, Pain Keeper, Crimson Helm, Coldheart | No cleanse |
+| Undead Hordes | 41 | Mausoleum Mage, Nethril, Anax, Elegaius, Vogoth | No revive |
+| Skinwalkers | 40 | Yuzan the Marooned, The Cowardly Lion, Mighty Ukko, Fayne, Hoforees the Tusked | No gap |
 | Shadowkin | 37 | Lady Kimi, Jintoro, Toragi the Frog, Hotatsu, Tomoe | No revive, no cleanse |
-| Orcs | 27 | Gaellut Son of the Pact, Tagoar, Kreela Witch-Arm, Dhukk the Pierced, Zargala | No gap |
-| Demonspawn | 25 | Alure, Tainix Hateflower, Peydma, Magnarr, Excruciator | No revive, no cleanse. The hardest crypt |
+| Orcs | 27 | Gaellut Son of the Pact, Tagoar, Old Hermit Jorrg, Kreela Witch-Arm, Dhukk the Pierced | No gap |
+| Demonspawn | 25 | Alure, Tainix Hateflower, Peydma, Magnarr, Fellhound | No revive, no cleanse |
 
 Order: Barbarians and Dark Elves first (open now, and +15 stars ends reward part 14 at 730). Then Sacred Order, Dwarves and Banner Lords. Demonspawn and Orcs are the long poles.
 
@@ -124,15 +126,17 @@ Order: Barbarians and Dark Elves first (open now, and +15 stars ends reward part
 | Hard Spider | Khamir, Mordecai, Geomancer, Siegehulk, Wallmaster Othorion |
 
 ## Build order: champions that serve the most priority teams first
-1. **Underpriest Brogni**: Hydra K2, Demon Lord, Chimera A, Dwarves.
-2. **Fahrakin the Fat**: Hydra K3, Demon Lord (the engine), Barbarians.
-3. **Siegfrund the Nephilim** (Cat's Gaze): Hydra K1, Chimera A, Sacred Order, arena.
-4. **Tuhanarak**: Hydra K1, Chimera A, arena.
-5. **Mighty Ukko** (one copy only): Hydra K2 (Block Buffs, Decrease ATK, revive, Block Damage), Skinwalkers.
-6. **The Hex + Veil + Provoke carriers**: Searsha, Lysanthir, Stonebound Thisbe; Theimios, Rector Drath, Ezio; Dhukk, Brewguard Jeroboam. Without these the Hydra keys break.
-7. **Gaellut**: Hydra K3, Orcs. **Ursala**: Hydra K1, Demon Lord. **Valeria** + **Scyl**: Barbarians.
-8. The rest of each key: Geomancer, Pythion, Wallmaster Othorion. Then Demon Lord: Jintoro, Frozen Banshee. Then Chimera A: Ruella.
-9. Faction Wars gaps after that, crypt by crypt in the order above.
+Levels and awakening come from the 2026-12-06 recording (`data/account-snapshots/2026-12-07-collection.md`). Teams are still chosen by role; levels only say who needs building.
+
+1. **Fahrakin the Fat** (level 9, awakened 4): Hydra K3, Demon Lord (the engine), Barbarians. The cheapest big gain: he's already awakened.
+2. **Siegfrund the Nephilim** (level 8, Cat's Gaze): Hydra K1, Chimera A, Sacred Order, arena.
+3. **Underpriest Brogni** (level 60, not awakened): Hydra K2, Demon Lord, Dwarves. Awaken him first when soulstones allow.
+4. **Gaellut, Son of the Pact** (level 1) and **Dhukk the Pierced** (level 9): Hydra K3's Block Buffs and Provoke, plus Orcs.
+5. **Searsha the Charred** (level 9): Hydra K1's Hex + Block Buffs.
+6. **Mighty Ukko** (one copy only, level 50): Hydra K2 (Block Buffs, Decrease ATK, revive, Block Damage), Skinwalkers.
+7. **The other Hex / Veil / Provoke carriers** (level 50–60, need awakening rather than levels): Lysanthir, Stonebound Thisbe, Theimios, Rector Drath, Brewguard Jeroboam. Ezio is done (level 60, awakened 5).
+8. **Fayne** (level 40): Demon Lord. **Valeria** (level 9) + **Scyl**: Barbarians.
+9. Ruella (level 40) for Chimera A. Then Faction Wars gaps after that, crypt by crypt in the order above.
 
 **No duplicates:** don't feed books, gear or masteries to second copies (Mighty Ukko #2, Pythion #2) for now.
 

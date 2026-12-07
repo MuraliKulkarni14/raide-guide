@@ -52,3 +52,9 @@
 
 ## 2026-12-07 (account sync)
 - New `pipeline/account_sync.py`: reads Raid screen recordings/screenshots (local file or Drive link) with Gemini and merges champions, awakening, relics, Faction Wars stars and other progress into the repo. Tested on a synthetic card: rank, level, awakening, relic and FW stars came back correct. Environment now allows drive.google.com and drive.usercontent.google.com.
+
+## 2026-12-07 (first real account sync)
+- Read the 2026-12-06 screen recording (from Drive). Gemini named champions correctly but reported awakening 0 for everyone. Star colours, checked by eye: red = awakening, pink = ascension, gold = rank. New `pipeline/header_reader.py` reads names with Tesseract OCR and counts red stars from pixels: 6 fps, and a reading counts only when 2+ consecutive frames agree. 199/201 roster champions read; spot-checked by eye.
+- Awakening filled into the roster: 9 champions at 5 (Dorothy, Ezio, Cowardly Lion, Skeuramis…), 3 at 4 (incl. Fahrakin, still level 9), 14 at 3, 7 at 2, 30 at 1. 10 Epics the first roster pass missed were added (Fayne, Hope, Carlinia, Corpse Collector, Defiled Sinner, Kytis, Skullcrown, Alika, Old Hermit Jorrg, Frostbringer). The roster is now 211.
+- Awakening weight in roles.py cut to 0.5/star after 1.5 knocked Veil and Hex out of two Hydra keys. Plan: Pythion into Hydra K1, Scarecrow into K3 (all keys now have an ACC aura). New Demon Lord team: Fahrakin, Brogni, Fayne, Khamir, Ezio. Chimera A: Siegfrund, Ruella, Jeroboam, Khamir, Pythion. FW table refreshed. Build order now notes levels: Siegfrund 8, Gaellut 1, Fahrakin/Searsha/Dhukk 9.
+- Hydra and Demon Lord progress from the recording are in account-state. Gemini's wrong dry run was discarded.

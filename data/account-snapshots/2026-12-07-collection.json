@@ -1,0 +1,2857 @@
+{
+ "source": "1AEGITeTm0fgNbvgF278Fb7u18necM8Pr-screen-20261206-184623.mp4",
+ "method": "header OCR + star colours",
+ "legend": "red star = awakening, pink = ascension, gold = rank; copies sorted by level, first = main copy",
+ "champions": {
+  "The Cowardly Lion": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 5,
+    "ascension": 6,
+    "stars": "RRRRRP",
+    "frames": 12,
+    "t": 285.17
+   }
+  ],
+  "Dorothy Gale": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 5,
+    "ascension": 6,
+    "stars": "RRRRRP",
+    "frames": 10,
+    "t": 0.67
+   }
+  ],
+  "Ezio Auditore": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 5,
+    "ascension": 6,
+    "stars": "RRRRRP",
+    "frames": 4,
+    "t": 4.5
+   }
+  ],
+  "Khamir Scald-eye": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 3,
+    "ascension": 6,
+    "stars": "RRRPPP",
+    "frames": 12,
+    "t": 6.67
+   },
+   {
+    "level": 9,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 8,
+    "t": 67.0
+   }
+  ],
+  "Folan Silverhart": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 3,
+    "ascension": 6,
+    "stars": "RRRPPP",
+    "frames": 9,
+    "t": 8.67
+   }
+  ],
+  "Tuhanarak": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 13,
+    "t": 10.17
+   }
+  ],
+  "Pythion": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 12,
+    "t": 12.33
+   },
+   {
+    "level": 22,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 10,
+    "t": 51.33
+   }
+  ],
+  "The Tin Woodman": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 12,
+    "t": 14.33
+   }
+  ],
+  "Vestele Riverthorn": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 13,
+    "t": 16.33
+   }
+  ],
+  "Wallmaster Othorion": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 11,
+    "t": 18.5
+   }
+  ],
+  "Talenna Soulseer": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 11,
+    "t": 20.33
+   }
+  ],
+  "Legate Teox": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 10,
+    "t": 22.17
+   }
+  ],
+  "Underpriest Brogni": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 0,
+    "ascension": 6,
+    "stars": "PPPPPP",
+    "frames": 12,
+    "t": 23.83
+   }
+  ],
+  "Vallaryn the Equalizer": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 5,
+    "ascension": 5,
+    "stars": "RRRRR",
+    "frames": 11,
+    "t": 25.83
+   }
+  ],
+  "Skeletor": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 5,
+    "ascension": 5,
+    "stars": "RRRRR",
+    "frames": 11,
+    "t": 27.67
+   }
+  ],
+  "Scyl of the Drakes": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 2,
+    "ascension": 5,
+    "stars": "RRPPP",
+    "frames": 11,
+    "t": 29.5
+   }
+  ],
+  "Mighty Ukko": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 4,
+    "stars": "PPPPY",
+    "frames": 10,
+    "t": 31.33
+   },
+   {
+    "level": 9,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 9,
+    "t": 65.5
+   }
+  ],
+  "Theimios the Everdrinker": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 2,
+    "stars": "PPYYY",
+    "frames": 16,
+    "t": 33.0
+   }
+  ],
+  "Lysanthir Beastbane": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 1,
+    "stars": "PYYYY",
+    "frames": 15,
+    "t": 35.67
+   }
+  ],
+  "Teodor the Savant": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 1,
+    "stars": "PYYYY",
+    "frames": 10,
+    "t": 38.17
+   }
+  ],
+  "Yakarl the Scourge": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 11,
+    "t": 39.83
+   }
+  ],
+  "Brewguard Jeroboam": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 11,
+    "t": 41.67
+   }
+  ],
+  "Rhazin Scarhide": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 11,
+    "t": 43.5
+   }
+  ],
+  "Arix": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 11,
+    "t": 45.33
+   }
+  ],
+  "Keeyra the Watcher": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 11,
+    "t": 47.17
+   }
+  ],
+  "The Scarecrow": [
+   {
+    "level": 44,
+    "rank": 5,
+    "awakening": 3,
+    "ascension": 5,
+    "stars": "RRRPP",
+    "frames": 14,
+    "t": 49.0
+   }
+  ],
+  "Blizaar the Howler": [
+   {
+    "level": 22,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 12,
+    "t": 53.0
+   }
+  ],
+  "Jintoro": [
+   {
+    "level": 9,
+    "rank": 5,
+    "awakening": 3,
+    "ascension": 3,
+    "stars": "RRRYY",
+    "frames": 10,
+    "t": 55.0
+   }
+  ],
+  "Keberon the Underflame": [
+   {
+    "level": 9,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 3,
+    "stars": "PPPYY",
+    "frames": 8,
+    "t": 56.67
+   }
+  ],
+  "Valeria": [
+   {
+    "level": 9,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 12,
+    "t": 58.0
+   }
+  ],
+  "Matriarch Zarguna": [
+   {
+    "level": 9,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 11,
+    "t": 60.0
+   }
+  ],
+  "Searsha the Charred": [
+   {
+    "level": 9,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 10,
+    "t": 61.83
+   }
+  ],
+  "Korugar Death-Bell": [
+   {
+    "level": 9,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 12,
+    "t": 63.5
+   }
+  ],
+  "Hephraak": [
+   {
+    "level": 9,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 11,
+    "t": 68.33
+   }
+  ],
+  "Elegaius": [
+   {
+    "level": 9,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 8,
+    "t": 70.5
+   }
+  ],
+  "Kreela Witch-Arm": [
+   {
+    "level": 9,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 11,
+    "t": 71.83
+   }
+  ],
+  "Nethril": [
+   {
+    "level": 9,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 10,
+    "t": 73.67
+   }
+  ],
+  "Tekteon Fissureflesh": [
+   {
+    "level": 1,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 10,
+    "t": 75.33
+   }
+  ],
+  "Gaellut, Son of the Pact": [
+   {
+    "level": 1,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 12,
+    "t": 77.0
+   }
+  ],
+  "Lady Kimi": [
+   {
+    "level": 1,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 13,
+    "t": 79.0
+   }
+  ],
+  "Skeuramis": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 5,
+    "ascension": 6,
+    "stars": "RRRRRP",
+    "frames": 19,
+    "t": 86.83
+   }
+  ],
+  "Toragi the Frog": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 2,
+    "ascension": 6,
+    "stars": "RRPPPP",
+    "frames": 9,
+    "t": 90.0
+   }
+  ],
+  "Lady Annabelle": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 3,
+    "ascension": 6,
+    "stars": "RRRPPP",
+    "frames": 11,
+    "t": 91.5
+   }
+  ],
+  "Godseeker Aniri": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 9,
+    "t": 93.33
+   }
+  ],
+  "Maneater": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 10,
+    "t": 94.83
+   }
+  ],
+  "Geomancer": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 13,
+    "t": 96.5
+   }
+  ],
+  "Rector Drath": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 12,
+    "t": 98.67
+   }
+  ],
+  "Siegehulk": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 9,
+    "t": 100.67
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 225.0
+   }
+  ],
+  "High Khatun": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 9,
+    "t": 102.17
+   }
+  ],
+  "Duedan the Runic": [
+   {
+    "level": 50,
+    "rank": 6,
+    "awakening": 3,
+    "ascension": 6,
+    "stars": "RRRPPP",
+    "frames": 7,
+    "t": 103.67
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 197.5
+   }
+  ],
+  "Lionsguard Galatea": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 5,
+    "ascension": 5,
+    "stars": "RRRRR",
+    "frames": 7,
+    "t": 104.83
+   }
+  ],
+  "Whisper": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 3,
+    "ascension": 5,
+    "stars": "RRRPP",
+    "frames": 5,
+    "t": 106.0
+   }
+  ],
+  "Vogoth": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 2,
+    "ascension": 5,
+    "stars": "RRPPP",
+    "frames": 5,
+    "t": 106.83
+   }
+  ],
+  "Ursala the Mourner": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 1,
+    "ascension": 5,
+    "stars": "RPPPP",
+    "frames": 6,
+    "t": 107.67
+   }
+  ],
+  "Madame Serris": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 1,
+    "ascension": 5,
+    "stars": "RPPPP",
+    "frames": 5,
+    "t": 108.67
+   }
+  ],
+  "Aox the Rememberer": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 1,
+    "ascension": 5,
+    "stars": "RPPPP",
+    "frames": 5,
+    "t": 109.5
+   },
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 157.17
+   }
+  ],
+  "Doompriest": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 1,
+    "ascension": 5,
+    "stars": "RPPPP",
+    "frames": 4,
+    "t": 110.33
+   }
+  ],
+  "Tagoar": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 1,
+    "ascension": 5,
+    "stars": "RPPPP",
+    "frames": 5,
+    "t": 111.0
+   },
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 180.83
+   }
+  ],
+  "Stonebound Thisbe": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 1,
+    "ascension": 5,
+    "stars": "RPPPP",
+    "frames": 4,
+    "t": 111.83
+   }
+  ],
+  "Morag Bronzelock": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 1,
+    "ascension": 5,
+    "stars": "RPPPP",
+    "frames": 5,
+    "t": 112.5
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 6,
+    "t": 240.33
+   }
+  ],
+  "Anax": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 1,
+    "ascension": 5,
+    "stars": "RPPPP",
+    "frames": 4,
+    "t": 113.33
+   }
+  ],
+  "Fenax": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 1,
+    "ascension": 5,
+    "stars": "RPPPP",
+    "frames": 5,
+    "t": 114.0
+   }
+  ],
+  "Lightsworn": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 5,
+    "stars": "PPPPP",
+    "frames": 3,
+    "t": 114.83
+   }
+  ],
+  "Fenshi": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 5,
+    "stars": "PPPPP",
+    "frames": 4,
+    "t": 115.33
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 201.17
+   }
+  ],
+  "Venomage": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 5,
+    "stars": "PPPPP",
+    "frames": 4,
+    "t": 116.0
+   },
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 7,
+    "t": 163.33
+   }
+  ],
+  "Bowf the Rancid": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 5,
+    "stars": "PPPPP",
+    "frames": 4,
+    "t": 116.67
+   },
+   {
+    "level": 37,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 152.67
+   },
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 185.5
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 237.5
+   }
+  ],
+  "Hotatsu": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 4,
+    "stars": "PPPPY",
+    "frames": 3,
+    "t": 117.33
+   },
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 182.5
+   }
+  ],
+  "Armina": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 3,
+    "ascension": 3,
+    "stars": "RRRYY",
+    "frames": 4,
+    "t": 117.83
+   },
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 182.83
+   }
+  ],
+  "Tayrel": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 3,
+    "stars": "PPPYY",
+    "frames": 4,
+    "t": 118.5
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": null,
+    "ascension": null,
+    "stars": "YYYY",
+    "frames": 1,
+    "t": 237.17,
+    "uncertain": true
+   }
+  ],
+  "Yuzan the Marooned": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 2,
+    "stars": "PPYYY",
+    "frames": 3,
+    "t": 119.17
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 192.17
+   }
+  ],
+  "Wyrennon the Silken": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 1,
+    "ascension": 1,
+    "stars": "RYYYY",
+    "frames": 4,
+    "t": 119.67
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 239.33
+   }
+  ],
+  "Dawncaller Sabitha": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 4,
+    "t": 120.33
+   }
+  ],
+  "Fren'zi the Cackler": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 4,
+    "t": 121.0
+   },
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 155.17
+   }
+  ],
+  "Weregren Suncursed": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 3,
+    "t": 121.67
+   }
+  ],
+  "Psylar": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 3,
+    "t": 122.17
+   }
+  ],
+  "Zargala": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 4,
+    "t": 122.67
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 209.67
+   }
+  ],
+  "Mordecai": [
+   {
+    "level": 48,
+    "rank": 5,
+    "awakening": 1,
+    "ascension": 3,
+    "stars": "RPPYY",
+    "frames": 4,
+    "t": 123.33
+   }
+  ],
+  "Criodan the Blue": [
+   {
+    "level": 47,
+    "rank": 5,
+    "awakening": 1,
+    "ascension": 5,
+    "stars": "RPPPP",
+    "frames": 3,
+    "t": 124.0
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 214.33
+   }
+  ],
+  "Hilda Arnorndottr": [
+   {
+    "level": 39,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 5,
+    "stars": "PPPPP",
+    "frames": 5,
+    "t": 124.5
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 194.67
+   }
+  ],
+  "Archmage Hellmut": [
+   {
+    "level": 33,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 4,
+    "t": 125.33
+   }
+  ],
+  "Inquisitor Shamael": [
+   {
+    "level": 32,
+    "rank": 5,
+    "awakening": 3,
+    "ascension": 3,
+    "stars": "RRRYY",
+    "frames": 4,
+    "t": 126.0
+   }
+  ],
+  "Haarken Greatblade": [
+   {
+    "level": 22,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 4,
+    "t": 126.67
+   }
+  ],
+  "Seeker": [
+   {
+    "level": 20,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 4,
+    "t": 127.33
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 8,
+    "t": 235.17
+   },
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": null,
+    "ascension": null,
+    "stars": "YYYY",
+    "frames": 1,
+    "t": 185.33,
+    "uncertain": true
+   }
+  ],
+  "Skraank": [
+   {
+    "level": 9,
+    "rank": 5,
+    "awakening": 1,
+    "ascension": 5,
+    "stars": "RPPPP",
+    "frames": 4,
+    "t": 128.0
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 192.83
+   }
+  ],
+  "Dhukk the Pierced": [
+   {
+    "level": 9,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 4,
+    "t": 128.67
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 10,
+    "t": 227.17
+   }
+  ],
+  "Pann the Bowhorn": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 4,
+    "stars": "PPPP",
+    "frames": 3,
+    "t": 130.0
+   }
+  ],
+  "Mausoleum Mage": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 4,
+    "stars": "PPPP",
+    "frames": 3,
+    "t": 130.5
+   }
+  ],
+  "Masamoto": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 3,
+    "ascension": 3,
+    "stars": "RRRY",
+    "frames": 4,
+    "t": 131.0
+   }
+  ],
+  "Mistress of Hymns": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 3,
+    "ascension": 3,
+    "stars": "RRRY",
+    "frames": 4,
+    "t": 131.67
+   }
+  ],
+  "Alure": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 2,
+    "ascension": 2,
+    "stars": "RRYY",
+    "frames": 3,
+    "t": 132.33
+   }
+  ],
+  "Rearguard Sergeant": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 1,
+    "ascension": 1,
+    "stars": "RYYY",
+    "frames": 4,
+    "t": 133.33
+   }
+  ],
+  "Ruella": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 1,
+    "ascension": 1,
+    "stars": "RYYY",
+    "frames": 3,
+    "t": 134.0
+   }
+  ],
+  "Phranox": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 1,
+    "ascension": 1,
+    "stars": "RYYY",
+    "frames": 3,
+    "t": 134.5
+   },
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 168.33
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 241.33
+   }
+  ],
+  "Grunch Killjoy": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 135.0
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 204.33
+   }
+  ],
+  "Alaric the Hooded": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 135.5
+   }
+  ],
+  "Tomoe": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 136.17
+   },
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 177.5
+   }
+  ],
+  "Lady Etessa": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 136.5
+   },
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 178.0
+   }
+  ],
+  "Teshada": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 12,
+    "t": 137.0
+   },
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 7,
+    "t": 157.67
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 207.33
+   }
+  ],
+  "Missionary": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 5,
+    "t": 139.0
+   },
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 178.5
+   }
+  ],
+  "Basilisk": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 139.83
+   },
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 158.83
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 208.17
+   }
+  ],
+  "Souldrinker": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 6,
+    "t": 140.5
+   }
+  ],
+  "Skullcrusher": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 141.5
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 5,
+    "t": 210.67
+   }
+  ],
+  "Galapo the Recluse": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 142.17
+   },
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 9,
+    "t": 160.5
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 212.83
+   }
+  ],
+  "Gnarox Blackhorn": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 142.83
+   },
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 5,
+    "t": 179.0
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 7,
+    "t": 213.17
+   }
+  ],
+  "Locwain": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 143.5
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 214.67
+   }
+  ],
+  "Merouka": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 144.0
+   }
+  ],
+  "Umetogi": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 145.33
+   }
+  ],
+  "Vildrax": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 146.0
+   }
+  ],
+  "Kaiden": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 6,
+    "t": 146.5
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 228.83
+   }
+  ],
+  "Adriel": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 147.5
+   },
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 166.67
+   }
+  ],
+  "Jarang": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 148.17
+   },
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 6,
+    "t": 167.0
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 234.67
+   }
+  ],
+  "Enda Moonbeam": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 148.83
+   }
+  ],
+  "Yelagirna": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 149.33
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 241.67
+   }
+  ],
+  "Melga Steelgirdle": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 150.0
+   }
+  ],
+  "Masked Fearmonger": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 150.67
+   }
+  ],
+  "Jizoh": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 151.17
+   }
+  ],
+  "Steelskull": [
+   {
+    "level": 40,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 151.67
+   },
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 171.0
+   }
+  ],
+  "Broodlord": [
+   {
+    "level": 38,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 152.17
+   }
+  ],
+  "Lordly Legionary": [
+   {
+    "level": 27,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 153.33
+   },
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 164.83
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 229.17
+   }
+  ],
+  "Aeila Lifebraid": [
+   {
+    "level": 25,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 6,
+    "t": 153.83
+   }
+  ],
+  "Xanthe Seaflower": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 155.5
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 194.17
+   }
+  ],
+  "Baroth the Bloodsoaked": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 6,
+    "t": 156.17
+   }
+  ],
+  "Relickeeper": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 159.5
+   }
+  ],
+  "Thenasil": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 160.0
+   },
+   {
+    "level": 1,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 251.83
+   }
+  ],
+  "Kellan the Shrike": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": null,
+    "ascension": null,
+    "stars": "YYYY",
+    "frames": 1,
+    "t": 162.17,
+    "uncertain": true
+   },
+   {
+    "level": 22,
+    "rank": 4,
+    "awakening": null,
+    "ascension": null,
+    "stars": "YYYY",
+    "frames": 1,
+    "t": 162.0,
+    "uncertain": true
+   }
+  ],
+  "Endalia": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 162.33
+   },
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 179.83
+   }
+  ],
+  "Fylja": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 162.83
+   }
+  ],
+  "Sanguinia": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 164.5
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 9,
+    "t": 225.67
+   }
+  ],
+  "Atur": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 165.33
+   },
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 183.33
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 233.0
+   }
+  ],
+  "Sikara": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 165.83
+   }
+  ],
+  "Malkith Bloodflock": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 168.0
+   }
+  ],
+  "Kinagashi": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 169.17
+   }
+  ],
+  "Giscard the Sigiled": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 169.67
+   }
+  ],
+  "Chonoru": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 170.17
+   }
+  ],
+  "Woad-Painted": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 170.67
+   }
+  ],
+  "Deathless": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 171.5
+   }
+  ],
+  "Zelotah": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 171.83
+   },
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 5,
+    "t": 188.17
+   }
+  ],
+  "Marksman": [
+   {
+    "level": 23,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 9,
+    "t": 172.17
+   }
+  ],
+  "Lich": [
+   {
+    "level": 21,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 173.83
+   }
+  ],
+  "Crimson Helm": [
+   {
+    "level": 16,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 175.17
+   }
+  ],
+  "Neldor Rimeblade": [
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 2,
+    "ascension": 2,
+    "stars": "RRYY",
+    "frames": 4,
+    "t": 175.67
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 195.17
+   }
+  ],
+  "Broadmaw": [
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 176.33
+   }
+  ],
+  "Ambassador Lethelin": [
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 177.0
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 196.5
+   }
+  ],
+  "Aeshma": [
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 180.33
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 7,
+    "t": 220.33
+   }
+  ],
+  "Nogoryo": [
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 181.17
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 221.5
+   }
+  ],
+  "Arndulf": [
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 181.67
+   }
+  ],
+  "Conellia": [
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 182.0
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 11,
+    "t": 223.17
+   }
+  ],
+  "Pitiless One": [
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 183.67
+   },
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 6,
+    "t": 233.33
+   }
+  ],
+  "Aina": [
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 7,
+    "t": 184.0
+   }
+  ],
+  "Anchorite": [
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 186.0
+   }
+  ],
+  "Quargan the Crowned": [
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 186.33
+   }
+  ],
+  "Bushi": [
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 186.83
+   }
+  ],
+  "Drake": [
+   {
+    "level": 14,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 187.67
+   }
+  ],
+  "Rowan": [
+   {
+    "level": 12,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 189.0
+   }
+  ],
+  "Gorlos Hellmaw": [
+   {
+    "level": 11,
+    "rank": 4,
+    "awakening": null,
+    "ascension": null,
+    "stars": "YYYY",
+    "frames": 1,
+    "t": 189.67,
+    "uncertain": true
+   }
+  ],
+  "Fahrakin the Fat": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 4,
+    "ascension": 4,
+    "stars": "RRRR",
+    "frames": 4,
+    "t": 189.83
+   }
+  ],
+  "Unblinking": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 1,
+    "ascension": 1,
+    "stars": "RYYY",
+    "frames": 3,
+    "t": 190.5
+   }
+  ],
+  "Antigone Man-slayer": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 191.0
+   }
+  ],
+  "Deephook Nagis": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 191.67
+   },
+   {
+    "level": 1,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 247.0
+   }
+  ],
+  "Peydma": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 193.33
+   }
+  ],
+  "Fyr-gun Isbeil": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 5,
+    "t": 195.67
+   }
+  ],
+  "Mistrider Daithi": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 197.0
+   }
+  ],
+  "Djamarsa": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 197.83
+   }
+  ],
+  "Sir Artimage": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 8,
+    "t": 198.33
+   }
+  ],
+  "Kunoichi": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 199.67
+   }
+  ],
+  "Lady Eresh": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 200.17
+   }
+  ],
+  "Hoforees the Tusked": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 200.67
+   }
+  ],
+  "Sachi": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 203.33
+   }
+  ],
+  "Ceez": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 204.0
+   }
+  ],
+  "Tainix Hateflower": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 8,
+    "t": 204.83
+   }
+  ],
+  "Seneschal": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 206.17
+   }
+  ],
+  "Sepulcher Sentinel": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 5,
+    "t": 206.5
+   }
+  ],
+  "Ripper": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 208.5
+   }
+  ],
+  "Hexia": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 4,
+    "t": 209.0
+   }
+  ],
+  "Shatterbones": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 210.17
+   },
+   {
+    "level": 1,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 251.33
+   }
+  ],
+  "Tidemaster Dexikos": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 8,
+    "t": 211.5
+   }
+  ],
+  "Scabrius": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 7,
+    "t": 222.0
+   }
+  ],
+  "Dark Elhain": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 229.67
+   }
+  ],
+  "Miscreated Monster": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 230.0
+   }
+  ],
+  "Excruciator": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 10,
+    "t": 230.33
+   }
+  ],
+  "Captain Temila": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 232.0
+   }
+  ],
+  "Catacomb Councilor": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 3,
+    "t": 232.5
+   }
+  ],
+  "Bovos Sharphorn": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 8,
+    "t": 238.0
+   }
+  ],
+  "Trumborr": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 2,
+    "t": 240.0
+   }
+  ],
+  "Magnarr": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 6,
+    "t": 242.5
+   }
+  ],
+  "Fodbor the Bard": [
+   {
+    "level": 9,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 16,
+    "t": 244.33
+   }
+  ],
+  "Primus Atalact": [
+   {
+    "level": 1,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 11,
+    "t": 247.67
+   }
+  ],
+  "Burangiri": [
+   {
+    "level": 1,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 11,
+    "t": 249.5
+   }
+  ],
+  "Crypt Witch": [
+   {
+    "level": 1,
+    "rank": 4,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYY",
+    "frames": 13,
+    "t": 252.17
+   }
+  ],
+  "Coldheart": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 4,
+    "ascension": 6,
+    "stars": "RRRRPP",
+    "frames": 11,
+    "t": 291.17
+   }
+  ],
+  "Pain Keeper": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 3,
+    "ascension": 6,
+    "stars": "RRRPPP",
+    "frames": 5,
+    "t": 293.0
+   }
+  ],
+  "Kael": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 3,
+    "ascension": 6,
+    "stars": "RRRPPP",
+    "frames": 4,
+    "t": 293.83
+   }
+  ],
+  "Frozen Banshee": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 2,
+    "ascension": 6,
+    "stars": "RRPPPP",
+    "frames": 4,
+    "t": 294.5
+   }
+  ],
+  "Treeshield Knott": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 5,
+    "ascension": 5,
+    "stars": "RRRRR",
+    "frames": 6,
+    "t": 295.17
+   }
+  ],
+  "Fellhound": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 4,
+    "ascension": 5,
+    "stars": "RRRRP",
+    "frames": 7,
+    "t": 296.17
+   }
+  ],
+  "Bellower": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 3,
+    "ascension": 5,
+    "stars": "RRRPP",
+    "frames": 10,
+    "t": 297.33
+   }
+  ],
+  "Acolyte of the Slither": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 2,
+    "ascension": 5,
+    "stars": "RRPPP",
+    "frames": 7,
+    "t": 299.0
+   }
+  ],
+  "Bladerider": [
+   {
+    "level": 47,
+    "rank": 5,
+    "awakening": 5,
+    "ascension": 5,
+    "stars": "RRRRR",
+    "frames": 16,
+    "t": 300.17
+   }
+  ],
+  "Siegfrund the Nephilim": [
+   {
+    "level": 8,
+    "rank": 6,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYYY",
+    "frames": 15,
+    "t": 313.83
+   }
+  ]
+ },
+ "unmatched": [
+  {
+   "name": "Fayne",
+   "level": 40,
+   "stars": "RRYY",
+   "t": 132.83
+  },
+  {
+   "name": "Hope",
+   "level": 23,
+   "stars": "YYYY",
+   "t": 166.33
+  },
+  {
+   "name": "Carlinia",
+   "level": 23,
+   "stars": "YYYY",
+   "t": 168.83
+  },
+  {
+   "name": "Corpse Collector",
+   "level": 18,
+   "stars": "YYYY",
+   "t": 174.33
+  },
+  {
+   "name": "Defiled Sinner",
+   "level": 18,
+   "stars": "YYYY",
+   "t": 174.67
+  },
+  {
+   "name": "Kytis",
+   "level": 14,
+   "stars": "YYYY",
+   "t": 187.33
+  },
+  {
+   "name": "Skullcrown",
+   "level": 9,
+   "stars": "YYYY",
+   "t": 193.83
+  },
+  {
+   "name": "Alika",
+   "level": 9,
+   "stars": "YYYY",
+   "t": 207.83
+  },
+  {
+   "name": "Old Hermit Jorrg",
+   "level": 9,
+   "stars": "YYYY",
+   "t": 225.33
+  },
+  {
+   "name": "Frostbringer",
+   "level": 9,
+   "stars": "YYYY",
+   "t": 234.33
+  }
+ ]
+}
