@@ -169,16 +169,18 @@ def roles_of(kit):
 
 def load_owned():
     kits = json.loads((ROOT / "data" / "kits.json").read_text())
-    copies = {}
+    copies, awake = {}, {}
     with open(ROOT / "data" / "roster.csv", newline="") as f:
         for r in csv.DictReader(f):
             copies[r["Name"]] = int(r.get("Copies") or 1)
+            a = (r.get("Awakening") or "").strip()
+            awake[r["Name"]] = int(a) if a.isdigit() else None  # 0-6 awakening stars; None = not recorded
     champs = {}
     for name, k in kits.items():
         if "error" in k or not k.get("abilities"):
             continue
         champs[name] = {"roles": roles_of(k), "ratings": k.get("ratings", {}), "copies": copies.get(name, 1),
-                        "faction": k.get("faction", ""),
+                        "faction": k.get("faction", ""), "awakening": awake.get(name),
                         "rarity": k.get("rarity", ""), "url": k["url"]}
     return champs
 
@@ -188,7 +190,9 @@ def score_pick(c, mode, covered):
     gain = sum(w for r, w in need.items() if r in c["roles"] and r not in covered)
     overlap = sum(w * 0.25 for r, w in need.items() if r in c["roles"] and r in covered)
     stars = c["ratings"].get(MODES[mode]["rating"], 0)
-    return gain + overlap + stars * 3
+    # Awakened champions hit harder and survive more (and Hard dungeons scale on it): a modest
+    # tie-breaker that never outweighs a missing boss role. Unknown awakening counts as 0.
+    return gain + overlap + stars * 3 + (c.get("awakening") or 0) * 1.5
 
 
 def build(mode, champs, available, lead=None):
@@ -212,7 +216,8 @@ def explain(team, mode, champs):
     for n in team:
         c = champs[n]
         mine = [label(r) for r, _, _ in needs if r in c["roles"]]
-        lines.append(f"- **{n}** ({MODES[mode]['rating']} {c['ratings'].get(MODES[mode]['rating'], '?')}★): "
+        aw = f", awakened {c['awakening']}" if c.get("awakening") is not None else ""
+        lines.append(f"- **{n}** ({MODES[mode]['rating']} {c['ratings'].get(MODES[mode]['rating'], '?')}★{aw}): "
                      + (", ".join(mine) if mine else "damage / filler"))
     covered = set().union(*(champs[n]["roles"] for n in team)) if team else set()
     gaps = [f"{label(r)} ({why})" for r, w, why in needs if w >= 6 and r not in covered]

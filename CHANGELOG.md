@@ -45,3 +45,7 @@
 - Kit lookup fixed: hyphen/apostrophe-insensitive matching, aliases (Conan → Conan the Barbarian, Lydia the Soulseeker/Death-siren → Lydia the Deathsiren, Mikey/Donnie → Michelangelo/Donatello, Vulkanos Fjurm → Fumor), and 404s are no longer cached. Passive stat stacks (Conan's Dec DEF/ATK/ACC) now count as roles. 45/46 meta kits found; only Olynyx is on neither site.
 - Second copies aren't built (`build_duplicates: false`). Hydra keys regenerated without Ukko #2 / Pythion #2: Ursala joins Key 1, and Keys 2 and 3 are reshuffled. All three keys still cover Hex / Veil / Provoke / Decrease ATK / Block Buffs.
 - Cat's Gaze → Siegfrund the Nephilim (HellHades relic tier list: "any non-HP-based direct damage dealer", lists Siegfrund). Runner-up Fahrakin.
+
+## 2026-12-07 (souls + awakening)
+- Added the Altar of Souls collection (113/130) and soul currencies: `data/souls.md`, `data/souls.json`; summary in `plan/account-state.md`.
+- New `Awakening` column in `data/roster.csv` / `awakening` in `roster.json` (0–6; blank = not recorded). `pipeline/roles.py` uses it as a tie-breaker (+1.5 per awakening star; never outweighs a missing boss role). CLAUDE.md records the rule. Awakening priority list in account-state.

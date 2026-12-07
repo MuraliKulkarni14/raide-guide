@@ -13,6 +13,7 @@ This folder is a team-planning workspace for one Raid: Shadow Legends account. U
 | `plan/team-plan.md` | Current teams for arena, clan bosses, dungeons and Faction Wars, plus build order |
 | `data/kits.json`, `data/kits/` | AyumiLove guide data for every owned champion: ability tags, role, faction, per-mode star ratings, skill text |
 | `plan/role-teams.md` | Generated role-based teams (Hydra keys, Demon Lord, Chimera, FW per crypt) from `pipeline/roles.py` |
+| `data/souls.md`, `data/souls.json` | Altar of Souls collection (113/130 souls by rarity) and soul currencies, 2026-12-06 |
 | `plan/account-state.md` | Relics, fusion tokens, goals and progress that are not in the roster |
 
 Duplicate copies of a champion are separate roster rows. **Don't plan around second copies** (user, 2026-12-07: building duplicates wastes resources for now); `pipeline/config.json` `build_duplicates: false`.
@@ -21,6 +22,7 @@ Duplicate copies of a champion are separate roster rows. **Don't plan around sec
 
 - From an in-game screen recording on 2026-12-06, plus Visix the Unbowed added later.
 - On 2026-12-07 the user asked to drop stats and keep names. Ignore levels and stats when suggesting teams; the old stat data is in git history (commit 0f3828c and earlier) if ever needed.
+- **Awakening levels matter** (user, 2026-12-07): `data/roster.csv` has an `Awakening` column (0-6 stars; blank = not recorded yet). When recorded, prefer awakened champions between otherwise equal picks, weigh awakening for Hard dungeons, and put champions in the most priority teams first in line to awaken. `pipeline/roles.py` already uses the column. Second copies are never awakened (no duplicates).
 - "Epic or Rare" = the 4-star section of the recording mixed the two; faction is blank where not looked up.
 
 ## Game rules to respect

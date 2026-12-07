@@ -28,3 +28,9 @@ As of 2026-12-06. Update this file when things change.
 - Rotation at snapshot: Ogryn Tribes and Banner Lords closing; Dark Elves (42) and Barbarians (55) opening; Knights Revenant + Dwarves in 2d; High Elves + Orcs in 3d; Demonspawn + Sylvan in 4d; Lizardmen, Undead, Sacred Order in 5d; Skinwalkers 1w; Shadowkin 1w 4d.
 - Barbarians +5 stars = 720 tome; Barbarians + Dark Elves +15 = 730.
 - Crypt-by-crypt detail: `plan/faction-wars-2026-12-07.md`.
+
+## Souls and awakening (2026-12-06 recording)
+- Soul collection 113/130: 10 Mythical, 25 Legendary, 36 Epic, 42 Rare. Full list in `data/souls.md`. Star ranks not extracted.
+- Soul currencies: 2,015 / 690 / 511 (icons only, not labelled). Mortal Soulstone progress toward Immortal Soul Coins: 3/10. Also 167.64K silver, 3,165 gems.
+- Per-champion awakening levels: **not recorded yet**. Add them to the `Awakening` column of `data/roster.csv` (0-6).
+- Awakening priority, when soulstones allow (champions that serve the most priority teams): Underpriest Brogni, Fahrakin the Fat, Siegfrund the Nephilim, Tuhanarak, then the Hydra Hex/Veil/Provoke carriers (Searsha, Lysanthir, Stonebound Thisbe, Theimios, Rector Drath, Ezio, Dhukk, Brewguard Jeroboam). Never second copies.
