@@ -1,0 +1,47 @@
+{
+ "champions": [
+  {
+   "name": "Dorothy Gale",
+   "rarity": "Legendary",
+   "rank": 6,
+   "level": 60,
+   "awakening": 3
+  }
+ ],
+ "faction_wars": [
+  {
+   "crypt": "Barbarians",
+   "stars": 55
+  }
+ ],
+ "relics": [
+  {
+   "relic": "The Cat's Gaze",
+   "holder": "Dorothy Gale"
+  }
+ ],
+ "screens": [
+  "champion detail"
+ ],
+ "model": "gemini-3.7-flash",
+ "usage": {
+  "promptTokenCount": 1346,
+  "candidatesTokenCount": 72,
+  "totalTokenCount": 1775,
+  "promptTokensDetails": [
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1056
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 290
+   }
+  ],
+  "thoughtsTokenCount": 357,
+  "serviceTier": "standard"
+ },
+ "source_files": [
+  "test_card.png"
+ ]
+}

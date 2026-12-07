@@ -49,3 +49,6 @@
 ## 2026-12-07 (souls + awakening)
 - Added the Altar of Souls collection (113/130) and soul currencies: `data/souls.md`, `data/souls.json`; summary in `plan/account-state.md`.
 - New `Awakening` column in `data/roster.csv` / `awakening` in `roster.json` (0–6; blank = not recorded). `pipeline/roles.py` uses it as a tie-breaker (+1.5 per awakening star; never outweighs a missing boss role). CLAUDE.md records the rule. Awakening priority list in account-state.
+
+## 2026-12-07 (account sync)
+- New `pipeline/account_sync.py`: reads Raid screen recordings/screenshots (local file or Drive link) with Gemini and merges champions, awakening, relics, Faction Wars stars and other progress into the repo. Tested on a synthetic card: rank, level, awakening, relic and FW stars came back correct. Environment now allows drive.google.com and drive.usercontent.google.com.

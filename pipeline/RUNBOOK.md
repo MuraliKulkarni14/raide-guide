@@ -33,3 +33,8 @@ Run 1–3 with `bash pipeline/run.sh` (date defaults to today, UTC).
 - HTTP 400/403 from googleapis.com or generativelanguage.googleapis.com → the API key is missing or invalid in the environment's Network secrets. Report it and stop; don't invent results.
 - YouTube quota exhausted (403 `quotaExceeded`) → use the candidates found so far.
 - A video that Gemini rejects (private, age-restricted, too long) is skipped; the rest continue.
+
+## Account sync (screen recordings → repo)
+`python3 pipeline/account_sync.py [--dry-run] <file or Drive link> ...` uploads the recording or screenshots to the Gemini File API (free tier; Google deletes them after 48 h). It reads champions (rank, level, awakening, empowerment), relics, Faction Wars stars and other progress. It writes `data/account-snapshots/<date>-<n>.json` and a `-diff.md`, then updates `data/roster.csv`/`.json` (new champions, Awakening).
+- **Drive links:** the file must be shared as "Anyone with the link → Viewer". A private file makes Drive return a sign-in page, and the script stops with that message. Downloads land in `data/account-snapshots/incoming/`, which git ignores.
+- After a sync: review the diff (new names may be misreadings), run `pipeline/kits.py` for new champions, then `pipeline/roles.py`. Commit the snapshot and diff, but never the video.
