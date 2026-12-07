@@ -1,0 +1,258 @@
+Name,Rarity,Faction,Affinity,Stars,Level,HP,ATK,DEF,SPD,C.RATE %,C.DMG %,RES,ACC,Stats source
+Siegfrund the Nephilim,Mythical,Sacred Order,Magic,6,8,11620,1197,775,100,15,50,60,30,OCR
+Dorothy Gale,Legendary,Banner Lords,Spirit,6,60,72737,2379,3088,245,25,152,274,464,verified by eye
+Ezio Auditore,Legendary,Sacred Order,Spirit,6,60,37590,5140,2773,196,103,259,140,280,verified by eye
+Folan Silverhart,Legendary,Sylvan Watchers,Spirit,6,60,39775,4682,2525,203,108,209,103,345,verified by eye
+Khamir Scald-eye,Legendary,Ogryn Tribes,Magic,6,60,66370,2483,4435,311,37,74,226,148,verified by eye
+Legate Teox,Legendary,Lizardmen,Spirit,6,60,44102,4399,1918,189,103,185,82,100,verified by eye
+Pythion,Legendary,Lizardmen,Force,6,60,84503,1555,3244,238,30,56,101,70,verified by eye
+Talenna Soulseer,Legendary,High Elves,Spirit,6,60,60126,1722,3334,278,21,72,219,295,verified by eye
+The Cowardly Lion,Legendary,Skinwalkers,Magic,6,60,39356,2617,4263,204,89,241,270,265,verified by eye
+The Tin Woodman,Legendary,Banner Lords,Magic,6,60,48448,1654,3665,232,101,186,179,157,verified by eye
+Tuhanarak,Legendary,Barbarians,Void,6,60,47929,1422,3948,257,64,123,83,305,verified by eye
+Underpriest Brogni,Legendary,Dwarves,Magic,6,60,63786,1521,3127,237,33,83,171,146,verified by eye
+Vestele Riverthorn,Legendary,Sylvan Watchers,Magic,6,60,38927,4530,1565,212,80,235,124,167,verified by eye
+Wallmaster Othorion,Legendary,High Elves,Magic,6,60,35587,3914,1896,197,124,223,111,197,verified by eye
+Arix,Legendary,Knights Revenant,Magic,5,50,35407,1082,1138,123,49,83,100,50,OCR
+Brewguard Jeroboam,Legendary,Ogryn Tribes,Force,5,50,21756,1510,2013,168,53,,101,50,OCR - check CD
+Keeyra the Watcher,Legendary,Dwarves,Spirit,5,50,24638,1004,2020,173,114,79,59,98,OCR
+Lysanthir Beastbane,Legendary,High Elves,Spirit,5,50,21049,1182,2532,,37,79,48,133,OCR - check SPD
+Mighty Ukko,Legendary,Skinwalkers,Force,5,50,23800,1351,1185,135,31,65,66,224,OCR
+Rhazin Scarhide,Legendary,Lizardmen,Force,5,50,21346,1094,2109,99,33,94,59,4,OCR
+Scyl of the Drakes,Legendary,Barbarians,Magic,5,50,32608,2448,2543,161,39,77,110,131,OCR
+Skeletor,Legendary,Knights Revenant,Spirit,5,50,,2149,1962,107,30,149,165,164,OCR - check HP
+Teodor the Savant,Legendary,Knights Revenant,Spirit,5,50,27546,1025,1109,167,,65,69,111,OCR - check CR
+Theimios the Everdrinker,Legendary,Argonites,Force,5,50,14170,938,1088,102,15,50,30,30,OCR
+Vallaryn the Equalizer,Legendary,Undead Hordes,Magic,5,50,28086,2569,1888,203,27,151,279,348,OCR
+Yakarl the Scourge,Legendary,Barbarians,Void,5,50,26137,2654,874,173,51,85,30,48,OCR
+The Scarecrow,Legendary,Undead Hordes,Spirit,5,44,44623,1944,2365,230,15,54,319,305,OCR
+Blizaar the Howler,Legendary,Ogryn Tribes,Spirit,5,22,13065,516,847,102,15,50,30,60,OCR
+Pythion,Legendary,Lizardmen,Force,5,22,13884,532,775,100,15,50,30,30,OCR
+Elegaius,Legendary,Undead Hordes,Magic,5,9,11877,473,1040,101,15,50,60,30,OCR
+Hephraak,Legendary,Demonspawn,Magic,5,9,7796,805,584,99,15,50,60,30,OCR
+Jintoro,Legendary,Shadowkin,Magic,5,9,8946,798,596,102,15,50,60,30,OCR
+Keberon the Underflame,Legendary,Argonites,Force,5,9,8310,788,594,99,15,50,30,30,OCR
+Khamir Scald-eye,Legendary,Ogryn Tribes,Magic,5,9,11524,486,1110,100,15,50,60,30,OCR
+Korugar Death-Bell,Legendary,Ogryn Tribes,Force,5,9,11446,494,1079,98,15,50,30,30,OCR
+Kreela Witch-Arm,Legendary,Orcs,Magic,5,9,9147,1070,1053,89,15,50,60,30,OCR
+Matriarch Zarguna,Legendary,Orcs,Force,5,9,11682,513,586,100,15,50,30,30,OCR
+Mighty Ukko,Legendary,Skinwalkers,Force,5,9,9630,1047,592,99,15,50,30,30,OCR
+Nethril,Legendary,Undead Hordes,Spirit,5,9,8874,1128,560,94,15,50,30,60,OCR
+Searsha the Charred,Legendary,Sylvan Watchers,Force,5,9,10098,520,1057,95,15,50,30,30,OCR
+Valeria,Legendary,Barbarians,Force,5,9,11214,507,1023,103,15,50,30,30,OCR
+"Gaellut, Son of the Pact",Legendary,Orcs,Void,5,1,10800,455,542,99,15,50,30,0,OCR
+Lady Kimi,Legendary,Shadowkin,Magic,5,1,9937,528,4457,105,15,50,60,30,OCR
+Tekteon Fissureflesh,Legendary,Argonites,Void,5,1,10368,299,1074,98,15,50,30,0,OCR
+Visix the Unbowed,Legendary,Dark Elves,Void,,,,,,,,,,,added after recording (no stats)
+Geomancer,Epic,Dwarves,Force,6,60,44102,3047,2938,222,50,99,128,338,verified by eye
+Godseeker Aniri,Epic,Sacred Order,Void,6,60,41155,2023,3409,201,42,94,102,149,verified by eye
+High Khatun,Epic,Barbarians,Spirit,6,60,62109,1795,2119,213,26,74,95,232,verified by eye
+Lady Annabelle,Epic,Banner Lords,Spirit,6,60,43803,1944,2143,123,20,60,91,112,verified by eye
+Maneater,Epic,Ogryn Tribes,Void,6,60,62431,1471,1988,176,64,87,246,96,verified by eye
+Rector Drath,Epic,Knights Revenant,Force,6,60,50556,1955,2451,191,32,65,207,120,verified by eye
+Siegehulk,Epic,Ogryn Tribes,Magic,6,60,33813,3965,1768,175,103,169,129,211,verified by eye
+Skeuramis,Epic,High Elves,Magic,6,60,62679,2713,3835,236,37,110,466,307,verified by eye
+Toragi the Frog,Epic,Shadowkin,Magic,6,60,87353,2854,2332,235,37,70,299,267,verified by eye
+Duedan the Runic,Epic,Sylvan Watchers,Force,6,50,74106,2458,2600,169,53,82,190,213,verified by eye
+Anax,Epic,Undead Hordes,Spirit,5,50,24923,2669,1567,99,63,149,54,94,OCR (single frame)
+Aox the Rememberer,Epic,Lizardmen,Force,5,50,36342,1353,1471,199,15,64,99,114,OCR
+Armina,Epic,Barbarians,Magic,5,50,24810,2113,1460,113,52,91,34,65,OCR (single frame)
+Bowf the Rancid,Epic,Skinwalkers,Spirit,5,50,22099,7592,1093,113,15,50,45,106,OCR
+Dawncaller Sabitha,Epic,Knights Revenant,Void,5,50,31673,1323,1870,,15,76,,46,"OCR - check SPD, RES"
+Doompriest,Epic,Knights Revenant,Force,5,50,34651,1679,1202,134,27,68,115,137,OCR (single frame)
+Fenax,Epic,Sacred Order,Spirit,5,50,25319,2275,1075,182,76,54,65,173,OCR
+Fenshi,Epic,Shadowkin,Force,5,50,15640,1817,1118,119,41,118,66,73,OCR (single frame)
+Fren'zi the Cackler,Epic,Skinwalkers,Void,5,50,16392,1368,1888,162,42,66,45,86,OCR (single frame)
+Hotatsu,Epic,Shadowkin,Magic,5,50,23172,960,1636,98,54,79,102,68,OCR (single frame)
+Lightsworn,Epic,Sacred Order,Void,5,50,18600,799,1621,102,,66,45,69,OCR - check CR
+Lionsguard Galatea,Epic,Argonites,Spirit,5,50,33789,2913,1616,167,50,69,,162,OCR - check RES
+Madame Serris,Epic,Dark Elves,Void,5,50,40740,1150,1562,214,21,83,60,214,OCR
+Morag Bronzelock,Epic,Dwarves,Spirit,5,50,33428,1274,1912,195,108,154,94,136,OCR
+Psylar,Epic,Dark Elves,Void,5,50,32762,1255,1272,175,34,50,50,98,OCR (single frame)
+Stonebound Thisbe,Epic,Argonites,Spirit,5,50,34207,1420,1198,103,15,83,65,162,OCR (single frame)
+Tagoar,Epic,Orcs,Magic,5,50,37503,1448,1618,164,15,116,117,122,OCR
+Tayrel,Epic,High Elves,Magic,5,50,19903,1218,1717,103,86,81,103,114,OCR (single frame)
+Ursala the Mourner,Epic,Banner Lords,Void,5,50,33047,1714,1345,,31,71,104,117,OCR - check SPD
+Vogoth,Epic,Undead Hordes,Spirit,5,50,46485,,1738,187,52,72,725,194,OCR - check ATK
+Weregren Suncursed,Epic,Skinwalkers,Void,5,50,19632,1453,1071,119,51,137,97,26,OCR (single frame)
+Whisper,Epic,Knights Revenant,Void,5,50,26928,2955,2162,205,63,69,109,102,OCR (single frame)
+Wyrennon the Silken,Epic,Sylvan Watchers,Spirit,5,50,29161,1421,1712,130,15,50,96,107,OCR
+Yuzan the Marooned,Epic,Skinwalkers,Void,5,50,34342,1573,1352,133,27,59,45,59,OCR (single frame)
+Zargala,Epic,Orcs,Force,5,50,20144,2278,1098,137,21,65,59,178,OCR
+Mordecai,Epic,Sacred Order,Force,5,48,25960,1479,1508,172,26,53,117,235,OCR (single frame)
+Criodan the Blue,Epic,Sylvan Watchers,Magic,5,47,27881,1723,1344,117,37,83,147,168,OCR (single frame)
+Hilda Arnorndottr,Epic,Dwarves,Force,5,39,30052,1564,1584,233,27,80,129,148,OCR
+Archmage Hellmut,Epic,Banner Lords,Magic,5,33,23446,1375,1373,139,58,65,99,212,OCR (single frame)
+Inquisitor Shamael,Epic,Sacred Order,Void,5,32,17623,1449,1568,107,15,50,45,15,OCR (single frame)
+Haarken Greatblade,Epic,Barbarians,Void,5,22,11462,919,1037,105,15,50,45,15,OCR
+Seeker,Epic,Undead Hordes,Magic,5,20,17488,1336,1769,146,24,66,93,65,OCR (single frame)
+Dhukk the Pierced,Epic,Orcs,Magic,5,9,16736,1195,1905,114,,71,126,56,OCR - check CR
+Skraank,Epic,Ogryn Tribes,Void,5,9,20368,1827,1268,194,53,127,131,69,OCR (single frame)
+Adriel,Epic or Rare,,Magic,4,40,11598,669,1123,102,15,50,75,45,OCR (single frame)
+Alaric the Hooded,Epic or Rare,,Force,4,40,16294,1771,695,160,21,76,56,64,OCR (single frame)
+Alure,Epic or Rare,,Magic,4,40,18509,1937,614,112,35,81,106,46,OCR (single frame)
+Basilisk,Epic or Rare,,Force,4,40,14456,1070,816,135,22,65,59,85,OCR (single frame)
+Dark Athel,Epic or Rare,,Magic,4,40,13855,1469,1069,105,15,50,75,45,OCR (single frame)
+Enda Moonbeam,Epic or Rare,,Spirit,4,40,8931,942,562,99,15,50,45,75,OCR (single frame)
+Endalia,Epic or Rare,,Magic,4,40,12367,515,761,98,15,50,75,45,OCR
+Galapo the Recluse,Epic or Rare,,Magic,4,40,22510,769,1359,136,,50,103,85,OCR - check CR
+Gnarox Blackhorn,Epic or Rare,,Magic,4,40,13589,686,1039,119,19,59,93,91,OCR (single frame)
+Grunch Killjoy,Epic or Rare,,Force,4,40,18290,1204,1112,107,15,59,73,63,OCR (single frame)
+Jarang,Epic or Rare,,Magic,4,40,16109,1315,865,128,44,78,138,45,OCR
+Jizoh,Epic or Rare,,Spirit,4,40,12018,1259,1873,102,43,50,45,145,OCR (single frame)
+Kaiden,Epic or Rare,,Magic,4,40,17385,692,1309,130,27,59,94,73,OCR
+Lady Etessa,Epic or Rare,,Force,4,40,9927,1198,1113,105,15,50,45,45,OCR (single frame)
+Locwain,Epic or Rare,,Magic,4,40,10028,1185,1057,98,15,50,75,45,OCR (single frame)
+Masamoto,Epic or Rare,,Spirit,4,40,15385,1651,1645,104,15,50,45,795,OCR (single frame)
+Masked Fearmonger,Epic or Rare,,Spirit,4,40,8924,692,1112,130,110,81,45,75,OCR (single frame)
+Mausoleum Mage,Epic or Rare,,Force,4,40,16789,1307,865,194,28,72,38,136,OCR (single frame)
+Melga Steelgirdle,Epic or Rare,,Spirit,4,40,21994,1272,945,141,,54,113,75,OCR - check CR
+Merouka,Epic or Rare,,Magic,4,40,12685,1071,1308,114,22,59,126,62,OCR (single frame)
+Missionary,Epic or Rare,,Force,4,40,11377,609,771,102,15,50,49,45,OCR
+Mistress of Hymns,Epic or Rare,,Spirit,4,40,15768,1249,1257,103,15,50,45,75,OCR
+Pann the Bowhorn,Epic or Rare,,Force,4,40,16701,1624,768,198,34,83,45,64,OCR (single frame)
+Phranox,Epic or Rare,,Spirit,4,40,18605,1581,859,117,42,63,53,75,OCR (single frame)
+Rearguard Sergeant,Epic or Rare,,Force,4,40,18135,692,1334,103,26,56,107,100,OCR (single frame)
+Ruella,Epic or Rare,,Spirit,4,40,15857,1187,587,101,15,50,52,75,OCR (single frame)
+Skullcrusher,Epic or Rare,,Force,4,40,12887,1054,1397,118,35,59,45,45,OCR (single frame)
+Souldrinker,Epic or Rare,,Force,4,40,18111,1592,786,116,28,54,113,46,OCR
+Steelskull,Epic or Rare,,Spirit,4,40,10172,1135,1132,103,15,50,45,75,OCR (single frame)
+Teshada,Epic or Rare,,Force,4,40,17243,727,1507,111,21,119,69,73,OCR
+Tomoe,Epic or Rare,,Force,4,40,10518,1138,680,104,15,50,45,45,OCR (single frame)
+Umetogi,Epic or Rare,,Magic,4,40,9402,918,622,105,15,50,,45,OCR - check RES
+Vildrax,Epic or Rare,,Magic,4,40,22494,572,1292,,28,71,110,60,OCR - check SPD
+Yelagirna,Epic or Rare,,Spirit,4,40,12300,1008,639,111,29,83,45,85,OCR (single frame)
+Broodlord,Epic or Rare,,Force,4,38,10780,1103,1125,107,15,50,45,45,OCR (single frame)
+Bowf the Rancid,Epic or Rare,Skinwalkers,Spirit,4,37,11179,569,806,105,15,50,45,75,OCR
+Lordly Legionary,Epic or Rare,,Magic,4,27,8913,1092,547,97,15,50,75,45,OCR (single frame)
+Aeila Lifebraid,Epic or Rare,,Void,4,25,9383,599,516,101,15,50,45,15,OCR
+Adriel,Epic or Rare,,Magic,4,23,9631,578,506,106,15,50,75,45,OCR (single frame)
+Aox the Rememberer,Epic or Rare,Lizardmen,Force,4,23,9931,465,598,104,15,50,45,45,OCR (single frame)
+Atur,Epic or Rare,,Magic,4,23,9436,480,608,102,15,50,75,45,OCR (single frame)
+Baroth the Bloodsoaked,Epic or Rare,,Force,4,23,9783,425,629,103,15,50,45,45,OCR
+Basilisk,Epic or Rare,,Force,4,23,8801,616,539,104,15,50,45,45,OCR (single frame)
+Chonoru,Epic or Rare,,Spirit,4,23,7651,574,592,103,15,50,45,75,OCR (single frame)
+Deathless,Epic or Rare,,Spirit,4,23,9144,525,544,95,15,50,45,75,OCR (single frame)
+Endalia,Epic or Rare,,Magic,4,23,9804,413,594,99,15,50,75,45,OCR (single frame)
+Fylja,Epic or Rare,,Magic,4,23,8447,555,596,107,15,50,75,45,OCR (single frame)
+Galapo the Recluse,Epic or Rare,,Magic,4,23,8930,465,625,104,15,50,75,45,OCR
+Giscard the Sigiled,Epic or Rare,,Spirit,4,23,9081,485,545,97,15,50,45,75,OCR (single frame)
+Jarang,Epic or Rare,,Magic,4,23,8006,1105,483,104,15,50,75,45,OCR
+Kinagashi,Epic or Rare,,Spirit,4,23,8474,565,537,104,15,50,45,75,OCR (single frame)
+Lordly Legionary,Epic or Rare,,Magic,4,23,8109,643,495,96,15,50,75,45,OCR (single frame)
+Malkith Bloodflock,Epic or Rare,,Spirit,4,23,11716,1048,539,99,15,50,45,75,OCR (single frame)
+Marksman,Epic or Rare,,Spirit,4,23,11546,222,442,95,15,50,45,75,OCR
+Phranox,Epic or Rare,,Spirit,4,23,11546,210,492,98,15,50,45,75,OCR (single frame)
+Relickeeper,Epic or Rare,,Force,4,23,7860,633,534,98,15,50,45,45,OCR (single frame)
+Sanguinia,Epic or Rare,,Magic,4,23,10553,438,603,103,15,50,75,45,OCR (single frame)
+Sikara,Epic or Rare,,Magic,4,23,9642,456,618,105,15,50,,45,OCR - check RES
+Steelskull,Epic or Rare,,Spirit,4,23,8016,637,498,106,15,50,45,75,OCR (single frame)
+Teshada,Epic or Rare,,Force,4,23,8660,437,634,102,15,50,45,45,OCR
+Thenasil,Epic or Rare,,Force,4,23,9045,523,516,96,15,50,45,45,OCR (single frame)
+Venomage,Epic or Rare,Lizardmen,Magic,4,23,8791,534,599,102,15,50,75,45,OCR
+Woad-Painted,Epic or Rare,,Spirit,4,23,8233,595,524,103,15,50,45,75,OCR (single frame)
+Crimson Helm,Epic or Rare,,Spirit,4,16,7937,379,600,93,15,50,30,60,OCR (single frame)
+Aeshma,Epic or Rare,,Magic,4,14,11302,518,515,98,15,50,75,45,OCR (single frame)
+Ambassador Lethelin,Epic or Rare,,Force,4,14,8181,455,491,97,15,50,45,45,OCR (single frame)
+Anchorite,Epic or Rare,,Spirit,4,14,8336,510,462,105,15,50,49,75,OCR (single frame)
+Armina,Epic or Rare,Barbarians,Magic,4,14,8596,576,415,103,15,50,75,45,OCR (single frame)
+Arndulf,Epic or Rare,,Magic,4,14,8002,484,511,98,15,50,75,45,OCR (single frame)
+Bowf the Rancid,Epic or Rare,Skinwalkers,Spirit,4,14,7982,521,516,107,15,50,45,75,OCR (single frame)
+Broadmaw,Epic or Rare,,Void,4,14,8735,451,484,103,15,50,45,15,OCR (single frame)
+Bushi,Epic or Rare,,Spirit,4,14,11399,633,412,99,15,50,45,75,OCR (single frame)
+Conellia,Epic or Rare,,Magic,4,14,8538,422,570,106,15,50,75,45,OCR (single frame)
+Drake,Epic or Rare,,Spirit,4,14,10954,596,478,101,15,50,45,795,OCR (single frame)
+Endalia,Epic or Rare,,Magic,4,14,9081,357,540,100,15,50,75,45,OCR (single frame)
+Gnarox Blackhorn,Epic or Rare,,Magic,4,14,8222,385,602,105,15,50,75,45,OCR
+Hotatsu,Epic or Rare,Shadowkin,Magic,4,14,8018,409,614,103,15,50,75,45,OCR (single frame)
+Lady Etessa,Epic or Rare,,Force,4,14,11334,543,518,105,15,50,45,45,OCR (single frame)
+Missionary,Epic or Rare,,Force,4,14,10401,623,619,124,,62,45,71,OCR - check CR
+Neldor Rimeblade,Epic or Rare,,Force,4,14,15823,1005,,88,15,50,45,45,OCR - check DEF
+Nogoryo,Epic or Rare,,Magic,4,14,8102,570,465,104,15,50,,45,OCR - check RES
+Pitiless One,Epic or Rare,,Magic,4,14,8781,504,506,96,15,50,75,45,OCR (single frame)
+Quargan the Crowned,Epic or Rare,,Spirit,4,14,7995,3623,542,103,15,50,49,75,OCR (single frame)
+Seeker,Epic or Rare,Undead Hordes,Magic,4,14,,627,,,15,50,35,45,"OCR - check HP, DEF, SPD"
+Tomoe,Epic or Rare,,Force,4,14,7656,459,552,105,15,50,45,45,OCR (single frame)
+Zelotah,Epic or Rare,,Spirit,4,14,12124,521,470,101,15,50,45,75,OCR
+Rowan,Epic or Rare,,Void,4,12,11258,750,397,129,15,81,63,95,OCR (single frame)
+Gorlos Hellmaw,Epic or Rare,,Spirit,4,11,14263,1048,588,121,106,72,122,91,OCR (single frame)
+Aeshma,Epic or Rare,,Magic,4,9,6336,561,438,98,15,50,75,45,OCR
+Ambassador Lethelin,Epic or Rare,,Force,4,9,10637,509,421,100,15,50,45,45,OCR (single frame)
+Antigone Man-slayer,Epic or Rare,,Void,4,9,8965,378,449,98,15,50,30,0,OCR (single frame)
+Atur,Epic or Rare,,Magic,4,9,11695,412,494,101,15,50,,45,OCR - check RES
+Basilisk,Epic or Rare,,Force,4,9,10813,510,401,105,15,50,45,45,OCR (single frame)
+Bovos Sharphorn,Epic or Rare,,Spirit,4,9,11691,363,503,104,15,50,45,75,OCR
+Bowf the Rancid,Epic or Rare,Skinwalkers,Spirit,4,9,11754,413,502,103,15,50,45,75,OCR (single frame)
+Captain Temila,Epic or Rare,,Magic,4,9,10918,466,423,96,15,50,60,30,OCR (single frame)
+Catacomb Councilor,Epic or Rare,,Magic,4,9,10477,551,438,100,15,50,75,45,OCR (single frame)
+Ceez,Epic or Rare,,Force,4,9,6037,608,394,97,15,50,45,45,OCR (single frame)
+Conellia,Epic or Rare,,Magic,4,9,8435,354,506,108,15,50,75,45,OCR
+Dark Elhain,Epic or Rare,,Magic,4,9,10950,567,420,101,15,50,,45,OCR - check RES
+Deephook Nagis,Epic or Rare,,Void,4,9,8642,385,450,98,15,50,30,0,OCR (single frame)
+Dhukk the Pierced,Epic or Rare,Orcs,Magic,4,9,10890,385,577,103,15,50,75,45,OCR
+Djamarsa,Epic or Rare,,Force,4,9,11694,429,461,104,15,50,45,45,OCR (single frame)
+Duedan the Runic,Epic or Rare,Sylvan Watchers,Force,4,9,11769,441,429,97,15,50,45,45,OCR (single frame)
+Excruciator,Epic or Rare,,Magic,4,9,5484,605,372,96,15,50,60,30,OCR
+Fahrakin the Fat,Epic or Rare,,Spirit,4,9,16052,1148,1337,105,15,80,45,75,OCR (single frame)
+Fenshi,Epic or Rare,Shadowkin,Force,4,9,11644,478,418,99,15,50,45,45,OCR (single frame)
+Fodbor the Bard,Epic or Rare,,Spirit,4,9,11030,603,365,106,15,50,45,75,OCR
+Fyr-gun Isbeil,Epic or Rare,,Force,4,9,10327,586,415,105,15,50,45,45,OCR
+Gnarox Blackhorn,Epic or Rare,,Magic,4,9,7927,364,524,106,15,50,75,45,OCR
+Grunch Killjoy,Epic or Rare,,Force,4,9,,454,472,99,15,50,45,45,OCR - check HP
+Hexia,Epic or Rare,,Force,4,9,6358,584,378,103,15,50,45,45,OCR (single frame)
+Hilda Arnorndottr,Epic or Rare,Dwarves,Force,4,9,11708,443,468,103,15,50,45,45,OCR (single frame)
+Hoforees the Tusked,Epic or Rare,,Force,4,9,,480,436,101,15,50,45,45,OCR - check HP
+Jarang,Epic or Rare,,Magic,4,9,10974,556,400,106,15,50,75,45,OCR (single frame)
+Kunoichi,Epic or Rare,,Force,4,9,10758,457,493,103,15,50,45,45,OCR (single frame)
+Lady Eresh,Epic or Rare,,Force,4,9,10769,475,478,97,15,50,45,45,OCR (single frame)
+Locwain,Epic or Rare,,Magic,4,9,10956,477,427,99,15,50,75,45,OCR (single frame)
+Lordly Legionary,Epic or Rare,,Magic,4,9,11131,467,473,96,15,50,75,45,OCR (single frame)
+Magnarr,Epic or Rare,,Spirit,4,9,11936,347,439,98,15,50,30,60,OCR
+Miscreated Monster,Epic or Rare,,Magic,4,9,8295,478,406,95,15,50,,45,OCR - check RES
+Mistrider Daithi,Epic or Rare,,Force,4,9,10630,568,370,99,15,50,45,45,OCR (single frame)
+Morag Bronzelock,Epic or Rare,Dwarves,Spirit,4,9,11673,348,541,105,15,50,45,75,OCR
+Neldor Rimeblade,Epic or Rare,,Force,4,9,10752,537,394,98,15,50,45,45,OCR (single frame)
+Nogoryo,Epic or Rare,,Magic,4,9,10796,568,399,104,15,50,75,45,OCR (single frame)
+Peydma,Epic or Rare,,Void,4,9,11702,400,477,99,15,50,30,0,OCR (single frame)
+Pitiless One,Epic or Rare,,Magic,4,9,11187,566,382,94,15,50,75,45,OCR
+Ripper,Epic or Rare,,Force,4,9,10841,514,410,103,15,50,45,45,OCR (single frame)
+Sachi,Epic or Rare,,Force,4,9,6240,526,3701,101,15,50,45,45,OCR
+Sanguinia,Epic or Rare,,Magic,4,9,8930,419,482,104,15,50,75,45,OCR
+Scabrius,Epic or Rare,,Magic,4,9,6183,567,442,102,15,50,75,45,OCR
+Seneschal,Epic or Rare,,Force,4,9,11760,,424,98,15,50,45,45,OCR - check ATK
+Sepulcher Sentinel,Epic or Rare,,Force,4,9,11410,397,499,98,15,50,45,45,OCR
+Shatterbones,Epic or Rare,,Force,4,9,6094,613,381,98,15,50,45,45,OCR (single frame)
+Siegehulk,Epic or Rare,Ogryn Tribes,Magic,4,9,11767,518,416,99,15,50,75,45,OCR (single frame)
+Sir Artimage,Epic or Rare,,Force,4,9,6457,517,422,97,15,50,45,45,OCR
+Skraank,Epic or Rare,Ogryn Tribes,Void,4,9,10389,514,449,99,15,50,45,15,OCR (single frame)
+Skullcrusher,Epic or Rare,,Force,4,9,11004,496,430,97,15,50,45,45,OCR
+Tainix Hateflower,Epic or Rare,,Force,4,9,11556,476,384,95,15,50,30,30,OCR
+Teshada,Epic or Rare,,Force,4,9,10844,370,535,102,15,50,45,45,OCR (single frame)
+Tidemaster Dexikos,Epic or Rare,,Magic,4,9,9048,373,410,100,15,50,60,30,OCR
+Trumborr,Epic or Rare,,Spirit,4,9,,345,548,105,15,50,45,75,OCR - check HP
+Unblinking,Epic or Rare,,Spirit,4,9,16229,423,455,98,15,50,45,75,OCR (single frame)
+Wyrennon the Silken,Epic or Rare,Sylvan Watchers,Spirit,4,9,11379,367,501,98,15,50,45,75,OCR (single frame)
+Xanthe Seaflower,Epic or Rare,,Force,4,9,11040,459,424,96,15,50,30,30,OCR (single frame)
+Yelagirna,Epic or Rare,,Spirit,4,9,11638,481,448,103,15,50,45,75,OCR
+Yuzan the Marooned,Epic or Rare,Skinwalkers,Void,4,9,7971,356,522,103,15,50,45,15,OCR
+Zargala,Epic or Rare,Orcs,Force,4,9,6424,613,360,103,15,50,45,45,OCR (single frame)
+Burangiri,Epic or Rare,,Force,4,1,6220,315,528,99,15,50,45,45,OCR
+Crypt Witch,Epic or Rare,,Magic,4,1,5821,521,366,97,15,50,75,45,OCR
+Deephook Nagis,Epic or Rare,,Void,4,1,10581,444,388,98,15,50,30,0,OCR (single frame)
+Primus Atalact,Epic or Rare,,Void,4,1,10552,300,515,102,15,50,45,15,OCR
+Shatterbones,Epic or Rare,,Force,4,1,5578,473,415,95,15,50,45,45,OCR (single frame)
+Kellan the Shrike,Epic or Rare,,Magic,3,23,7750,639,524,98,15,50,75,45,OCR (single frame)
+Lich,Epic or Rare,,Force,3,21,,384,1057,99,15,50,35,45,OCR - check HP
+Aina,Epic or Rare,,Magic,3,14,7909,639,443,106,15,50,75,45,OCR
+Fren'zi the Cackler,Epic or Rare,Skinwalkers,,2,23,,,,,15,50,35,,"OCR - check HP, ATK, DEF, SPD, ACC"
+Xanthe Seaflower,Epic or Rare,,Force,2,23,9243,410,1034,93,15,50,30,30,OCR (single frame)
+Seeker,Epic or Rare,Undead Hordes,Magic,,9,6401,1593,422,106,15,50,75,45,OCR
+Coldheart,Rare,Dark Elves,Void,6,60,29216,3446,2455,227,82,311,92,202,OCR
+Frozen Banshee,Rare,Undead Hordes,Magic,6,60,29276,2831,2014,127,114,91,107,148,OCR (single frame)
+Kael,Rare,Dark Elves,Magic,6,60,29374,3520,2075,134,45,183,40,167,OCR (single frame)
+Pain Keeper,Rare,Dark Elves,Void,6,60,52512,2477,1847,167,33,96,141,63,OCR
+Acolyte of the Slither,Rare,Argonites,Spirit,5,50,27662,1346,1106,125,15,55,81,123,verified by eye
+Bellower,Rare,Ogryn Tribes,Void,5,50,34634,2083,1740,195,38,66,122,107,OCR
+Fellhound,Rare,Demonspawn,Void,5,50,22622,1498,1706,116,27,111,135,25,OCR
+Treeshield Knott,Rare,Sylvan Watchers,Void,5,50,33649,2016,2239,203,27,98,,151,OCR - check RES
+Bladerider,Rare,Argonites,Magic,5,47,,2356,1584,137,34,175,164,108,OCR - check HP
