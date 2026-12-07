@@ -9,6 +9,7 @@ import datetime as dt
 import json
 import re
 import sys
+import time
 
 from common import CONFIG, PIPE, http_json, run_dir
 
@@ -53,24 +54,28 @@ SCHEMA = {
 }
 
 
-def pick_model():
+def model_candidates():
+    """Stable Flash models, newest first. On the free tier some models have no quota
+    (429 with limit 0); watch() then falls back to the next one."""
     want = CONFIG.get("gemini_model", "auto")
     if want != "auto":
-        return want
+        return [want]
     models = http_json(f"{API}/models?pageSize=200", "GEMINI_API_KEY").get("models", [])
-    best = None
+    found = []
     for m in models:
         name = m["name"].split("/")[-1]
         if "generateContent" not in m.get("supportedGenerationMethods", []):
             continue
         if not re.fullmatch(r"gemini-(\d+(?:\.\d+)?)-flash", name):
             continue  # stable Flash models only: no -lite, -preview, -exp, tts, image
-        ver = float(re.match(r"gemini-(\d+(?:\.\d+)?)", name).group(1))
-        if best is None or ver > best[0]:
-            best = (ver, name)
-    if not best:
+        found.append((float(re.match(r"gemini-(\d+(?:\.\d+)?)", name).group(1)), name))
+    if not found:
         raise RuntimeError("no stable gemini-*-flash model found; set gemini_model in config.json")
-    return best[1]
+    return [n for _, n in sorted(found, reverse=True)]
+
+
+class QuotaExhausted(Exception):
+    pass
 
 
 def select(cands):
@@ -103,7 +108,17 @@ def watch(model, c):
             "temperature": 0,
         },
     }
-    r = http_json(f"{API}/models/{model}:generateContent", "GEMINI_API_KEY", body, timeout=600)
+    for attempt in range(2):
+        try:
+            r = http_json(f"{API}/models/{model}:generateContent", "GEMINI_API_KEY", body, timeout=600)
+            break
+        except RuntimeError as e:
+            msg = str(e)
+            if "HTTP 429" not in msg:
+                raise
+            if "limit: 0" in msg or "PerDay" in msg or attempt == 1:
+                raise QuotaExhausted(msg) from None
+            time.sleep(65)  # per-minute free-tier limit: wait it out once
     text = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
     out = json.loads(text)
     out["usage"] = r.get("usageMetadata", {})
@@ -114,15 +129,33 @@ def main(date):
     rd = run_dir(date)
     cands = json.loads((rd / "candidates.json").read_text())
     CACHE.mkdir(parents=True, exist_ok=True)
-    model = pick_model()
+    models = model_candidates()
+    model = models.pop(0)
     chosen = select(cands)
-    print(f"watch: model {model}, {len(chosen)} new videos")
+    print(f"watch: model {model}, {len(chosen)} new videos (free tier only: {CONFIG.get('free_tier_only', True)})")
     results = []
-    for c in chosen:
-        try:
-            ext = watch(model, c)
-        except Exception as e:  # one bad video must not sink the run
-            print(f"  FAILED {c['video_id']} {c['title'][:60]}: {e}")
+    for n, c in enumerate(chosen):
+        if n:
+            time.sleep(CONFIG.get("gemini_seconds_between_calls", 30))
+        while True:
+            try:
+                ext = watch(model, c)
+                break
+            except QuotaExhausted as e:
+                if models and "limit: 0" in str(e):
+                    model = models.pop(0)
+                    print(f"  no free quota on that model, trying {model}")
+                    continue
+                print(f"  free-tier quota used up, stopping after {len(results)} videos: {str(e)[:120]}")
+                ext = None
+                break
+            except Exception as e:  # one bad video must not sink the run
+                print(f"  FAILED {c['video_id']} {c['title'][:60]}: {e}")
+                ext = False
+                break
+        if ext is None:
+            break
+        if ext is False:
             continue
         rec = {k: c[k] for k in ("video_id", "url", "title", "channel", "published", "age_days", "views", "tags")}
         rec.update(model=model, watched_on=date, extraction=ext)

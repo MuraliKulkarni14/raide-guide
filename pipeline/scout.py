@@ -69,6 +69,8 @@ def main(date):
     for vid, v in info.items():
         if v["duration_s"] < CONFIG["min_duration_seconds"]:
             continue  # drops Shorts and clips
+        if v["duration_s"] > CONFIG.get("max_duration_seconds", 2400):
+            continue  # long streams blow the Gemini free-tier token-per-minute limit
         text = (v["title"] + " " + v["description"]).lower()
         if "raid" not in text and "rsl" not in text:
             continue
