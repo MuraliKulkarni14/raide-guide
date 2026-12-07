@@ -34,3 +34,10 @@ As of 2026-12-06. Update this file when things change.
 - Soul currencies: 2,015 / 690 / 511 (icons only, not labelled). Mortal Soulstone progress toward Immortal Soul Coins: 3/10. Also 167.64K silver, 3,165 gems.
 - Per-champion awakening levels: **not recorded yet**. Add them to the `Awakening` column of `data/roster.csv` (0-6).
 - Awakening priority, when soulstones allow (champions that serve the most priority teams): Underpriest Brogni, Fahrakin the Fat, Siegfrund the Nephilim, Tuhanarak, then the Hydra Hex/Veil/Provoke carriers (Searsha, Lysanthir, Stonebound Thisbe, Theimios, Rector Drath, Ezio, Dhukk, Brewguard Jeroboam). Never second copies.
+
+## From the 2026-12-06 screen recording (read 2026-12-07)
+- Account: level 74, power 4.1M. Energy 1,584 (above the 130 cap), 167.64K silver, 3,165 gems.
+- **Hydra** (3/3 keys, 2 d 9 h left in the rotation): Hard bar at 16%, HP 55.55M / 340M (Quick Battle: 9). Brutal shows an ∞ bar, HP 0 / 490M, heads level 310, Quick Battle locked. Nightmare shows ∞, HP 0 / 610M. A lower row (likely Normal) showed HP 0 / 111M. On the clan board the top three were ShadowKing 405.89M, ZeroRendition 87.11M and FrenchFriezz 33.91M.
+- **Demon Lord** (2/2 keys, 10 h 37 m left): Hard bar at 87%, HP 168.73M / 194.14M. Brutal ∞ 0 / 361.56M, Nightmare ∞ 0 / 652.76M, Ultra-Nightmare ∞ 0 / 1.18B (greyed out).
+- What the ∞ bars mean wasn't checked; they are recorded as shown.
+- Awakening, rank and level for every champion in the collection: `data/account-snapshots/2026-12-07-collection.md` (header OCR + star colours; red = awakening, pink = ascension).
