@@ -31,7 +31,7 @@ def get(url):
 
 
 def norm(s):
-    s = html.unescape(s).lower().replace("’", "'")
+    s = html.unescape(s).lower().replace("’", "").replace("'", "")
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
 
@@ -50,13 +50,31 @@ def index():
     return out
 
 
+ALIASES = {  # names videos/Gemini use -> AyumiLove's spelling (normalised)
+    "conan": "conan the barbarian",
+    "lydia the soulseeker": "lydia the deathsiren",  # Gemini's misreading; the only Lydia on AyumiLove/HellHades
+    "lydia the death siren": "lydia the deathsiren",
+    "mikey": "michelangelo", "donnie": "donatello", "leo": "leonardo", "raph": "raphael",  # TMNT nicknames
+    "vulkanos fjurm": "vulkanos fumor",
+}
+
+
 def find_url(name, idx):
-    n = norm(name)
+    """Exact name, then ignoring spaces/hyphens (Death-siren = Deathsiren), then a unique
+    prefix or whole-word containment (Narses -> Wight King Narses), then a close fuzzy match."""
+    import difflib
+    n = ALIASES.get(norm(name), norm(name))
     if n in idx:
         return idx[n]
-    starts = [k for k in idx if k.startswith(n + " ") or n.startswith(k + " ")]
-    if len(starts) == 1:
-        return idx[starts[0]]
+    squash = {k.replace(" ", ""): k for k in idx}
+    if n.replace(" ", "") in squash:
+        return idx[squash[n.replace(" ", "")]]
+    hits = [k for k in idx if k.startswith(n + " ") or n.startswith(k + " ") or f" {n} " in f" {k} "]
+    if len(hits) == 1:
+        return idx[hits[0]]
+    close = difflib.get_close_matches(n.replace(" ", ""), list(squash), n=1, cutoff=0.85)
+    if close:
+        return idx[squash[close[0]]]
     slug = re.sub(r"[^a-z0-9]+", "-", html.unescape(name).lower().replace("'", "")).strip("-")
     return f"https://ayumilove.net/raid-shadow-legends-{slug}-skill-mastery-equip-guide/"
 
@@ -93,7 +111,7 @@ def fetch(name, idx):
     path = KITS / f"{slug}.json"
     if path.exists():
         k = json.loads(path.read_text())
-        if (dt.date.today() - dt.date.fromisoformat(k["fetched"])).days < MAX_AGE:
+        if "error" not in k and (dt.date.today() - dt.date.fromisoformat(k["fetched"])).days < MAX_AGE:
             return k, False
     try:
         k = parse(get(url), url)

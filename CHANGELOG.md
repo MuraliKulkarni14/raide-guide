@@ -40,3 +40,8 @@
 - New `pipeline/roles.py`: maps kits to roles, builds teams from each mode's role requirements (Hydra needs from the HellHades head guides), and for every video team explains why each champion is used and which owned champion replaces it (`runs/<date>/substitutes.md`). Added to the weekly run.
 - Plan rewritten around roles. All three Hydra keys now cover Hex / Veil / Provoke / Decrease ATK / Block Buffs. New Demon Lord team (Fahrakin, Brogni, Ursala, Jintoro, Frozen Banshee). Chimera has a role-built Option A. Faction Wars teams are built per crypt from faction members. The build order is ranked by how many priority teams each champion serves.
 - EPYRE Cob's Hydra team rebuilt 6/6 from owned champions by role (Tuhanarak, Theimios, Rector Drath, Gaellut + Tin Woodman, Cowardly Lion).
+
+## 2026-12-07 (kit fixes, no duplicates, Cat's Gaze)
+- Kit lookup fixed: hyphen/apostrophe-insensitive matching, aliases (Conan → Conan the Barbarian, Lydia the Soulseeker/Death-siren → Lydia the Deathsiren, Mikey/Donnie → Michelangelo/Donatello, Vulkanos Fjurm → Fumor), and 404s are no longer cached. Passive stat stacks (Conan's Dec DEF/ATK/ACC) now count as roles. 45/46 meta kits found; only Olynyx is on neither site.
+- Second copies aren't built (`build_duplicates: false`). Hydra keys regenerated without Ukko #2 / Pythion #2: Ursala joins Key 1, and Keys 2 and 3 are reshuffled. All three keys still cover Hex / Veil / Provoke / Decrease ATK / Block Buffs.
+- Cat's Gaze → Siegfrund the Nephilim (HellHades relic tier list: "any non-HP-based direct damage dealer", lists Siegfrund). Runner-up Fahrakin.

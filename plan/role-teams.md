@@ -6,23 +6,15 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 
 ## Hydra (3 keys, 18 different champions)
 
-### Key 1: Searsha the Charred, Siegfrund the Nephilim, Theimios the Everdrinker, Tuhanarak, Geomancer, Pythion
+### Key 1: Searsha the Charred, Siegfrund the Nephilim, Theimios the Everdrinker, Tuhanarak, Geomancer, Ursala the Mourner
 - **Searsha the Charred** (Hydra 5★): Block Buffs, Hex, Decrease DEF, HP Burn
 - **Siegfrund the Nephilim** (Hydra 4★): Cleanse, Revive, Block Damage, Ally Attack, Block Debuffs
 - **Theimios the Everdrinker** (Hydra 3★): Perfect Veil, Provoke, Shield, Poison, Aura ACC
 - **Tuhanarak** (Hydra 5★): Block Buffs, Cleanse, Decrease ATK, Aura ACC
 - **Geomancer** (Hydra 5★): Weaken, HP Burn, Decrease ACC
-- **Pythion** (Hydra 5★): Cleanse, Revive, Block Debuffs
+- **Ursala the Mourner** (Hydra 4★): Decrease ATK, Revive, Increase ATK
 
-### Key 2: Mighty Ukko, Gaellut, Son of the Pact, Lysanthir Beastbane, Fahrakin the Fat, Rector Drath, Dhukk the Pierced
-- **Mighty Ukko** (Hydra 5★): Block Buffs, Decrease ATK, Revive, Block Damage, Decrease ACC
-- **Gaellut, Son of the Pact** (Hydra 5★): Block Buffs, Decrease DEF, Cleanse, Shield
-- **Lysanthir Beastbane** (Hydra 5★): Hex, Weaken
-- **Fahrakin the Fat** (Hydra 3★): Decrease DEF, HP Burn, Increase ATK, Ally Attack, Poison
-- **Rector Drath** (Hydra 5★): Perfect Veil, Decrease ATK, Revive
-- **Dhukk the Pierced** (Hydra 4★): Decrease DEF, Provoke, Decrease ATK, Decrease ACC
-
-### Key 3: Mighty Ukko, Underpriest Brogni, Ezio Auditore, Wallmaster Othorion, Brewguard Jeroboam, Stonebound Thisbe
+### Key 2: Mighty Ukko, Underpriest Brogni, Ezio Auditore, Wallmaster Othorion, Brewguard Jeroboam, Stonebound Thisbe
 - **Mighty Ukko** (Hydra 5★): Block Buffs, Decrease ATK, Revive, Block Damage, Decrease ACC
 - **Underpriest Brogni** (Hydra 5★): Cleanse, HP Burn, Shield, Increase ATK, Block Debuffs
 - **Ezio Auditore** (Hydra 5★): Decrease DEF, Perfect Veil, Poison
@@ -30,6 +22,14 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 - **Brewguard Jeroboam** (Hydra 5★): Cleanse, Provoke, Shield
 - **Stonebound Thisbe** (Hydra 3★): Block Buffs, Hex, Decrease ATK, Aura ACC
 - *Not covered:* Weaken (Damage)
+
+### Key 3: Gaellut, Son of the Pact, Rector Drath, Lysanthir Beastbane, Fahrakin the Fat, Dhukk the Pierced, Pythion
+- **Gaellut, Son of the Pact** (Hydra 5★): Block Buffs, Decrease DEF, Cleanse, Shield
+- **Rector Drath** (Hydra 5★): Perfect Veil, Decrease ATK, Revive
+- **Lysanthir Beastbane** (Hydra 5★): Hex, Weaken
+- **Fahrakin the Fat** (Hydra 3★): Decrease DEF, HP Burn, Increase ATK, Ally Attack, Poison
+- **Dhukk the Pierced** (Hydra 4★): Decrease DEF, Provoke, Decrease ATK, Decrease ACC
+- **Pythion** (Hydra 5★): Cleanse, Revive, Block Debuffs
 
 ## Demon Lord (killable, Quick Battle): Fahrakin the Fat, Underpriest Brogni, Ursala the Mourner, Jintoro, Frozen Banshee
 - **Fahrakin the Fat** (Demon Lord 5★): Decrease DEF, Poison, HP Burn, Increase ATK, Ally Attack

@@ -3,7 +3,7 @@
 As of 2026-12-06. Update this file when things change.
 
 ## Relics owned
-- The Cat's Gaze (legendary event relic, ignore-DEF damage) — on Legate Teox
+- The Cat's Gaze (legendary event relic, ignore-DEF damage) — on Legate Teox → moving to Siegfrund the Nephilim (HellHades relic tier list names him; 2026-12-07).
 - Wand of Submission x3 (reflects hard CC; arena relic)
 
 ## Currencies and tokens

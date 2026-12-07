@@ -11,14 +11,14 @@ import re
 import sys
 from collections import Counter
 
-from common import ROOT, run_dir
+from common import CONFIG, ROOT, run_dir
 
 # role -> regex over AyumiLove ability tags (RSL_<Scope>_<Effect>[_n%]).
 TAG_ROLES = {
-    "decrease_def": r"_(Aoe|Target)_DecreaseDefense",
+    "decrease_def": r"_(Aoe|Target)_DecreaseDefense|StatStack_DecDef",
     "weaken": r"_(Aoe|Target)_Weaken",
-    "decrease_atk": r"_(Aoe|Target)_DecreaseAttack",
-    "decrease_acc": r"_(Aoe|Target)_DecreaseAccuracy",
+    "decrease_atk": r"_(Aoe|Target)_DecreaseAttack|StatStack_DecAtk",
+    "decrease_acc": r"_(Aoe|Target)_DecreaseAccuracy|StatStack_DecAcc",
     "decrease_spd": r"_(Aoe|Target)_DecreaseSpeed",
     "block_buffs": r"_(Aoe|Target)_BlockBuffs",
     "buff_strip": r"_(Aoe|Target|PsvAoe|PsvTarget)_(RemoveBuffs|StealBuffs)",
@@ -229,7 +229,9 @@ def role_teams():
            "required roles, plus 3 points per AyumiLove star for that mode. Treat these as a starting point to check, not a verdict.", ""]
     # Hydra: 3 keys, every copy usable once.
     # Hydra: the 3 keys draft in turns (snake order) so no key hoards a scarce role like Hex.
-    pool = Counter({n: c["copies"] for n, c in champs.items()})
+    # Second copies are not built unless config says so (user: duplicates waste resources for now).
+    dupes = CONFIG.get("build_duplicates", False)
+    pool = Counter({n: (c["copies"] if dupes else 1) for n, c in champs.items()})
     keys, cov = [[], [], []], [set(), set(), set()]
     for rnd in range(MODES["Hydra"]["size"]):
         for i in (range(3) if rnd % 2 == 0 else range(2, -1, -1)):
@@ -300,8 +302,15 @@ def substitutes(date):
                 continue
             k = meta.get(ch["name"], {})
             why = roles_of(k) & needs if k.get("abilities") else set()
-            if not why:
-                out.append(f"- ✘ {ch['name']}: no kit found ({ch.get('role', '')}); pick by the video's stated role")
+            if not k.get("abilities"):
+                out.append(f"- ✘ {ch['name']}: not on AyumiLove ({ch.get('role', '')}); pick by the video's stated role")
+                continue
+            if not why:  # kit found, but it is a pure damage dealer for this mode: replace by mode rating
+                best = max((n for n in champs if n not in used),
+                           key=lambda n: champs[n]["ratings"].get(MODES[mode]["rating"], 0))
+                used.add(best)
+                out.append(f"- ✘ {ch['name']}: damage slot, no {MODES[mode]['rating']} role in the kit → **{best}** "
+                           f"({MODES[mode]['rating']} {champs[best]['ratings'].get(MODES[mode]['rating'], '?')}★)")
                 continue
             ranked = sorted((n for n in champs if n not in used),
                             key=lambda n: (-len(champs[n]["roles"] & why),

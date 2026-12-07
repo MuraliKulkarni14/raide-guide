@@ -11,7 +11,12 @@ Then it names the owned champion that covers those roles (`pipeline/runs/<date>/
 is `pipeline/roles.py`, and its full output with every alternative is in `plan/role-teams.md`.
 
 ## Relics
-- **Cat's Gaze:** Legate Teox is no longer in a Hydra key. Move it to **Ezio Auditore** (Key 3 damage + Perfect Veil).
+- **Cat's Gaze → Siegfrund the Nephilim.**
+  - What HellHades' relic tier list (updated Jan 2026) says: "Best use: any non-HP-based direct damage dealer. Watch out for champions with built-in Ignore Defence, since going above 100% gives no benefit." It lists **Siegfrund** under "Good on".
+  - Siegfrund hits on ATK (multipliers 2–6 ATK). His built-in Ignore DEF is 50% on one skill only, so the relic still adds value.
+  - He is in more priority teams than anyone else who could hold it: Hydra Key 1, Chimera A, the Sacred Order crypt, and leading Arena B.
+  - Runner-up: **Fahrakin the Fat** (4.3/7.3 ATK, no built-in Ignore DEF, so every stack counts). Pick him if Demon Lord damage matters more to you than everything else.
+  - Weaker fits: Ezio (built-in 35%, plus a bonus hit that already ignores 100%) and Legate Teox (built-in up to 50%).
 - **Wand of Submission ×3:** Tuhanarak, Dorothy Gale, Visix the Unbowed (arena). Unchanged.
 
 ---
@@ -29,16 +34,18 @@ Block Buffs is the MVP role on four of the six heads. Every key below covers all
 
 | Key | Team | Hex | Veil | Provoke | Dec ATK | Block Buffs | Revive / cleanse |
 |---|---|---|---|---|---|---|---|
-| 1 | Searsha the Charred, Siegfrund the Nephilim, Theimios the Everdrinker, Tuhanarak, Geomancer, Pythion | Searsha | Theimios | Theimios | Tuhanarak | Searsha, Tuhanarak | Siegfrund, Pythion / Tuhanarak, Pythion |
-| 2 | Mighty Ukko, Gaellut Son of the Pact, Lysanthir Beastbane, Fahrakin the Fat, Rector Drath, Dhukk the Pierced | Lysanthir | Drath | Dhukk | Ukko, Drath, Dhukk | Ukko, Gaellut | Ukko, Drath / Gaellut |
-| 3 | Mighty Ukko (2nd copy), Underpriest Brogni, Ezio Auditore, Wallmaster Othorion, Brewguard Jeroboam, Stonebound Thisbe | Thisbe | Ezio | Jeroboam | Ukko, Othorion, Thisbe | Ukko, Othorion, Thisbe | Ukko / Brogni, Jeroboam |
+| 1 | Searsha the Charred, Siegfrund the Nephilim (Cat's Gaze), Theimios the Everdrinker, Tuhanarak, Geomancer, Ursala the Mourner | Searsha | Theimios | Theimios | Tuhanarak, Ursala | Searsha, Tuhanarak | Siegfrund, Ursala / Siegfrund, Tuhanarak |
+| 2 | Mighty Ukko, Underpriest Brogni, Ezio Auditore, Wallmaster Othorion, Brewguard Jeroboam, Stonebound Thisbe | Thisbe | Ezio | Jeroboam | Ukko, Othorion, Thisbe | Ukko, Othorion, Thisbe | Ukko / Brogni, Jeroboam |
+| 3 | Gaellut Son of the Pact, Rector Drath, Lysanthir Beastbane, Fahrakin the Fat, Dhukk the Pierced, Pythion | Lysanthir | Drath | Dhukk | Drath, Dhukk | Gaellut | Drath, Pythion / Gaellut, Pythion |
+
+**No duplicate copies are built (user's choice).** Your second Mighty Ukko and second Pythion stay unbuilt. To change that, set `build_duplicates` in `pipeline/config.json`.
 
 Damage per key:
-- **Key 1:** Searsha's HP Burn, Geomancer's Weaken + HP Burn, Theimios' poisons, Siegfrund's ally attacks.
-- **Key 2:** Fahrakin's Decrease DEF + poison + HP Burn + ally attack, Lysanthir's Weaken.
-- **Key 3:** Ezio's Decrease DEF + poison, Othorion's ally attack + Enemy Max HP, Brogni's Increase ATK + HP Burn. No Weaken in this key.
+- **Key 1:** Searsha's HP Burn, Geomancer's Weaken + HP Burn, Theimios' poisons, Siegfrund's ally attacks with Cat's Gaze, Ursala's Increase ATK.
+- **Key 2:** Ezio's Decrease DEF + poison, Othorion's ally attack + Enemy Max HP, Brogni's Increase ATK + HP Burn. No Weaken in this key.
+- **Key 3:** Fahrakin's Decrease DEF + poison + HP Burn + ally attack, Lysanthir's Weaken, Dhukk's Decrease DEF.
 
-ACC targets: ~410 for Nightmare, ~265 for Hard. Keys 1 and 3 have an ACC aura (Theimios/Tuhanarak, Thisbe). **Key 2 has none.** If its debuffs miss, swap Fahrakin for **Teodor the Savant**: you get an ACC aura and poisons, and Decrease DEF is still there from Gaellut and Dhukk.
+ACC targets: ~410 for Nightmare, ~265 for Hard. Keys 1 and 2 have an ACC aura (Theimios/Tuhanarak, Thisbe). **Key 3 has none.** If its debuffs miss, swap Fahrakin for **Teodor the Savant**: you get an ACC aura and poisons, and Decrease DEF is still there from Gaellut and Dhukk.
 
 **Video-backed alternative.** EPYRE Cob's Nightmare team ("WE 4X'd HIS CLAN BOSS DAMAGE!", 6d) is Lamasu, Bayek, Mavara, Cowardly Lion, Tin Woodman, Uugo. Rebuilt by role from your roster:
 - **The Tin Woodman** and **The Cowardly Lion** stay as they are.
@@ -47,9 +54,9 @@ ACC targets: ~410 for Nightmare, ~265 for Hard. Keys 1 and 3 have an ACC aura (T
 - **Rector Drath** replaces Mavara (Perfect Veil, revive).
 - **Gaellut** replaces Uugo (Block Buffs, Decrease DEF, cleanse; loses Block Damage and revive).
 
-It's 6 of 6 owned, but it takes four champions out of Keys 1–2. Try it as Key 1 if the generated Key 1 underperforms. Then the leftovers (Searsha, Siegfrund, Geomancer, Pythion, Ukko, Lysanthir…) re-form Key 2.
+It's 6 of 6 owned, but it takes four champions out of Keys 1 and 3. Try it as Key 1 if the generated Key 1 underperforms. Then the leftovers (Searsha, Siegfrund, Geomancer, Ursala, Lysanthir, Fahrakin, Dhukk, Pythion…) re-form Key 3.
 
-Bench, by role: Hex → none spare. Veil → none spare. Provoke → Skeuramis, Vogoth. Block Buffs → Gaellut / Ukko are the only extras. Damage → Teodor, Legate Teox, Dorothy Gale, Tin Woodman, Vestele (Hydra 5★, Weaken).
+Bench, by role: Hex → none spare. Veil → none spare. Provoke → Skeuramis, Vogoth. Block Buffs → none spare. Damage → Teodor, Legate Teox, Dorothy Gale, Tin Woodman, Vestele (Hydra 5★, Weaken).
 
 ## Demon Lord — killable, Quick Battle (no speed tune)
 **Team:** Fahrakin the Fat, Underpriest Brogni, Ursala the Mourner, Jintoro, Frozen Banshee. Each has 5★ for Demon Lord on AyumiLove.
@@ -117,15 +124,17 @@ Order: Barbarians and Dark Elves first (open now, and +15 stars ends reward part
 | Hard Spider | Khamir, Mordecai, Geomancer, Siegehulk, Wallmaster Othorion |
 
 ## Build order: champions that serve the most priority teams first
-1. **Underpriest Brogni**: Hydra K3, Demon Lord, Chimera A, Dwarves.
-2. **Fahrakin the Fat**: Hydra K2, Demon Lord (the engine), Barbarians.
-3. **Siegfrund the Nephilim**: Hydra K1, Chimera A, Sacred Order, arena.
+1. **Underpriest Brogni**: Hydra K2, Demon Lord, Chimera A, Dwarves.
+2. **Fahrakin the Fat**: Hydra K3, Demon Lord (the engine), Barbarians.
+3. **Siegfrund the Nephilim** (Cat's Gaze): Hydra K1, Chimera A, Sacred Order, arena.
 4. **Tuhanarak**: Hydra K1, Chimera A, arena.
-5. **Mighty Ukko ×2**: Hydra K2 + K3 (Block Buffs, Decrease ATK, revive, Block Damage), Skinwalkers.
+5. **Mighty Ukko** (one copy only): Hydra K2 (Block Buffs, Decrease ATK, revive, Block Damage), Skinwalkers.
 6. **The Hex + Veil + Provoke carriers**: Searsha, Lysanthir, Stonebound Thisbe; Theimios, Rector Drath, Ezio; Dhukk, Brewguard Jeroboam. Without these the Hydra keys break.
-7. **Gaellut**: Hydra K2, Orcs. **Valeria** + **Scyl**: Barbarians.
-8. The rest of each key: Geomancer, Pythion, Wallmaster Othorion. Then Demon Lord: Jintoro, Ursala, Frozen Banshee. Then Chimera A: Ruella.
+7. **Gaellut**: Hydra K3, Orcs. **Ursala**: Hydra K1, Demon Lord. **Valeria** + **Scyl**: Barbarians.
+8. The rest of each key: Geomancer, Pythion, Wallmaster Othorion. Then Demon Lord: Jintoro, Frozen Banshee. Then Chimera A: Ruella.
 9. Faction Wars gaps after that, crypt by crypt in the order above.
+
+**No duplicates:** don't feed books, gear or masteries to second copies (Mighty Ukko #2, Pythion #2) for now.
 
 **Fusion tokens (3):** Gnut (PvE boss farmer) or Lord Entertainer Fabian (PvP). Don't spend them on champions you already own.
 
@@ -133,4 +142,5 @@ Order: Barbarians and Dark Elves first (open now, and +15 stars ends reward part
 - AyumiLove guide for every owned champion (abilities + mode ratings): `data/kits/*.json`, `data/kits.json`
 - Hydra heads: https://hellhades.com/hydra-clan-boss-heads/ and https://hellhades.com/hydra-guide-the-head-of-mischief/ (likewise -torment, -suffering, -blight, -wrath, -decay)
 - Video teams + role substitutes: `pipeline/runs/2026-12-07/feasibility.md`, `pipeline/runs/2026-12-07/substitutes.md`
+- Cat's Gaze holders: https://hellhades.com/raid-shadow-legends-relic-tier-list/
 - Rhazin rework: https://hellhades.com/rhazin-scarhide-champion-spotlight/

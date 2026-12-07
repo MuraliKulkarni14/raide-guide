@@ -15,7 +15,7 @@ This folder is a team-planning workspace for one Raid: Shadow Legends account. U
 | `plan/role-teams.md` | Generated role-based teams (Hydra keys, Demon Lord, Chimera, FW per crypt) from `pipeline/roles.py` |
 | `plan/account-state.md` | Relics, fusion tokens, goals and progress that are not in the roster |
 
-Duplicate copies of a champion are separate roster rows.
+Duplicate copies of a champion are separate roster rows. **Don't plan around second copies** (user, 2026-12-07: building duplicates wastes resources for now); `pipeline/config.json` `build_duplicates: false`.
 
 ## Roster (names only)
 

@@ -10,14 +10,14 @@ AyumiLove star rating for that mode.
 - ✔ **Scyl of the Drakes**: Support / Revive
 - ✘ Freyja is there for **Block Debuffs, Cleanse, Crowd Control, Shield, TM Boost** → **Brewguard Jeroboam** covers Cleanse, Shield, TM Boost; loses Block Debuffs, Crowd Control (alts: Gaellut, Son of the Pact, Pythion)
 - ✔ **Valeria**: Support / Turn Meter
-- ✘ Conan: no kit found (Damage / Taunt); pick by the video's stated role
+- ✘ Conan is there for **Decrease DEF** → **Dorothy Gale** covers Decrease DEF (alts: Ezio Auditore, Gaellut, Son of the Pact)
 
 ## hydra Nightmare — [If You Have This EPIC... BUILD Her for HYDRA! | Stonebound Thisbe Guide](https://www.youtube.com/watch?v=mRZh8NTxIJ4) · YST
 
 - ✔ **Dorothy Gale**: Decrease ACC / Decrease DEF / Buff Steal
 - ✘ Eostrid Dreamsong is there for **Increase ATK, Weaken** → **Ruella** covers Increase ATK, Weaken (alts: Lysanthir Beastbane, Underpriest Brogni)
 - ✘ Harima is there for **Decrease ATK, Provoke** → **Dhukk the Pierced** covers Decrease ATK, Provoke (alts: Skeuramis, Vogoth)
-- ✘ Ash'nar: no kit found (Provoker / Damage Dealer); pick by the video's stated role
+- ✘ Ash'nar is there for **Decrease DEF, HP Burn, Increase ATK, Provoke, Weaken** → **Fahrakin the Fat** covers Decrease DEF, HP Burn, Increase ATK; loses Provoke, Weaken (alts: Searsha the Charred, Underpriest Brogni)
 - ✔ **Stonebound Thisbe**: Block Buffs / Hex / Turn Meter Fill / Heal
 - ✘ Mavara the Web Diviner is there for **Perfect Veil, Revive** → **Rector Drath** covers Perfect Veil, Revive (alts: Ezio Auditore, Mighty Ukko)
 
@@ -33,10 +33,10 @@ AyumiLove star rating for that mode.
 ## demon_lord None — [DON'T Build VALERIA Until You Watch This](https://www.youtube.com/watch?v=hyrmeyGJZPk) · ASH: RAID Shadow Legends
 
 - ✔ **Valeria**: Support
-- ✘ Conan the Barbarian: no kit found (Damage Dealer); pick by the video's stated role
-- ✘ Lydia the Soulseeker: no kit found (Debuffer / Support); pick by the video's stated role
+- ✘ Conan the Barbarian is there for **Decrease ATK, Decrease DEF** → **Dhukk the Pierced** covers Decrease ATK, Decrease DEF (alts: Tayrel, Rearguard Sergeant)
+- ✘ Lydia the Soulseeker is there for **Decrease DEF, Poison Sensitivity, Revive, Weaken** → **Jintoro** covers Decrease DEF, Weaken; loses Poison Sensitivity, Revive (alts: Rhazin Scarhide, Anax)
 - ✘ Michinaki is there for **Ally Attack, Aura DEF, Decrease ATK, Decrease DEF, HP Burn** → **Tayrel** covers Aura DEF, Decrease ATK, Decrease DEF; loses Ally Attack, HP Burn (alts: Fahrakin the Fat, Rhazin Scarhide)
-- ✘ Gnut is there for **Decrease ATK, Weaken** → **Jintoro** covers Weaken; loses Decrease ATK (alts: Keeyra the Watcher, Rhazin Scarhide)
+- ✘ Gnut is there for **Decrease ATK, Weaken** → **Keeyra the Watcher** covers Decrease ATK; loses Weaken (alts: Rhazin Scarhide, Tuhanarak)
 
 ## faction_wars Stage 21 — [TRY THESE 3 BUILDS! FREE LOGIN VALERIA SHOWCASE AND GUIDE! | RAID: SHADOW LEGENDS](https://www.youtube.com/watch?v=_Em6eIkht3U) · Boozor
 
@@ -60,8 +60,8 @@ AyumiLove star rating for that mode.
 - ✘ Elva Autumnborn is there for **Block Debuffs, Cleanse, Heal, Revive, TM Boost** → **Pythion** covers Block Debuffs, Cleanse, Heal, Revive, TM Boost (alts: Siegfrund the Nephilim, Mausoleum Mage)
 - ✘ Marius the Gallant is there for **Increase DEF** → **Tuhanarak** covers Increase DEF (alts: Khamir Scald-eye, Korugar Death-Bell)
 - ✘ Helicath is there for **Block Damage, Shield, Weaken** → **Kunoichi** covers Block Damage, Weaken; loses Shield (alts: Antigone Man-slayer, Siegfrund the Nephilim)
-- ✘ Riho Bone-spear: no kit found (Cleanse / Debuffs / Heal); pick by the video's stated role
-- ✘ Lydia the Death-siren: no kit found (Decrease DEF / Weaken / Support); pick by the video's stated role
+- ✘ Riho Bone-spear is there for **Block Debuffs, Cleanse, Decrease DEF, Heal, Weaken** → **Siegfrund the Nephilim** covers Block Debuffs, Cleanse, Heal; loses Decrease DEF, Weaken (alts: Gaellut, Son of the Pact, Underpriest Brogni)
+- ✘ Lydia the Death-siren is there for **Decrease DEF, Revive, Weaken** → **Dorothy Gale** covers Decrease DEF, Weaken; loses Revive (alts: Jintoro, Rhazin Scarhide)
 
 ## hydra nightmare — [WE 4X'd HIS CLAN BOSS DAMAGE! Hydra Takeover Tips - (Also Cooking With Cob)](https://www.youtube.com/watch?v=eAPMlvz2D0k) · EPYRE Cob - RAID Shadow Legends
 
@@ -70,5 +70,5 @@ AyumiLove star rating for that mode.
 - ✘ Mavara the Web Diviner is there for **Perfect Veil, Revive** → **Rector Drath** covers Perfect Veil, Revive (alts: Ezio Auditore, Mighty Ukko)
 - ✘ Pelops is there for **Decrease ATK, HP Burn, Increase ATK, Shield** → **Underpriest Brogni** covers HP Burn, Increase ATK, Shield; loses Decrease ATK (alts: Giscard the Sigiled, Mordecai)
 - ✘ Glorious Pallas is there for **Ally Attack, Block Debuffs, Cleanse, Revive, Shield** → **Siegfrund the Nephilim** covers Ally Attack, Block Debuffs, Cleanse, Revive; loses Shield (alts: Pythion, Brewguard Jeroboam)
-- ✘ Mikey: no kit found (Debuff Spread, Decrease ATK); pick by the video's stated role
+- ✘ Mikey is there for **Aura ACC, Decrease ATK, Decrease DEF, Shield** → **Venomage** covers Aura ACC, Decrease ATK, Decrease DEF; loses Shield (alts: Madame Serris, Baroth the Bloodsoaked)
 
