@@ -7,23 +7,19 @@ This folder is a team-planning workspace for one Raid: Shadow Legends account. U
 
 | File | What it holds |
 | --- | --- |
-| `data/roster.csv` | Every champion owned (257 rows): name, rarity, faction, affinity, stars, level, total stats (base + gear), and how each stat was read |
+| `data/roster.csv` | Every champion owned, **names only** (201 unique): name, rarity, faction, copies |
 | `data/roster.json` | Same roster as JSON, for scripts |
-| `data/roster.md` | Same roster as readable tables, grouped by rarity |
+| `data/roster.md` | Same roster as a readable list, grouped by rarity |
 | `plan/team-plan.md` | Current teams for arena, clan bosses, dungeons and Faction Wars, plus build order |
 | `plan/account-state.md` | Relics, fusion tokens, goals and progress that are not in the roster |
 
 Duplicate copies of a champion are separate roster rows.
 
-## How the roster was made (trust levels)
+## Roster (names only)
 
-- Read from an in-game screen recording on 2026-12-06. `total` = base + gear bonus.
-- `check = "verified by eye"`: the stat panel was checked manually. Trust these.
-- `check = "OCR"`: machine-read from video. Usually right; can be off by a digit.
-- `check = "OCR - check X"`: that stat failed a sanity check and is blank. Ask the user to confirm.
-- Rarity `"Epic or Rare"`: the in-game 4-star section mixed epics and rares.
-- Faction is blank where it was not looked up. Visix the Unbowed was added later and has no stats.
-- When the user gives new stats or levels, update `data/roster.csv` and `data/roster.json` together.
+- From an in-game screen recording on 2026-12-06, plus Visix the Unbowed added later.
+- On 2026-12-07 the user asked to drop stats and keep names. Ignore levels and stats when suggesting teams; the old stat data is in git history (commit 0f3828c and earlier) if ever needed.
+- "Epic or Rare" = the 4-star section of the recording mixed the two; faction is blank where not looked up.
 
 ## Game rules to respect
 
@@ -47,4 +43,4 @@ Duplicate copies of a champion are separate roster rows.
 ## Answer style
 
 - Lead with the team, then one line per champion on what it brings (buffs/debuffs), then the key stat targets.
-- Flag when a recommended champion is under-levelled or has OCR-flagged stats.
+- Say which recent source (video title + age, or page) backs each pick.

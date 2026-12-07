@@ -14,3 +14,8 @@
 ## 2026-12-07 (research pass)
 - research/2026-12-07-roster-audit-and-news.md: plan-vs-roster readiness audit, three Hydra keys built only from level 60s, suspect OCR values, and news (Update 12.00 Talent Tree / Abyss Devourer, 11.90 changes, Mithrala fusion status).
 - team-plan.md: readiness note added to the Hydra section.
+
+## 2026-12-07 (names only + YouTube)
+- Roster reduced to names, rarity, faction and copies (201 unique). Stats are in git history before this commit.
+- CLAUDE.md updated for the names-only roster.
+- research/2026-12-07-youtube-pass.md: recent-video signals per owned champion, plus teams built from them.

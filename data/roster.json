@@ -1,4876 +1,1208 @@
 [
  {
-  "name": "The Cowardly Lion",
-  "rarity": "Legendary",
-  "faction": "Skinwalkers",
-  "affinity": "Magic",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 39356,
-   "ATK": 2617,
-   "DEF": 4263,
-   "SPD": 204,
-   "CR": 89,
-   "CD": 241,
-   "RES": 270,
-   "ACC": 265
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Dorothy Gale",
-  "rarity": "Legendary",
-  "faction": "Banner Lords",
-  "affinity": "Spirit",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 72737,
-   "ATK": 2379,
-   "DEF": 3088,
-   "SPD": 245,
-   "CR": 25,
-   "CD": 152,
-   "RES": 274,
-   "ACC": 464
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Ezio Auditore",
-  "rarity": "Legendary",
+  "name": "Siegfrund the Nephilim",
+  "rarity": "Mythical",
   "faction": "Sacred Order",
-  "affinity": "Spirit",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 37590,
-   "ATK": 5140,
-   "DEF": 2773,
-   "SPD": 196,
-   "CR": 103,
-   "CD": 259,
-   "RES": 140,
-   "ACC": 280
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Khamir Scald-eye",
-  "rarity": "Legendary",
-  "faction": "Ogryn Tribes",
-  "affinity": "Magic",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 66370,
-   "ATK": 2483,
-   "DEF": 4435,
-   "SPD": 311,
-   "CR": 37,
-   "CD": 74,
-   "RES": 226,
-   "ACC": 148
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Folan Silverhart",
-  "rarity": "Legendary",
-  "faction": "Sylvan Watchers",
-  "affinity": "Spirit",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 39775,
-   "ATK": 4682,
-   "DEF": 2525,
-   "SPD": 203,
-   "CR": 108,
-   "CD": 209,
-   "RES": 103,
-   "ACC": 345
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Tuhanarak",
-  "rarity": "Legendary",
-  "faction": "Barbarians",
-  "affinity": "Void",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 47929,
-   "ATK": 1422,
-   "DEF": 3948,
-   "SPD": 257,
-   "CR": 64,
-   "CD": 123,
-   "RES": 83,
-   "ACC": 305
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Pythion",
-  "rarity": "Legendary",
-  "faction": "Lizardmen",
-  "affinity": "Force",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 84503,
-   "ATK": 1555,
-   "DEF": 3244,
-   "SPD": 238,
-   "CR": 30,
-   "CD": 56,
-   "RES": 101,
-   "ACC": 70
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "The Tin Woodman",
-  "rarity": "Legendary",
-  "faction": "Banner Lords",
-  "affinity": "Magic",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 48448,
-   "ATK": 1654,
-   "DEF": 3665,
-   "SPD": 232,
-   "CR": 101,
-   "CD": 186,
-   "RES": 179,
-   "ACC": 157
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Vestele Riverthorn",
-  "rarity": "Legendary",
-  "faction": "Sylvan Watchers",
-  "affinity": "Magic",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 38927,
-   "ATK": 4530,
-   "DEF": 1565,
-   "SPD": 212,
-   "CR": 80,
-   "CD": 235,
-   "RES": 124,
-   "ACC": 167
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Wallmaster Othorion",
-  "rarity": "Legendary",
-  "faction": "High Elves",
-  "affinity": "Magic",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 35587,
-   "ATK": 3914,
-   "DEF": 1896,
-   "SPD": 197,
-   "CR": 124,
-   "CD": 223,
-   "RES": 111,
-   "ACC": 197
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Talenna Soulseer",
-  "rarity": "Legendary",
-  "faction": "High Elves",
-  "affinity": "Spirit",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 60126,
-   "ATK": 1722,
-   "DEF": 3334,
-   "SPD": 278,
-   "CR": 21,
-   "CD": 72,
-   "RES": 219,
-   "ACC": 295
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Legate Teox",
-  "rarity": "Legendary",
-  "faction": "Lizardmen",
-  "affinity": "Spirit",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 44102,
-   "ATK": 4399,
-   "DEF": 1918,
-   "SPD": 189,
-   "CR": 103,
-   "CD": 185,
-   "RES": 82,
-   "ACC": 100
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Underpriest Brogni",
-  "rarity": "Legendary",
-  "faction": "Dwarves",
-  "affinity": "Magic",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 63786,
-   "ATK": 1521,
-   "DEF": 3127,
-   "SPD": 237,
-   "CR": 33,
-   "CD": 83,
-   "RES": 171,
-   "ACC": 146
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Vallaryn the Equalizer",
-  "rarity": "Legendary",
-  "faction": "Undead Hordes",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 28086,
-   "ATK": 2569,
-   "DEF": 1888,
-   "SPD": 203,
-   "CR": 27,
-   "CD": 151,
-   "RES": 279,
-   "ACC": 348
-  },
-  "check": "OCR"
- },
- {
-  "name": "Skeletor",
-  "rarity": "Legendary",
-  "faction": "Knights Revenant",
-  "affinity": "Spirit",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": null,
-   "ATK": 2149,
-   "DEF": 1962,
-   "SPD": 107,
-   "CR": 30,
-   "CD": 149,
-   "RES": 165,
-   "ACC": 164
-  },
-  "check": "OCR - check HP"
- },
- {
-  "name": "Scyl of the Drakes",
-  "rarity": "Legendary",
-  "faction": "Barbarians",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 32608,
-   "ATK": 2448,
-   "DEF": 2543,
-   "SPD": 161,
-   "CR": 39,
-   "CD": 77,
-   "RES": 110,
-   "ACC": 131
-  },
-  "check": "OCR"
- },
- {
-  "name": "Mighty Ukko",
-  "rarity": "Legendary",
-  "faction": "Skinwalkers",
-  "affinity": "Force",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 23800,
-   "ATK": 1351,
-   "DEF": 1185,
-   "SPD": 135,
-   "CR": 31,
-   "CD": 65,
-   "RES": 66,
-   "ACC": 224
-  },
-  "check": "OCR"
- },
- {
-  "name": "Theimios the Everdrinker",
-  "rarity": "Legendary",
-  "faction": "Argonites",
-  "affinity": "Force",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 14170,
-   "ATK": 938,
-   "DEF": 1088,
-   "SPD": 102,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 30
-  },
-  "check": "OCR"
- },
- {
-  "name": "Lysanthir Beastbane",
-  "rarity": "Legendary",
-  "faction": "High Elves",
-  "affinity": "Spirit",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 21049,
-   "ATK": 1182,
-   "DEF": 2532,
-   "SPD": null,
-   "CR": 37,
-   "CD": 79,
-   "RES": 48,
-   "ACC": 133
-  },
-  "check": "OCR - check SPD"
- },
- {
-  "name": "Teodor the Savant",
-  "rarity": "Legendary",
-  "faction": "Knights Revenant",
-  "affinity": "Spirit",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 27546,
-   "ATK": 1025,
-   "DEF": 1109,
-   "SPD": 167,
-   "CR": null,
-   "CD": 65,
-   "RES": 69,
-   "ACC": 111
-  },
-  "check": "OCR - check CR"
- },
- {
-  "name": "Yakarl the Scourge",
-  "rarity": "Legendary",
-  "faction": "Barbarians",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 26137,
-   "ATK": 2654,
-   "DEF": 874,
-   "SPD": 173,
-   "CR": 51,
-   "CD": 85,
-   "RES": 30,
-   "ACC": 48
-  },
-  "check": "OCR"
- },
- {
-  "name": "Brewguard Jeroboam",
-  "rarity": "Legendary",
-  "faction": "Ogryn Tribes",
-  "affinity": "Force",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 21756,
-   "ATK": 1510,
-   "DEF": 2013,
-   "SPD": 168,
-   "CR": 53,
-   "CD": null,
-   "RES": 101,
-   "ACC": 50
-  },
-  "check": "OCR - check CD"
- },
- {
-  "name": "Rhazin Scarhide",
-  "rarity": "Legendary",
-  "faction": "Lizardmen",
-  "affinity": "Force",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 21346,
-   "ATK": 1094,
-   "DEF": 2109,
-   "SPD": 99,
-   "CR": 33,
-   "CD": 94,
-   "RES": 59,
-   "ACC": 4
-  },
-  "check": "OCR"
+  "copies": 1
  },
  {
   "name": "Arix",
   "rarity": "Legendary",
   "faction": "Knights Revenant",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 35407,
-   "ATK": 1082,
-   "DEF": 1138,
-   "SPD": 123,
-   "CR": 49,
-   "CD": 83,
-   "RES": 100,
-   "ACC": 50
-  },
-  "check": "OCR"
- },
- {
-  "name": "Keeyra the Watcher",
-  "rarity": "Legendary",
-  "faction": "Dwarves",
-  "affinity": "Spirit",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 24638,
-   "ATK": 1004,
-   "DEF": 2020,
-   "SPD": 173,
-   "CR": 114,
-   "CD": 79,
-   "RES": 59,
-   "ACC": 98
-  },
-  "check": "OCR"
- },
- {
-  "name": "The Scarecrow",
-  "rarity": "Legendary",
-  "faction": "Undead Hordes",
-  "affinity": "Spirit",
-  "stars": 5,
-  "level": 44,
-  "total": {
-   "HP": 44623,
-   "ATK": 1944,
-   "DEF": 2365,
-   "SPD": 230,
-   "CR": 15,
-   "CD": 54,
-   "RES": 319,
-   "ACC": 305
-  },
-  "check": "OCR"
- },
- {
-  "name": "Pythion",
-  "rarity": "Legendary",
-  "faction": "Lizardmen",
-  "affinity": "Force",
-  "stars": 5,
-  "level": 22,
-  "total": {
-   "HP": 13884,
-   "ATK": 532,
-   "DEF": 775,
-   "SPD": 100,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 30
-  },
-  "check": "OCR"
+  "copies": 1
  },
  {
   "name": "Blizaar the Howler",
   "rarity": "Legendary",
   "faction": "Ogryn Tribes",
-  "affinity": "Spirit",
-  "stars": 5,
-  "level": 22,
-  "total": {
-   "HP": 13065,
-   "ATK": 516,
-   "DEF": 847,
-   "SPD": 102,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 60
-  },
-  "check": "OCR"
+  "copies": 1
  },
  {
-  "name": "Jintoro",
-  "rarity": "Legendary",
-  "faction": "Shadowkin",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 9,
-  "total": {
-   "HP": 8946,
-   "ATK": 798,
-   "DEF": 596,
-   "SPD": 102,
-   "CR": 15,
-   "CD": 50,
-   "RES": 60,
-   "ACC": 30
-  },
-  "check": "OCR"
- },
- {
-  "name": "Keberon the Underflame",
-  "rarity": "Legendary",
-  "faction": "Argonites",
-  "affinity": "Force",
-  "stars": 5,
-  "level": 9,
-  "total": {
-   "HP": 8310,
-   "ATK": 788,
-   "DEF": 594,
-   "SPD": 99,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 30
-  },
-  "check": "OCR"
- },
- {
-  "name": "Valeria",
-  "rarity": "Legendary",
-  "faction": "Barbarians",
-  "affinity": "Force",
-  "stars": 5,
-  "level": 9,
-  "total": {
-   "HP": 11214,
-   "ATK": 507,
-   "DEF": 1023,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 30
-  },
-  "check": "OCR"
- },
- {
-  "name": "Matriarch Zarguna",
-  "rarity": "Legendary",
-  "faction": "Orcs",
-  "affinity": "Force",
-  "stars": 5,
-  "level": 9,
-  "total": {
-   "HP": 11682,
-   "ATK": 513,
-   "DEF": 586,
-   "SPD": 100,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 30
-  },
-  "check": "OCR"
- },
- {
-  "name": "Searsha the Charred",
-  "rarity": "Legendary",
-  "faction": "Sylvan Watchers",
-  "affinity": "Force",
-  "stars": 5,
-  "level": 9,
-  "total": {
-   "HP": 10098,
-   "ATK": 520,
-   "DEF": 1057,
-   "SPD": 95,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 30
-  },
-  "check": "OCR"
- },
- {
-  "name": "Korugar Death-Bell",
+  "name": "Brewguard Jeroboam",
   "rarity": "Legendary",
   "faction": "Ogryn Tribes",
-  "affinity": "Force",
-  "stars": 5,
-  "level": 9,
-  "total": {
-   "HP": 11446,
-   "ATK": 494,
-   "DEF": 1079,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 30
-  },
-  "check": "OCR"
+  "copies": 1
  },
  {
-  "name": "Mighty Ukko",
+  "name": "Dorothy Gale",
   "rarity": "Legendary",
-  "faction": "Skinwalkers",
-  "affinity": "Force",
-  "stars": 5,
-  "level": 9,
-  "total": {
-   "HP": 9630,
-   "ATK": 1047,
-   "DEF": 592,
-   "SPD": 99,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 30
-  },
-  "check": "OCR"
- },
- {
-  "name": "Khamir Scald-eye",
-  "rarity": "Legendary",
-  "faction": "Ogryn Tribes",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 9,
-  "total": {
-   "HP": 11524,
-   "ATK": 486,
-   "DEF": 1110,
-   "SPD": 100,
-   "CR": 15,
-   "CD": 50,
-   "RES": 60,
-   "ACC": 30
-  },
-  "check": "OCR"
- },
- {
-  "name": "Hephraak",
-  "rarity": "Legendary",
-  "faction": "Demonspawn",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 9,
-  "total": {
-   "HP": 7796,
-   "ATK": 805,
-   "DEF": 584,
-   "SPD": 99,
-   "CR": 15,
-   "CD": 50,
-   "RES": 60,
-   "ACC": 30
-  },
-  "check": "OCR"
+  "faction": "Banner Lords",
+  "copies": 1
  },
  {
   "name": "Elegaius",
   "rarity": "Legendary",
   "faction": "Undead Hordes",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 9,
-  "total": {
-   "HP": 11877,
-   "ATK": 473,
-   "DEF": 1040,
-   "SPD": 101,
-   "CR": 15,
-   "CD": 50,
-   "RES": 60,
-   "ACC": 30
-  },
-  "check": "OCR"
+  "copies": 1
  },
  {
-  "name": "Kreela Witch-Arm",
+  "name": "Ezio Auditore",
   "rarity": "Legendary",
-  "faction": "Orcs",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 9,
-  "total": {
-   "HP": 9147,
-   "ATK": 1070,
-   "DEF": 1053,
-   "SPD": 89,
-   "CR": 15,
-   "CD": 50,
-   "RES": 60,
-   "ACC": 30
-  },
-  "check": "OCR"
+  "faction": "Sacred Order",
+  "copies": 1
  },
  {
-  "name": "Nethril",
+  "name": "Folan Silverhart",
   "rarity": "Legendary",
-  "faction": "Undead Hordes",
-  "affinity": "Spirit",
-  "stars": 5,
-  "level": 9,
-  "total": {
-   "HP": 8874,
-   "ATK": 1128,
-   "DEF": 560,
-   "SPD": 94,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 60
-  },
-  "check": "OCR"
- },
- {
-  "name": "Tekteon Fissureflesh",
-  "rarity": "Legendary",
-  "faction": "Argonites",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 1,
-  "total": {
-   "HP": 10368,
-   "ATK": 299,
-   "DEF": 1074,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 0
-  },
-  "check": "OCR"
+  "faction": "Sylvan Watchers",
+  "copies": 1
  },
  {
   "name": "Gaellut, Son of the Pact",
   "rarity": "Legendary",
   "faction": "Orcs",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 1,
-  "total": {
-   "HP": 10800,
-   "ATK": 455,
-   "DEF": 542,
-   "SPD": 99,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 0
-  },
-  "check": "OCR"
+  "copies": 1
+ },
+ {
+  "name": "Hephraak",
+  "rarity": "Legendary",
+  "faction": "Demonspawn",
+  "copies": 1
+ },
+ {
+  "name": "Jintoro",
+  "rarity": "Legendary",
+  "faction": "Shadowkin",
+  "copies": 1
+ },
+ {
+  "name": "Keberon the Underflame",
+  "rarity": "Legendary",
+  "faction": "Argonites",
+  "copies": 1
+ },
+ {
+  "name": "Keeyra the Watcher",
+  "rarity": "Legendary",
+  "faction": "Dwarves",
+  "copies": 1
+ },
+ {
+  "name": "Khamir Scald-eye",
+  "rarity": "Legendary",
+  "faction": "Ogryn Tribes",
+  "copies": 2
+ },
+ {
+  "name": "Korugar Death-Bell",
+  "rarity": "Legendary",
+  "faction": "Ogryn Tribes",
+  "copies": 1
+ },
+ {
+  "name": "Kreela Witch-Arm",
+  "rarity": "Legendary",
+  "faction": "Orcs",
+  "copies": 1
  },
  {
   "name": "Lady Kimi",
   "rarity": "Legendary",
   "faction": "Shadowkin",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 1,
-  "total": {
-   "HP": 9937,
-   "ATK": 528,
-   "DEF": 4457,
-   "SPD": 105,
-   "CR": 15,
-   "CD": 50,
-   "RES": 60,
-   "ACC": 30
-  },
-  "check": "OCR"
+  "copies": 1
  },
  {
-  "name": "Skeuramis",
-  "rarity": "Epic",
+  "name": "Legate Teox",
+  "rarity": "Legendary",
+  "faction": "Lizardmen",
+  "copies": 1
+ },
+ {
+  "name": "Lysanthir Beastbane",
+  "rarity": "Legendary",
   "faction": "High Elves",
-  "affinity": "Magic",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 62679,
-   "ATK": 2713,
-   "DEF": 3835,
-   "SPD": 236,
-   "CR": 37,
-   "CD": 110,
-   "RES": 466,
-   "ACC": 307
-  },
-  "check": "verified by eye"
+  "copies": 1
  },
  {
-  "name": "Toragi the Frog",
-  "rarity": "Epic",
-  "faction": "Shadowkin",
-  "affinity": "Magic",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 87353,
-   "ATK": 2854,
-   "DEF": 2332,
-   "SPD": 235,
-   "CR": 37,
-   "CD": 70,
-   "RES": 299,
-   "ACC": 267
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Lady Annabelle",
-  "rarity": "Epic",
-  "faction": "Banner Lords",
-  "affinity": "Spirit",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 43803,
-   "ATK": 1944,
-   "DEF": 2143,
-   "SPD": 123,
-   "CR": 20,
-   "CD": 60,
-   "RES": 91,
-   "ACC": 112
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Godseeker Aniri",
-  "rarity": "Epic",
-  "faction": "Sacred Order",
-  "affinity": "Void",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 41155,
-   "ATK": 2023,
-   "DEF": 3409,
-   "SPD": 201,
-   "CR": 42,
-   "CD": 94,
-   "RES": 102,
-   "ACC": 149
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Maneater",
-  "rarity": "Epic",
-  "faction": "Ogryn Tribes",
-  "affinity": "Void",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 62431,
-   "ATK": 1471,
-   "DEF": 1988,
-   "SPD": 176,
-   "CR": 64,
-   "CD": 87,
-   "RES": 246,
-   "ACC": 96
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Geomancer",
-  "rarity": "Epic",
-  "faction": "Dwarves",
-  "affinity": "Force",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 44102,
-   "ATK": 3047,
-   "DEF": 2938,
-   "SPD": 222,
-   "CR": 50,
-   "CD": 99,
-   "RES": 128,
-   "ACC": 338
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Rector Drath",
-  "rarity": "Epic",
-  "faction": "Knights Revenant",
-  "affinity": "Force",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 50556,
-   "ATK": 1955,
-   "DEF": 2451,
-   "SPD": 191,
-   "CR": 32,
-   "CD": 65,
-   "RES": 207,
-   "ACC": 120
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Siegehulk",
-  "rarity": "Epic",
-  "faction": "Ogryn Tribes",
-  "affinity": "Magic",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 33813,
-   "ATK": 3965,
-   "DEF": 1768,
-   "SPD": 175,
-   "CR": 103,
-   "CD": 169,
-   "RES": 129,
-   "ACC": 211
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "High Khatun",
-  "rarity": "Epic",
-  "faction": "Barbarians",
-  "affinity": "Spirit",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 62109,
-   "ATK": 1795,
-   "DEF": 2119,
-   "SPD": 213,
-   "CR": 26,
-   "CD": 74,
-   "RES": 95,
-   "ACC": 232
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Duedan the Runic",
-  "rarity": "Epic",
-  "faction": "Sylvan Watchers",
-  "affinity": "Force",
-  "stars": 6,
-  "level": 50,
-  "total": {
-   "HP": 74106,
-   "ATK": 2458,
-   "DEF": 2600,
-   "SPD": 169,
-   "CR": 53,
-   "CD": 82,
-   "RES": 190,
-   "ACC": 213
-  },
-  "check": "verified by eye"
- },
- {
-  "name": "Lionsguard Galatea",
-  "rarity": "Epic",
-  "faction": "Argonites",
-  "affinity": "Spirit",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 33789,
-   "ATK": 2913,
-   "DEF": 1616,
-   "SPD": 167,
-   "CR": 50,
-   "CD": 69,
-   "RES": null,
-   "ACC": 162
-  },
-  "check": "OCR - check RES"
- },
- {
-  "name": "Whisper",
-  "rarity": "Epic",
-  "faction": "Knights Revenant",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 26928,
-   "ATK": 2955,
-   "DEF": 2162,
-   "SPD": 205,
-   "CR": 63,
-   "CD": 69,
-   "RES": 109,
-   "ACC": 102
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Vogoth",
-  "rarity": "Epic",
-  "faction": "Undead Hordes",
-  "affinity": "Spirit",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 46485,
-   "ATK": null,
-   "DEF": 1738,
-   "SPD": 187,
-   "CR": 52,
-   "CD": 72,
-   "RES": 725,
-   "ACC": 194
-  },
-  "check": "OCR - check ATK"
- },
- {
-  "name": "Ursala the Mourner",
-  "rarity": "Epic",
-  "faction": "Banner Lords",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 33047,
-   "ATK": 1714,
-   "DEF": 1345,
-   "SPD": null,
-   "CR": 31,
-   "CD": 71,
-   "RES": 104,
-   "ACC": 117
-  },
-  "check": "OCR - check SPD"
- },
- {
-  "name": "Madame Serris",
-  "rarity": "Epic",
-  "faction": "Dark Elves",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 40740,
-   "ATK": 1150,
-   "DEF": 1562,
-   "SPD": 214,
-   "CR": 21,
-   "CD": 83,
-   "RES": 60,
-   "ACC": 214
-  },
-  "check": "OCR"
- },
- {
-  "name": "Aox the Rememberer",
-  "rarity": "Epic",
-  "faction": "Lizardmen",
-  "affinity": "Force",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 36342,
-   "ATK": 1353,
-   "DEF": 1471,
-   "SPD": 199,
-   "CR": 15,
-   "CD": 64,
-   "RES": 99,
-   "ACC": 114
-  },
-  "check": "OCR"
- },
- {
-  "name": "Doompriest",
-  "rarity": "Epic",
-  "faction": "Knights Revenant",
-  "affinity": "Force",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 34651,
-   "ATK": 1679,
-   "DEF": 1202,
-   "SPD": 134,
-   "CR": 27,
-   "CD": 68,
-   "RES": 115,
-   "ACC": 137
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Tagoar",
-  "rarity": "Epic",
+  "name": "Matriarch Zarguna",
+  "rarity": "Legendary",
   "faction": "Orcs",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 37503,
-   "ATK": 1448,
-   "DEF": 1618,
-   "SPD": 164,
-   "CR": 15,
-   "CD": 116,
-   "RES": 117,
-   "ACC": 122
-  },
-  "check": "OCR"
+  "copies": 1
  },
  {
-  "name": "Stonebound Thisbe",
-  "rarity": "Epic",
-  "faction": "Argonites",
-  "affinity": "Spirit",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 34207,
-   "ATK": 1420,
-   "DEF": 1198,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 83,
-   "RES": 65,
-   "ACC": 162
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Morag Bronzelock",
-  "rarity": "Epic",
-  "faction": "Dwarves",
-  "affinity": "Spirit",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 33428,
-   "ATK": 1274,
-   "DEF": 1912,
-   "SPD": 195,
-   "CR": 108,
-   "CD": 154,
-   "RES": 94,
-   "ACC": 136
-  },
-  "check": "OCR"
- },
- {
-  "name": "Anax",
-  "rarity": "Epic",
-  "faction": "Undead Hordes",
-  "affinity": "Spirit",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 24923,
-   "ATK": 2669,
-   "DEF": 1567,
-   "SPD": 99,
-   "CR": 63,
-   "CD": 149,
-   "RES": 54,
-   "ACC": 94
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Fenax",
-  "rarity": "Epic",
-  "faction": "Sacred Order",
-  "affinity": "Spirit",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 25319,
-   "ATK": 2275,
-   "DEF": 1075,
-   "SPD": 182,
-   "CR": 76,
-   "CD": 54,
-   "RES": 65,
-   "ACC": 173
-  },
-  "check": "OCR"
- },
- {
-  "name": "Lightsworn",
-  "rarity": "Epic",
-  "faction": "Sacred Order",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 18600,
-   "ATK": 799,
-   "DEF": 1621,
-   "SPD": 102,
-   "CR": null,
-   "CD": 66,
-   "RES": 45,
-   "ACC": 69
-  },
-  "check": "OCR - check CR"
- },
- {
-  "name": "Fenshi",
-  "rarity": "Epic",
-  "faction": "Shadowkin",
-  "affinity": "Force",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 15640,
-   "ATK": 1817,
-   "DEF": 1118,
-   "SPD": 119,
-   "CR": 41,
-   "CD": 118,
-   "RES": 66,
-   "ACC": 73
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Bowf the Rancid",
-  "rarity": "Epic",
+  "name": "Mighty Ukko",
+  "rarity": "Legendary",
   "faction": "Skinwalkers",
-  "affinity": "Spirit",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 22099,
-   "ATK": 7592,
-   "DEF": 1093,
-   "SPD": 113,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 106
-  },
-  "check": "OCR"
+  "copies": 2
  },
  {
-  "name": "Hotatsu",
-  "rarity": "Epic",
-  "faction": "Shadowkin",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 23172,
-   "ATK": 960,
-   "DEF": 1636,
-   "SPD": 98,
-   "CR": 54,
-   "CD": 79,
-   "RES": 102,
-   "ACC": 68
-  },
-  "check": "OCR (single frame)"
+  "name": "Nethril",
+  "rarity": "Legendary",
+  "faction": "Undead Hordes",
+  "copies": 1
  },
  {
-  "name": "Armina",
-  "rarity": "Epic",
+  "name": "Pythion",
+  "rarity": "Legendary",
+  "faction": "Lizardmen",
+  "copies": 2
+ },
+ {
+  "name": "Rhazin Scarhide",
+  "rarity": "Legendary",
+  "faction": "Lizardmen",
+  "copies": 1
+ },
+ {
+  "name": "Scyl of the Drakes",
+  "rarity": "Legendary",
   "faction": "Barbarians",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 24810,
-   "ATK": 2113,
-   "DEF": 1460,
-   "SPD": 113,
-   "CR": 52,
-   "CD": 91,
-   "RES": 34,
-   "ACC": 65
-  },
-  "check": "OCR (single frame)"
+  "copies": 1
  },
  {
-  "name": "Tayrel",
-  "rarity": "Epic",
+  "name": "Searsha the Charred",
+  "rarity": "Legendary",
+  "faction": "Sylvan Watchers",
+  "copies": 1
+ },
+ {
+  "name": "Skeletor",
+  "rarity": "Legendary",
+  "faction": "Knights Revenant",
+  "copies": 1
+ },
+ {
+  "name": "Talenna Soulseer",
+  "rarity": "Legendary",
   "faction": "High Elves",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 19903,
-   "ATK": 1218,
-   "DEF": 1717,
-   "SPD": 103,
-   "CR": 86,
-   "CD": 81,
-   "RES": 103,
-   "ACC": 114
-  },
-  "check": "OCR (single frame)"
+  "copies": 1
  },
  {
-  "name": "Yuzan the Marooned",
-  "rarity": "Epic",
-  "faction": "Skinwalkers",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 34342,
-   "ATK": 1573,
-   "DEF": 1352,
-   "SPD": 133,
-   "CR": 27,
-   "CD": 59,
-   "RES": 45,
-   "ACC": 59
-  },
-  "check": "OCR (single frame)"
+  "name": "Tekteon Fissureflesh",
+  "rarity": "Legendary",
+  "faction": "Argonites",
+  "copies": 1
  },
  {
-  "name": "Wyrennon the Silken",
-  "rarity": "Epic",
-  "faction": "Sylvan Watchers",
-  "affinity": "Spirit",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 29161,
-   "ATK": 1421,
-   "DEF": 1712,
-   "SPD": 130,
-   "CR": 15,
-   "CD": 50,
-   "RES": 96,
-   "ACC": 107
-  },
-  "check": "OCR"
- },
- {
-  "name": "Dawncaller Sabitha",
-  "rarity": "Epic",
+  "name": "Teodor the Savant",
+  "rarity": "Legendary",
   "faction": "Knights Revenant",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 31673,
-   "ATK": 1323,
-   "DEF": 1870,
-   "SPD": null,
-   "CR": 15,
-   "CD": 76,
-   "RES": null,
-   "ACC": 46
-  },
-  "check": "OCR - check SPD, RES"
+  "copies": 1
  },
  {
-  "name": "Fren'zi the Cackler",
-  "rarity": "Epic",
+  "name": "The Cowardly Lion",
+  "rarity": "Legendary",
   "faction": "Skinwalkers",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 16392,
-   "ATK": 1368,
-   "DEF": 1888,
-   "SPD": 162,
-   "CR": 42,
-   "CD": 66,
-   "RES": 45,
-   "ACC": 86
-  },
-  "check": "OCR (single frame)"
+  "copies": 1
  },
  {
-  "name": "Weregren Suncursed",
-  "rarity": "Epic",
-  "faction": "Skinwalkers",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 19632,
-   "ATK": 1453,
-   "DEF": 1071,
-   "SPD": 119,
-   "CR": 51,
-   "CD": 137,
-   "RES": 97,
-   "ACC": 26
-  },
-  "check": "OCR (single frame)"
+  "name": "The Scarecrow",
+  "rarity": "Legendary",
+  "faction": "Undead Hordes",
+  "copies": 1
  },
  {
-  "name": "Psylar",
-  "rarity": "Epic",
-  "faction": "Dark Elves",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 32762,
-   "ATK": 1255,
-   "DEF": 1272,
-   "SPD": 175,
-   "CR": 34,
-   "CD": 50,
-   "RES": 50,
-   "ACC": 98
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Zargala",
-  "rarity": "Epic",
-  "faction": "Orcs",
-  "affinity": "Force",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 20144,
-   "ATK": 2278,
-   "DEF": 1098,
-   "SPD": 137,
-   "CR": 21,
-   "CD": 65,
-   "RES": 59,
-   "ACC": 178
-  },
-  "check": "OCR"
- },
- {
-  "name": "Mordecai",
-  "rarity": "Epic",
-  "faction": "Sacred Order",
-  "affinity": "Force",
-  "stars": 5,
-  "level": 48,
-  "total": {
-   "HP": 25960,
-   "ATK": 1479,
-   "DEF": 1508,
-   "SPD": 172,
-   "CR": 26,
-   "CD": 53,
-   "RES": 117,
-   "ACC": 235
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Criodan the Blue",
-  "rarity": "Epic",
-  "faction": "Sylvan Watchers",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 47,
-  "total": {
-   "HP": 27881,
-   "ATK": 1723,
-   "DEF": 1344,
-   "SPD": 117,
-   "CR": 37,
-   "CD": 83,
-   "RES": 147,
-   "ACC": 168
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Hilda Arnorndottr",
-  "rarity": "Epic",
-  "faction": "Dwarves",
-  "affinity": "Force",
-  "stars": 5,
-  "level": 39,
-  "total": {
-   "HP": 30052,
-   "ATK": 1564,
-   "DEF": 1584,
-   "SPD": 233,
-   "CR": 27,
-   "CD": 80,
-   "RES": 129,
-   "ACC": 148
-  },
-  "check": "OCR"
- },
- {
-  "name": "Archmage Hellmut",
-  "rarity": "Epic",
+  "name": "The Tin Woodman",
+  "rarity": "Legendary",
   "faction": "Banner Lords",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 33,
-  "total": {
-   "HP": 23446,
-   "ATK": 1375,
-   "DEF": 1373,
-   "SPD": 139,
-   "CR": 58,
-   "CD": 65,
-   "RES": 99,
-   "ACC": 212
-  },
-  "check": "OCR (single frame)"
+  "copies": 1
  },
  {
-  "name": "Inquisitor Shamael",
-  "rarity": "Epic",
-  "faction": "Sacred Order",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 32,
-  "total": {
-   "HP": 17623,
-   "ATK": 1449,
-   "DEF": 1568,
-   "SPD": 107,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 15
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Haarken Greatblade",
-  "rarity": "Epic",
-  "faction": "Barbarians",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 22,
-  "total": {
-   "HP": 11462,
-   "ATK": 919,
-   "DEF": 1037,
-   "SPD": 105,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 15
-  },
-  "check": "OCR"
- },
- {
-  "name": "Seeker",
-  "rarity": "Epic",
-  "faction": "Undead Hordes",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 20,
-  "total": {
-   "HP": 17488,
-   "ATK": 1336,
-   "DEF": 1769,
-   "SPD": 146,
-   "CR": 24,
-   "CD": 66,
-   "RES": 93,
-   "ACC": 65
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Skraank",
-  "rarity": "Epic",
-  "faction": "Ogryn Tribes",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 9,
-  "total": {
-   "HP": 20368,
-   "ATK": 1827,
-   "DEF": 1268,
-   "SPD": 194,
-   "CR": 53,
-   "CD": 127,
-   "RES": 131,
-   "ACC": 69
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Dhukk the Pierced",
-  "rarity": "Epic",
-  "faction": "Orcs",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 9,
-  "total": {
-   "HP": 16736,
-   "ATK": 1195,
-   "DEF": 1905,
-   "SPD": 114,
-   "CR": null,
-   "CD": 71,
-   "RES": 126,
-   "ACC": 56
-  },
-  "check": "OCR - check CR"
- },
- {
-  "name": "Dark Athel",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 13855,
-   "ATK": 1469,
-   "DEF": 1069,
-   "SPD": 105,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Pann the Bowhorn",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 16701,
-   "ATK": 1624,
-   "DEF": 768,
-   "SPD": 198,
-   "CR": 34,
-   "CD": 83,
-   "RES": 45,
-   "ACC": 64
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Mausoleum Mage",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 16789,
-   "ATK": 1307,
-   "DEF": 865,
-   "SPD": 194,
-   "CR": 28,
-   "CD": 72,
-   "RES": 38,
-   "ACC": 136
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Masamoto",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 15385,
-   "ATK": 1651,
-   "DEF": 1645,
-   "SPD": 104,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 795
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Mistress of Hymns",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 15768,
-   "ATK": 1249,
-   "DEF": 1257,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR"
- },
- {
-  "name": "Alure",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 18509,
-   "ATK": 1937,
-   "DEF": 614,
-   "SPD": 112,
-   "CR": 35,
-   "CD": 81,
-   "RES": 106,
-   "ACC": 46
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Rearguard Sergeant",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 18135,
-   "ATK": 692,
-   "DEF": 1334,
-   "SPD": 103,
-   "CR": 26,
-   "CD": 56,
-   "RES": 107,
-   "ACC": 100
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Ruella",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 15857,
-   "ATK": 1187,
-   "DEF": 587,
-   "SPD": 101,
-   "CR": 15,
-   "CD": 50,
-   "RES": 52,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Phranox",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 18605,
-   "ATK": 1581,
-   "DEF": 859,
-   "SPD": 117,
-   "CR": 42,
-   "CD": 63,
-   "RES": 53,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Grunch Killjoy",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 18290,
-   "ATK": 1204,
-   "DEF": 1112,
-   "SPD": 107,
-   "CR": 15,
-   "CD": 59,
-   "RES": 73,
-   "ACC": 63
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Alaric the Hooded",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 16294,
-   "ATK": 1771,
-   "DEF": 695,
-   "SPD": 160,
-   "CR": 21,
-   "CD": 76,
-   "RES": 56,
-   "ACC": 64
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Tomoe",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 10518,
-   "ATK": 1138,
-   "DEF": 680,
-   "SPD": 104,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Lady Etessa",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 9927,
-   "ATK": 1198,
-   "DEF": 1113,
-   "SPD": 105,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Teshada",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 17243,
-   "ATK": 727,
-   "DEF": 1507,
-   "SPD": 111,
-   "CR": 21,
-   "CD": 119,
-   "RES": 69,
-   "ACC": 73
-  },
-  "check": "OCR"
- },
- {
-  "name": "Missionary",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 11377,
-   "ATK": 609,
-   "DEF": 771,
-   "SPD": 102,
-   "CR": 15,
-   "CD": 50,
-   "RES": 49,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Basilisk",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 14456,
-   "ATK": 1070,
-   "DEF": 816,
-   "SPD": 135,
-   "CR": 22,
-   "CD": 65,
-   "RES": 59,
-   "ACC": 85
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Souldrinker",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 18111,
-   "ATK": 1592,
-   "DEF": 786,
-   "SPD": 116,
-   "CR": 28,
-   "CD": 54,
-   "RES": 113,
-   "ACC": 46
-  },
-  "check": "OCR"
- },
- {
-  "name": "Skullcrusher",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 12887,
-   "ATK": 1054,
-   "DEF": 1397,
-   "SPD": 118,
-   "CR": 35,
-   "CD": 59,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Galapo the Recluse",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 22510,
-   "ATK": 769,
-   "DEF": 1359,
-   "SPD": 136,
-   "CR": null,
-   "CD": 50,
-   "RES": 103,
-   "ACC": 85
-  },
-  "check": "OCR - check CR"
- },
- {
-  "name": "Gnarox Blackhorn",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 13589,
-   "ATK": 686,
-   "DEF": 1039,
-   "SPD": 119,
-   "CR": 19,
-   "CD": 59,
-   "RES": 93,
-   "ACC": 91
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Locwain",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 10028,
-   "ATK": 1185,
-   "DEF": 1057,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Merouka",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 12685,
-   "ATK": 1071,
-   "DEF": 1308,
-   "SPD": 114,
-   "CR": 22,
-   "CD": 59,
-   "RES": 126,
-   "ACC": 62
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Endalia",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 12367,
-   "ATK": 515,
-   "DEF": 761,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Umetogi",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 9402,
-   "ATK": 918,
-   "DEF": 622,
-   "SPD": 105,
-   "CR": 15,
-   "CD": 50,
-   "RES": null,
-   "ACC": 45
-  },
-  "check": "OCR - check RES"
- },
- {
-  "name": "Vildrax",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 22494,
-   "ATK": 572,
-   "DEF": 1292,
-   "SPD": null,
-   "CR": 28,
-   "CD": 71,
-   "RES": 110,
-   "ACC": 60
-  },
-  "check": "OCR - check SPD"
- },
- {
-  "name": "Kaiden",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 17385,
-   "ATK": 692,
-   "DEF": 1309,
-   "SPD": 130,
-   "CR": 27,
-   "CD": 59,
-   "RES": 94,
-   "ACC": 73
-  },
-  "check": "OCR"
- },
- {
-  "name": "Adriel",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 11598,
-   "ATK": 669,
-   "DEF": 1123,
-   "SPD": 102,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Jarang",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 16109,
-   "ATK": 1315,
-   "DEF": 865,
-   "SPD": 128,
-   "CR": 44,
-   "CD": 78,
-   "RES": 138,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Enda Moonbeam",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 8931,
-   "ATK": 942,
-   "DEF": 562,
-   "SPD": 99,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Yelagirna",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 12300,
-   "ATK": 1008,
-   "DEF": 639,
-   "SPD": 111,
-   "CR": 29,
-   "CD": 83,
-   "RES": 45,
-   "ACC": 85
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Melga Steelgirdle",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 21994,
-   "ATK": 1272,
-   "DEF": 945,
-   "SPD": 141,
-   "CR": null,
-   "CD": 54,
-   "RES": 113,
-   "ACC": 75
-  },
-  "check": "OCR - check CR"
- },
- {
-  "name": "Masked Fearmonger",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 8924,
-   "ATK": 692,
-   "DEF": 1112,
-   "SPD": 130,
-   "CR": 110,
-   "CD": 81,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Jizoh",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 12018,
-   "ATK": 1259,
-   "DEF": 1873,
-   "SPD": 102,
-   "CR": 43,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 145
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Steelskull",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 40,
-  "total": {
-   "HP": 10172,
-   "ATK": 1135,
-   "DEF": 1132,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Broodlord",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 38,
-  "total": {
-   "HP": 10780,
-   "ATK": 1103,
-   "DEF": 1125,
-   "SPD": 107,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Bowf the Rancid",
-  "rarity": "Epic or Rare",
-  "faction": "Skinwalkers",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 37,
-  "total": {
-   "HP": 11179,
-   "ATK": 569,
-   "DEF": 806,
-   "SPD": 105,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR"
- },
- {
-  "name": "Lordly Legionary",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 27,
-  "total": {
-   "HP": 8913,
-   "ATK": 1092,
-   "DEF": 547,
-   "SPD": 97,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Aeila Lifebraid",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Void",
-  "stars": 4,
-  "level": 25,
-  "total": {
-   "HP": 9383,
-   "ATK": 599,
-   "DEF": 516,
-   "SPD": 101,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 15
-  },
-  "check": "OCR"
- },
- {
-  "name": "Fren'zi the Cackler",
-  "rarity": "Epic or Rare",
-  "faction": "Skinwalkers",
-  "affinity": null,
-  "stars": 2,
-  "level": 23,
-  "total": {
-   "HP": null,
-   "ATK": null,
-   "DEF": null,
-   "SPD": null,
-   "CR": 15,
-   "CD": 50,
-   "RES": 35,
-   "ACC": null
-  },
-  "check": "OCR - check HP, ATK, DEF, SPD, ACC"
- },
- {
-  "name": "Xanthe Seaflower",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 2,
-  "level": 23,
-  "total": {
-   "HP": 9243,
-   "ATK": 410,
-   "DEF": 1034,
-   "SPD": 93,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 30
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Baroth the Bloodsoaked",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 9783,
-   "ATK": 425,
-   "DEF": 629,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Aox the Rememberer",
-  "rarity": "Epic or Rare",
-  "faction": "Lizardmen",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 9931,
-   "ATK": 465,
-   "DEF": 598,
-   "SPD": 104,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Teshada",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 8660,
-   "ATK": 437,
-   "DEF": 634,
-   "SPD": 102,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Basilisk",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 8801,
-   "ATK": 616,
-   "DEF": 539,
-   "SPD": 104,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Relickeeper",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 7860,
-   "ATK": 633,
-   "DEF": 534,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Thenasil",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 9045,
-   "ATK": 523,
-   "DEF": 516,
-   "SPD": 96,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Galapo the Recluse",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 8930,
-   "ATK": 465,
-   "DEF": 625,
-   "SPD": 104,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Kellan the Shrike",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 3,
-  "level": 23,
-  "total": {
-   "HP": 7750,
-   "ATK": 639,
-   "DEF": 524,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Endalia",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 9804,
-   "ATK": 413,
-   "DEF": 594,
-   "SPD": 99,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Fylja",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 8447,
-   "ATK": 555,
-   "DEF": 596,
-   "SPD": 107,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Venomage",
-  "rarity": "Epic or Rare",
-  "faction": "Lizardmen",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 8791,
-   "ATK": 534,
-   "DEF": 599,
-   "SPD": 102,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Sanguinia",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 10553,
-   "ATK": 438,
-   "DEF": 603,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Lordly Legionary",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 8109,
-   "ATK": 643,
-   "DEF": 495,
-   "SPD": 96,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Atur",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 9436,
-   "ATK": 480,
-   "DEF": 608,
-   "SPD": 102,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Sikara",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 9642,
-   "ATK": 456,
-   "DEF": 618,
-   "SPD": 105,
-   "CR": 15,
-   "CD": 50,
-   "RES": null,
-   "ACC": 45
-  },
-  "check": "OCR - check RES"
- },
- {
-  "name": "Adriel",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 9631,
-   "ATK": 578,
-   "DEF": 506,
-   "SPD": 106,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Jarang",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 8006,
-   "ATK": 1105,
-   "DEF": 483,
-   "SPD": 104,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Malkith Bloodflock",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 11716,
-   "ATK": 1048,
-   "DEF": 539,
-   "SPD": 99,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Phranox",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 11546,
-   "ATK": 210,
-   "DEF": 492,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Kinagashi",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 8474,
-   "ATK": 565,
-   "DEF": 537,
-   "SPD": 104,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Giscard the Sigiled",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 9081,
-   "ATK": 485,
-   "DEF": 545,
-   "SPD": 97,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Chonoru",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 7651,
-   "ATK": 574,
-   "DEF": 592,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Woad-Painted",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 8233,
-   "ATK": 595,
-   "DEF": 524,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Steelskull",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 8016,
-   "ATK": 637,
-   "DEF": 498,
-   "SPD": 106,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Deathless",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 9144,
-   "ATK": 525,
-   "DEF": 544,
-   "SPD": 95,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Marksman",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 23,
-  "total": {
-   "HP": 11546,
-   "ATK": 222,
-   "DEF": 442,
-   "SPD": 95,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR"
- },
- {
-  "name": "Lich",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 3,
-  "level": 21,
-  "total": {
-   "HP": null,
-   "ATK": 384,
-   "DEF": 1057,
-   "SPD": 99,
-   "CR": 15,
-   "CD": 50,
-   "RES": 35,
-   "ACC": 45
-  },
-  "check": "OCR - check HP"
- },
- {
-  "name": "Crimson Helm",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 16,
-  "total": {
-   "HP": 7937,
-   "ATK": 379,
-   "DEF": 600,
-   "SPD": 93,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 60
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Neldor Rimeblade",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 15823,
-   "ATK": 1005,
-   "DEF": null,
-   "SPD": 88,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR - check DEF"
- },
- {
-  "name": "Broadmaw",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Void",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 8735,
-   "ATK": 451,
-   "DEF": 484,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 15
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Ambassador Lethelin",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 8181,
-   "ATK": 455,
-   "DEF": 491,
-   "SPD": 97,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Tomoe",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 7656,
-   "ATK": 459,
-   "DEF": 552,
-   "SPD": 105,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Lady Etessa",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 11334,
-   "ATK": 543,
-   "DEF": 518,
-   "SPD": 105,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Missionary",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 10401,
-   "ATK": 623,
-   "DEF": 619,
-   "SPD": 124,
-   "CR": null,
-   "CD": 62,
-   "RES": 45,
-   "ACC": 71
-  },
-  "check": "OCR - check CR"
- },
- {
-  "name": "Gnarox Blackhorn",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 8222,
-   "ATK": 385,
-   "DEF": 602,
-   "SPD": 105,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Endalia",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 9081,
-   "ATK": 357,
-   "DEF": 540,
-   "SPD": 100,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Aeshma",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 11302,
-   "ATK": 518,
-   "DEF": 515,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Nogoryo",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 8102,
-   "ATK": 570,
-   "DEF": 465,
-   "SPD": 104,
-   "CR": 15,
-   "CD": 50,
-   "RES": null,
-   "ACC": 45
-  },
-  "check": "OCR - check RES"
- },
- {
-  "name": "Arndulf",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 8002,
-   "ATK": 484,
-   "DEF": 511,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Conellia",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 8538,
-   "ATK": 422,
-   "DEF": 570,
-   "SPD": 106,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Hotatsu",
-  "rarity": "Epic or Rare",
-  "faction": "Shadowkin",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 8018,
-   "ATK": 409,
-   "DEF": 614,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Armina",
-  "rarity": "Epic or Rare",
-  "faction": "Barbarians",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 8596,
-   "ATK": 576,
-   "DEF": 415,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Pitiless One",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 8781,
-   "ATK": 504,
-   "DEF": 506,
-   "SPD": 96,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Aina",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 3,
-  "level": 14,
-  "total": {
-   "HP": 7909,
-   "ATK": 639,
-   "DEF": 443,
-   "SPD": 106,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Seeker",
-  "rarity": "Epic or Rare",
-  "faction": "Undead Hordes",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": null,
-   "ATK": 627,
-   "DEF": null,
-   "SPD": null,
-   "CR": 15,
-   "CD": 50,
-   "RES": 35,
-   "ACC": 45
-  },
-  "check": "OCR - check HP, DEF, SPD"
- },
- {
-  "name": "Bowf the Rancid",
-  "rarity": "Epic or Rare",
-  "faction": "Skinwalkers",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 7982,
-   "ATK": 521,
-   "DEF": 516,
-   "SPD": 107,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Anchorite",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 8336,
-   "ATK": 510,
-   "DEF": 462,
-   "SPD": 105,
-   "CR": 15,
-   "CD": 50,
-   "RES": 49,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Quargan the Crowned",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 7995,
-   "ATK": 3623,
-   "DEF": 542,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 49,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Bushi",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 11399,
-   "ATK": 633,
-   "DEF": 412,
-   "SPD": 99,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Drake",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 10954,
-   "ATK": 596,
-   "DEF": 478,
-   "SPD": 101,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 795
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Zelotah",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 14,
-  "total": {
-   "HP": 12124,
-   "ATK": 521,
-   "DEF": 470,
-   "SPD": 101,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR"
- },
- {
-  "name": "Rowan",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Void",
-  "stars": 4,
-  "level": 12,
-  "total": {
-   "HP": 11258,
-   "ATK": 750,
-   "DEF": 397,
-   "SPD": 129,
-   "CR": 15,
-   "CD": 81,
-   "RES": 63,
-   "ACC": 95
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Gorlos Hellmaw",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 11,
-  "total": {
-   "HP": 14263,
-   "ATK": 1048,
-   "DEF": 588,
-   "SPD": 121,
-   "CR": 106,
-   "CD": 72,
-   "RES": 122,
-   "ACC": 91
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Fahrakin the Fat",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 16052,
-   "ATK": 1148,
-   "DEF": 1337,
-   "SPD": 105,
-   "CR": 15,
-   "CD": 80,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Unblinking",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 16229,
-   "ATK": 423,
-   "DEF": 455,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Antigone Man-slayer",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Void",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 8965,
-   "ATK": 378,
-   "DEF": 449,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 0
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Deephook Nagis",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Void",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 8642,
-   "ATK": 385,
-   "DEF": 450,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 0
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Yuzan the Marooned",
-  "rarity": "Epic or Rare",
-  "faction": "Skinwalkers",
-  "affinity": "Void",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 7971,
-   "ATK": 356,
-   "DEF": 522,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 15
-  },
-  "check": "OCR"
- },
- {
-  "name": "Skraank",
-  "rarity": "Epic or Rare",
-  "faction": "Ogryn Tribes",
-  "affinity": "Void",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 10389,
-   "ATK": 514,
-   "DEF": 449,
-   "SPD": 99,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 15
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Peydma",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Void",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11702,
-   "ATK": 400,
-   "DEF": 477,
-   "SPD": 99,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 0
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Xanthe Seaflower",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11040,
-   "ATK": 459,
-   "DEF": 424,
-   "SPD": 96,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 30
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Hilda Arnorndottr",
-  "rarity": "Epic or Rare",
-  "faction": "Dwarves",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11708,
-   "ATK": 443,
-   "DEF": 468,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Neldor Rimeblade",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 10752,
-   "ATK": 537,
-   "DEF": 394,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Fyr-gun Isbeil",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 10327,
-   "ATK": 586,
-   "DEF": 415,
-   "SPD": 105,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Ambassador Lethelin",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 10637,
-   "ATK": 509,
-   "DEF": 421,
-   "SPD": 100,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Mistrider Daithi",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 10630,
-   "ATK": 568,
-   "DEF": 370,
-   "SPD": 99,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Duedan the Runic",
-  "rarity": "Epic or Rare",
-  "faction": "Sylvan Watchers",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11769,
-   "ATK": 441,
-   "DEF": 429,
-   "SPD": 97,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Djamarsa",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11694,
-   "ATK": 429,
-   "DEF": 461,
-   "SPD": 104,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Sir Artimage",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 6457,
-   "ATK": 517,
-   "DEF": 422,
-   "SPD": 97,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Kunoichi",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 10758,
-   "ATK": 457,
-   "DEF": 493,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Lady Eresh",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 10769,
-   "ATK": 475,
-   "DEF": 478,
-   "SPD": 97,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Hoforees the Tusked",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": null,
-   "ATK": 480,
-   "DEF": 436,
-   "SPD": 101,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR - check HP"
- },
- {
-  "name": "Fenshi",
-  "rarity": "Epic or Rare",
-  "faction": "Shadowkin",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11644,
-   "ATK": 478,
-   "DEF": 418,
-   "SPD": 99,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Sachi",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 6240,
-   "ATK": 526,
-   "DEF": 3701,
-   "SPD": 101,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Ceez",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 6037,
-   "ATK": 608,
-   "DEF": 394,
-   "SPD": 97,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Grunch Killjoy",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": null,
-   "ATK": 454,
-   "DEF": 472,
-   "SPD": 99,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR - check HP"
- },
- {
-  "name": "Tainix Hateflower",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11556,
-   "ATK": 476,
-   "DEF": 384,
-   "SPD": 95,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 30
-  },
-  "check": "OCR"
- },
- {
-  "name": "Seneschal",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11760,
-   "ATK": null,
-   "DEF": 424,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR - check ATK"
- },
- {
-  "name": "Sepulcher Sentinel",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11410,
-   "ATK": 397,
-   "DEF": 499,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Teshada",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 10844,
-   "ATK": 370,
-   "DEF": 535,
-   "SPD": 102,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Basilisk",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 10813,
-   "ATK": 510,
-   "DEF": 401,
-   "SPD": 105,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Ripper",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 10841,
-   "ATK": 514,
-   "DEF": 410,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Hexia",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 6358,
-   "ATK": 584,
-   "DEF": 378,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Zargala",
-  "rarity": "Epic or Rare",
-  "faction": "Orcs",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 6424,
-   "ATK": 613,
-   "DEF": 360,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Shatterbones",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 6094,
-   "ATK": 613,
-   "DEF": 381,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Skullcrusher",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11004,
-   "ATK": 496,
-   "DEF": 430,
-   "SPD": 97,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Tidemaster Dexikos",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 9048,
-   "ATK": 373,
-   "DEF": 410,
-   "SPD": 100,
-   "CR": 15,
-   "CD": 50,
-   "RES": 60,
-   "ACC": 30
-  },
-  "check": "OCR"
- },
- {
-  "name": "Gnarox Blackhorn",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 7927,
-   "ATK": 364,
-   "DEF": 524,
-   "SPD": 106,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Locwain",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 10956,
-   "ATK": 477,
-   "DEF": 427,
-   "SPD": 99,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Aeshma",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 6336,
-   "ATK": 561,
-   "DEF": 438,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Nogoryo",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 10796,
-   "ATK": 568,
-   "DEF": 399,
-   "SPD": 104,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Scabrius",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 6183,
-   "ATK": 567,
-   "DEF": 442,
-   "SPD": 102,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Conellia",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 8435,
-   "ATK": 354,
-   "DEF": 506,
-   "SPD": 108,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Siegehulk",
-  "rarity": "Epic or Rare",
-  "faction": "Ogryn Tribes",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11767,
-   "ATK": 518,
-   "DEF": 416,
-   "SPD": 99,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Sanguinia",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 8930,
-   "ATK": 419,
-   "DEF": 482,
-   "SPD": 104,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Dhukk the Pierced",
-  "rarity": "Epic or Rare",
-  "faction": "Orcs",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 10890,
-   "ATK": 385,
-   "DEF": 577,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Lordly Legionary",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11131,
-   "ATK": 467,
-   "DEF": 473,
-   "SPD": 96,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Dark Elhain",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 10950,
-   "ATK": 567,
-   "DEF": 420,
-   "SPD": 101,
-   "CR": 15,
-   "CD": 50,
-   "RES": null,
-   "ACC": 45
-  },
-  "check": "OCR - check RES"
- },
- {
-  "name": "Miscreated Monster",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 8295,
-   "ATK": 478,
-   "DEF": 406,
-   "SPD": 95,
-   "CR": 15,
-   "CD": 50,
-   "RES": null,
-   "ACC": 45
-  },
-  "check": "OCR - check RES"
- },
- {
-  "name": "Excruciator",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 5484,
-   "ATK": 605,
-   "DEF": 372,
-   "SPD": 96,
-   "CR": 15,
-   "CD": 50,
-   "RES": 60,
-   "ACC": 30
-  },
-  "check": "OCR"
- },
- {
-  "name": "Captain Temila",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 10918,
-   "ATK": 466,
-   "DEF": 423,
-   "SPD": 96,
-   "CR": 15,
-   "CD": 50,
-   "RES": 60,
-   "ACC": 30
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Catacomb Councilor",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 10477,
-   "ATK": 551,
-   "DEF": 438,
-   "SPD": 100,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Atur",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11695,
-   "ATK": 412,
-   "DEF": 494,
-   "SPD": 101,
-   "CR": 15,
-   "CD": 50,
-   "RES": null,
-   "ACC": 45
-  },
-  "check": "OCR - check RES"
- },
- {
-  "name": "Pitiless One",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11187,
-   "ATK": 566,
-   "DEF": 382,
-   "SPD": 94,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Jarang",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 10974,
-   "ATK": 556,
-   "DEF": 400,
-   "SPD": 106,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Seeker",
-  "rarity": "Epic or Rare",
-  "faction": "Undead Hordes",
-  "affinity": "Magic",
-  "stars": 0,
-  "level": 9,
-  "total": {
-   "HP": 6401,
-   "ATK": 1593,
-   "DEF": 422,
-   "SPD": 106,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Bowf the Rancid",
-  "rarity": "Epic or Rare",
-  "faction": "Skinwalkers",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11754,
-   "ATK": 413,
-   "DEF": 502,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Bovos Sharphorn",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11691,
-   "ATK": 363,
-   "DEF": 503,
-   "SPD": 104,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR"
- },
- {
-  "name": "Wyrennon the Silken",
-  "rarity": "Epic or Rare",
-  "faction": "Sylvan Watchers",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11379,
-   "ATK": 367,
-   "DEF": 501,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Trumborr",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": null,
-   "ATK": 345,
-   "DEF": 548,
-   "SPD": 105,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR - check HP"
- },
- {
-  "name": "Morag Bronzelock",
-  "rarity": "Epic or Rare",
-  "faction": "Dwarves",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11673,
-   "ATK": 348,
-   "DEF": 541,
-   "SPD": 105,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR"
- },
- {
-  "name": "Yelagirna",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11638,
-   "ATK": 481,
-   "DEF": 448,
-   "SPD": 103,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR"
- },
- {
-  "name": "Magnarr",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11936,
-   "ATK": 347,
-   "DEF": 439,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 60
-  },
-  "check": "OCR"
- },
- {
-  "name": "Fodbor the Bard",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Spirit",
-  "stars": 4,
-  "level": 9,
-  "total": {
-   "HP": 11030,
-   "ATK": 603,
-   "DEF": 365,
-   "SPD": 106,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 75
-  },
-  "check": "OCR"
- },
- {
-  "name": "Deephook Nagis",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Void",
-  "stars": 4,
-  "level": 1,
-  "total": {
-   "HP": 10581,
-   "ATK": 444,
-   "DEF": 388,
-   "SPD": 98,
-   "CR": 15,
-   "CD": 50,
-   "RES": 30,
-   "ACC": 0
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Primus Atalact",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Void",
-  "stars": 4,
-  "level": 1,
-  "total": {
-   "HP": 10552,
-   "ATK": 300,
-   "DEF": 515,
-   "SPD": 102,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 15
-  },
-  "check": "OCR"
- },
- {
-  "name": "Burangiri",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 1,
-  "total": {
-   "HP": 6220,
-   "ATK": 315,
-   "DEF": 528,
-   "SPD": 99,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Shatterbones",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Force",
-  "stars": 4,
-  "level": 1,
-  "total": {
-   "HP": 5578,
-   "ATK": 473,
-   "DEF": 415,
-   "SPD": 95,
-   "CR": 15,
-   "CD": 50,
-   "RES": 45,
-   "ACC": 45
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Crypt Witch",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "affinity": "Magic",
-  "stars": 4,
-  "level": 1,
-  "total": {
-   "HP": 5821,
-   "ATK": 521,
-   "DEF": 366,
-   "SPD": 97,
-   "CR": 15,
-   "CD": 50,
-   "RES": 75,
-   "ACC": 45
-  },
-  "check": "OCR"
- },
- {
-  "name": "Coldheart",
-  "rarity": "Rare",
-  "faction": "Dark Elves",
-  "affinity": "Void",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 29216,
-   "ATK": 3446,
-   "DEF": 2455,
-   "SPD": 227,
-   "CR": 82,
-   "CD": 311,
-   "RES": 92,
-   "ACC": 202
-  },
-  "check": "OCR"
- },
- {
-  "name": "Pain Keeper",
-  "rarity": "Rare",
-  "faction": "Dark Elves",
-  "affinity": "Void",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 52512,
-   "ATK": 2477,
-   "DEF": 1847,
-   "SPD": 167,
-   "CR": 33,
-   "CD": 96,
-   "RES": 141,
-   "ACC": 63
-  },
-  "check": "OCR"
- },
- {
-  "name": "Kael",
-  "rarity": "Rare",
-  "faction": "Dark Elves",
-  "affinity": "Magic",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 29374,
-   "ATK": 3520,
-   "DEF": 2075,
-   "SPD": 134,
-   "CR": 45,
-   "CD": 183,
-   "RES": 40,
-   "ACC": 167
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Frozen Banshee",
-  "rarity": "Rare",
-  "faction": "Undead Hordes",
-  "affinity": "Magic",
-  "stars": 6,
-  "level": 60,
-  "total": {
-   "HP": 29276,
-   "ATK": 2831,
-   "DEF": 2014,
-   "SPD": 127,
-   "CR": 114,
-   "CD": 91,
-   "RES": 107,
-   "ACC": 148
-  },
-  "check": "OCR (single frame)"
- },
- {
-  "name": "Treeshield Knott",
-  "rarity": "Rare",
-  "faction": "Sylvan Watchers",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 33649,
-   "ATK": 2016,
-   "DEF": 2239,
-   "SPD": 203,
-   "CR": 27,
-   "CD": 98,
-   "RES": null,
-   "ACC": 151
-  },
-  "check": "OCR - check RES"
- },
- {
-  "name": "Fellhound",
-  "rarity": "Rare",
-  "faction": "Demonspawn",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 22622,
-   "ATK": 1498,
-   "DEF": 1706,
-   "SPD": 116,
-   "CR": 27,
-   "CD": 111,
-   "RES": 135,
-   "ACC": 25
-  },
-  "check": "OCR"
- },
- {
-  "name": "Bellower",
-  "rarity": "Rare",
-  "faction": "Ogryn Tribes",
-  "affinity": "Void",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 34634,
-   "ATK": 2083,
-   "DEF": 1740,
-   "SPD": 195,
-   "CR": 38,
-   "CD": 66,
-   "RES": 122,
-   "ACC": 107
-  },
-  "check": "OCR"
- },
- {
-  "name": "Acolyte of the Slither",
-  "rarity": "Rare",
+  "name": "Theimios the Everdrinker",
+  "rarity": "Legendary",
   "faction": "Argonites",
-  "affinity": "Spirit",
-  "stars": 5,
-  "level": 50,
-  "total": {
-   "HP": 27662,
-   "ATK": 1346,
-   "DEF": 1106,
-   "SPD": 125,
-   "CR": 15,
-   "CD": 55,
-   "RES": 81,
-   "ACC": 123
-  },
-  "check": "verified by eye"
+  "copies": 1
  },
  {
-  "name": "Bladerider",
-  "rarity": "Rare",
-  "faction": "Argonites",
-  "affinity": "Magic",
-  "stars": 5,
-  "level": 47,
-  "total": {
-   "HP": null,
-   "ATK": 2356,
-   "DEF": 1584,
-   "SPD": 137,
-   "CR": 34,
-   "CD": 175,
-   "RES": 164,
-   "ACC": 108
-  },
-  "check": "OCR - check HP"
+  "name": "Tuhanarak",
+  "rarity": "Legendary",
+  "faction": "Barbarians",
+  "copies": 1
  },
  {
-  "name": "Siegfrund the Nephilim",
-  "rarity": "Mythical",
-  "faction": "Sacred Order",
-  "affinity": "Magic",
-  "stars": 6,
-  "level": 8,
-  "total": {
-   "HP": 11620,
-   "ATK": 1197,
-   "DEF": 775,
-   "SPD": 100,
-   "CR": 15,
-   "CD": 50,
-   "RES": 60,
-   "ACC": 30
-  },
-  "check": "OCR"
+  "name": "Underpriest Brogni",
+  "rarity": "Legendary",
+  "faction": "Dwarves",
+  "copies": 1
+ },
+ {
+  "name": "Valeria",
+  "rarity": "Legendary",
+  "faction": "Barbarians",
+  "copies": 1
+ },
+ {
+  "name": "Vallaryn the Equalizer",
+  "rarity": "Legendary",
+  "faction": "Undead Hordes",
+  "copies": 1
+ },
+ {
+  "name": "Vestele Riverthorn",
+  "rarity": "Legendary",
+  "faction": "Sylvan Watchers",
+  "copies": 1
  },
  {
   "name": "Visix the Unbowed",
   "rarity": "Legendary",
   "faction": "Dark Elves",
-  "affinity": "Void",
-  "stars": null,
-  "level": null,
-  "total": null,
-  "check": "added after recording (no stats)"
+  "copies": 1
+ },
+ {
+  "name": "Wallmaster Othorion",
+  "rarity": "Legendary",
+  "faction": "High Elves",
+  "copies": 1
+ },
+ {
+  "name": "Yakarl the Scourge",
+  "rarity": "Legendary",
+  "faction": "Barbarians",
+  "copies": 1
+ },
+ {
+  "name": "Anax",
+  "rarity": "Epic",
+  "faction": "Undead Hordes",
+  "copies": 1
+ },
+ {
+  "name": "Aox the Rememberer",
+  "rarity": "Epic",
+  "faction": "Lizardmen",
+  "copies": 2
+ },
+ {
+  "name": "Archmage Hellmut",
+  "rarity": "Epic",
+  "faction": "Banner Lords",
+  "copies": 1
+ },
+ {
+  "name": "Armina",
+  "rarity": "Epic",
+  "faction": "Barbarians",
+  "copies": 2
+ },
+ {
+  "name": "Bowf the Rancid",
+  "rarity": "Epic",
+  "faction": "Skinwalkers",
+  "copies": 4
+ },
+ {
+  "name": "Criodan the Blue",
+  "rarity": "Epic",
+  "faction": "Sylvan Watchers",
+  "copies": 1
+ },
+ {
+  "name": "Dawncaller Sabitha",
+  "rarity": "Epic",
+  "faction": "Knights Revenant",
+  "copies": 1
+ },
+ {
+  "name": "Dhukk the Pierced",
+  "rarity": "Epic",
+  "faction": "Orcs",
+  "copies": 2
+ },
+ {
+  "name": "Doompriest",
+  "rarity": "Epic",
+  "faction": "Knights Revenant",
+  "copies": 1
+ },
+ {
+  "name": "Duedan the Runic",
+  "rarity": "Epic",
+  "faction": "Sylvan Watchers",
+  "copies": 2
+ },
+ {
+  "name": "Fenax",
+  "rarity": "Epic",
+  "faction": "Sacred Order",
+  "copies": 1
+ },
+ {
+  "name": "Fenshi",
+  "rarity": "Epic",
+  "faction": "Shadowkin",
+  "copies": 2
+ },
+ {
+  "name": "Fren'zi the Cackler",
+  "rarity": "Epic",
+  "faction": "Skinwalkers",
+  "copies": 2
+ },
+ {
+  "name": "Geomancer",
+  "rarity": "Epic",
+  "faction": "Dwarves",
+  "copies": 1
+ },
+ {
+  "name": "Godseeker Aniri",
+  "rarity": "Epic",
+  "faction": "Sacred Order",
+  "copies": 1
+ },
+ {
+  "name": "Haarken Greatblade",
+  "rarity": "Epic",
+  "faction": "Barbarians",
+  "copies": 1
+ },
+ {
+  "name": "High Khatun",
+  "rarity": "Epic",
+  "faction": "Barbarians",
+  "copies": 1
+ },
+ {
+  "name": "Hilda Arnorndottr",
+  "rarity": "Epic",
+  "faction": "Dwarves",
+  "copies": 2
+ },
+ {
+  "name": "Hotatsu",
+  "rarity": "Epic",
+  "faction": "Shadowkin",
+  "copies": 2
+ },
+ {
+  "name": "Inquisitor Shamael",
+  "rarity": "Epic",
+  "faction": "Sacred Order",
+  "copies": 1
+ },
+ {
+  "name": "Lady Annabelle",
+  "rarity": "Epic",
+  "faction": "Banner Lords",
+  "copies": 1
+ },
+ {
+  "name": "Lightsworn",
+  "rarity": "Epic",
+  "faction": "Sacred Order",
+  "copies": 1
+ },
+ {
+  "name": "Lionsguard Galatea",
+  "rarity": "Epic",
+  "faction": "Argonites",
+  "copies": 1
+ },
+ {
+  "name": "Madame Serris",
+  "rarity": "Epic",
+  "faction": "Dark Elves",
+  "copies": 1
+ },
+ {
+  "name": "Maneater",
+  "rarity": "Epic",
+  "faction": "Ogryn Tribes",
+  "copies": 1
+ },
+ {
+  "name": "Morag Bronzelock",
+  "rarity": "Epic",
+  "faction": "Dwarves",
+  "copies": 2
+ },
+ {
+  "name": "Mordecai",
+  "rarity": "Epic",
+  "faction": "Sacred Order",
+  "copies": 1
+ },
+ {
+  "name": "Psylar",
+  "rarity": "Epic",
+  "faction": "Dark Elves",
+  "copies": 1
+ },
+ {
+  "name": "Rector Drath",
+  "rarity": "Epic",
+  "faction": "Knights Revenant",
+  "copies": 1
+ },
+ {
+  "name": "Seeker",
+  "rarity": "Epic",
+  "faction": "Undead Hordes",
+  "copies": 3
+ },
+ {
+  "name": "Siegehulk",
+  "rarity": "Epic",
+  "faction": "Ogryn Tribes",
+  "copies": 2
+ },
+ {
+  "name": "Skeuramis",
+  "rarity": "Epic",
+  "faction": "High Elves",
+  "copies": 1
+ },
+ {
+  "name": "Skraank",
+  "rarity": "Epic",
+  "faction": "Ogryn Tribes",
+  "copies": 2
+ },
+ {
+  "name": "Stonebound Thisbe",
+  "rarity": "Epic",
+  "faction": "Argonites",
+  "copies": 1
+ },
+ {
+  "name": "Tagoar",
+  "rarity": "Epic",
+  "faction": "Orcs",
+  "copies": 1
+ },
+ {
+  "name": "Tayrel",
+  "rarity": "Epic",
+  "faction": "High Elves",
+  "copies": 1
+ },
+ {
+  "name": "Toragi the Frog",
+  "rarity": "Epic",
+  "faction": "Shadowkin",
+  "copies": 1
+ },
+ {
+  "name": "Ursala the Mourner",
+  "rarity": "Epic",
+  "faction": "Banner Lords",
+  "copies": 1
+ },
+ {
+  "name": "Vogoth",
+  "rarity": "Epic",
+  "faction": "Undead Hordes",
+  "copies": 1
+ },
+ {
+  "name": "Weregren Suncursed",
+  "rarity": "Epic",
+  "faction": "Skinwalkers",
+  "copies": 1
+ },
+ {
+  "name": "Whisper",
+  "rarity": "Epic",
+  "faction": "Knights Revenant",
+  "copies": 1
+ },
+ {
+  "name": "Wyrennon the Silken",
+  "rarity": "Epic",
+  "faction": "Sylvan Watchers",
+  "copies": 2
+ },
+ {
+  "name": "Yuzan the Marooned",
+  "rarity": "Epic",
+  "faction": "Skinwalkers",
+  "copies": 2
+ },
+ {
+  "name": "Zargala",
+  "rarity": "Epic",
+  "faction": "Orcs",
+  "copies": 2
+ },
+ {
+  "name": "Adriel",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Aeila Lifebraid",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Aeshma",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Aina",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Alaric the Hooded",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Alure",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Ambassador Lethelin",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Anchorite",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Antigone Man-slayer",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Arndulf",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Atur",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Baroth the Bloodsoaked",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Basilisk",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 3
+ },
+ {
+  "name": "Bovos Sharphorn",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Broadmaw",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Broodlord",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Burangiri",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Bushi",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Captain Temila",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Catacomb Councilor",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Ceez",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Chonoru",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Conellia",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Crimson Helm",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Crypt Witch",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Dark Athel",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Dark Elhain",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Deathless",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Deephook Nagis",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Djamarsa",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Drake",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Enda Moonbeam",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Endalia",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 3
+ },
+ {
+  "name": "Excruciator",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Fahrakin the Fat",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Fodbor the Bard",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Fylja",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Fyr-gun Isbeil",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Galapo the Recluse",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Giscard the Sigiled",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Gnarox Blackhorn",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 3
+ },
+ {
+  "name": "Gorlos Hellmaw",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Grunch Killjoy",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Hexia",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Hoforees the Tusked",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Jarang",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 3
+ },
+ {
+  "name": "Jizoh",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Kaiden",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Kellan the Shrike",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Kinagashi",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Kunoichi",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Lady Eresh",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Lady Etessa",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Lich",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Locwain",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Lordly Legionary",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 3
+ },
+ {
+  "name": "Magnarr",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Malkith Bloodflock",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Marksman",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Masamoto",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Masked Fearmonger",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Mausoleum Mage",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Melga Steelgirdle",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Merouka",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Miscreated Monster",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Missionary",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Mistress of Hymns",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Mistrider Daithi",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Neldor Rimeblade",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Nogoryo",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Pann the Bowhorn",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Peydma",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Phranox",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Pitiless One",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Primus Atalact",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Quargan the Crowned",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Rearguard Sergeant",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Relickeeper",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Ripper",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Rowan",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Ruella",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Sachi",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Sanguinia",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Scabrius",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Seneschal",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Sepulcher Sentinel",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Shatterbones",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Sikara",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Sir Artimage",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Skullcrusher",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Souldrinker",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Steelskull",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Tainix Hateflower",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Teshada",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 3
+ },
+ {
+  "name": "Thenasil",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Tidemaster Dexikos",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Tomoe",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Trumborr",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Umetogi",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Unblinking",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Venomage",
+  "rarity": "Epic or Rare",
+  "faction": "Lizardmen",
+  "copies": 1
+ },
+ {
+  "name": "Vildrax",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Woad-Painted",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Xanthe Seaflower",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Yelagirna",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 2
+ },
+ {
+  "name": "Zelotah",
+  "rarity": "Epic or Rare",
+  "faction": "",
+  "copies": 1
+ },
+ {
+  "name": "Acolyte of the Slither",
+  "rarity": "Rare",
+  "faction": "Argonites",
+  "copies": 1
+ },
+ {
+  "name": "Bellower",
+  "rarity": "Rare",
+  "faction": "Ogryn Tribes",
+  "copies": 1
+ },
+ {
+  "name": "Bladerider",
+  "rarity": "Rare",
+  "faction": "Argonites",
+  "copies": 1
+ },
+ {
+  "name": "Coldheart",
+  "rarity": "Rare",
+  "faction": "Dark Elves",
+  "copies": 1
+ },
+ {
+  "name": "Fellhound",
+  "rarity": "Rare",
+  "faction": "Demonspawn",
+  "copies": 1
+ },
+ {
+  "name": "Frozen Banshee",
+  "rarity": "Rare",
+  "faction": "Undead Hordes",
+  "copies": 1
+ },
+ {
+  "name": "Kael",
+  "rarity": "Rare",
+  "faction": "Dark Elves",
+  "copies": 1
+ },
+ {
+  "name": "Pain Keeper",
+  "rarity": "Rare",
+  "faction": "Dark Elves",
+  "copies": 1
+ },
+ {
+  "name": "Treeshield Knott",
+  "rarity": "Rare",
+  "faction": "Sylvan Watchers",
+  "copies": 1
  }
 ]
