@@ -34,3 +34,9 @@
 - First full weekly run: 9 videos watched, 23 teams extracted, and none can be copied with the owned roster (best: 2/6). Summary in `research/2026-12-07-weekly.md`.
 - Plan: no lineup changes. Added video-verified notes (Thisbe + Dorothy in Hydra, Tin Woodman as Hydra nuker, Scyl + Valeria at FW Stage 21). Valeria moves to the front of the FW gaps.
 - watch.py: a 404 (retired model) now falls back to the next model, with one wait-and-retry cycle when every model is busy. Selection fills the priority modes first.
+
+## 2026-12-07 (role-based rewrite)
+- Read the AyumiLove guide for all 201 owned champions (`pipeline/kits.py` → `data/kits.json`): ability tags, faction, per-mode star ratings, skill text. The environment now allows ayumilove.net and hellhades.com.
+- New `pipeline/roles.py`: maps kits to roles, builds teams from each mode's role requirements (Hydra needs from the HellHades head guides), and for every video team explains why each champion is used and which owned champion replaces it (`runs/<date>/substitutes.md`). Added to the weekly run.
+- Plan rewritten around roles. All three Hydra keys now cover Hex / Veil / Provoke / Decrease ATK / Block Buffs. New Demon Lord team (Fahrakin, Brogni, Ursala, Jintoro, Frozen Banshee). Chimera has a role-built Option A. Faction Wars teams are built per crypt from faction members. The build order is ranked by how many priority teams each champion serves.
+- EPYRE Cob's Hydra team rebuilt 6/6 from owned champions by role (Tuhanarak, Theimios, Rector Drath, Gaellut + Tin Woodman, Cowardly Lion).

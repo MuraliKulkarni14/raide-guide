@@ -11,6 +11,8 @@ This folder is a team-planning workspace for one Raid: Shadow Legends account. U
 | `data/roster.json` | Same roster as JSON, for scripts |
 | `data/roster.md` | Same roster as a readable list, grouped by rarity |
 | `plan/team-plan.md` | Current teams for arena, clan bosses, dungeons and Faction Wars, plus build order |
+| `data/kits.json`, `data/kits/` | AyumiLove guide data for every owned champion: ability tags, role, faction, per-mode star ratings, skill text |
+| `plan/role-teams.md` | Generated role-based teams (Hydra keys, Demon Lord, Chimera, FW per crypt) from `pipeline/roles.py` |
 | `plan/account-state.md` | Relics, fusion tokens, goals and progress that are not in the roster |
 
 Duplicate copies of a champion are separate roster rows.
@@ -39,6 +41,7 @@ Duplicate copies of a champion are separate roster rows.
 - Check recent YouTube videos and Plarium patch notes (forum.plarium.com, RAID on X) for changes after Oct 2026.
 - Cite the source for each rating or claim. Say plainly when something could not be checked.
 - Only recommend champions that are in `data/roster.csv` unless the user asks about pulls or fusions.
+- **Pick by role, not by name** (user's instruction, 2026-12-07): work out what a mode demands (e.g. the Hydra heads' Hex / Veil / Provoke / Decrease ATK / Block Buffs needs), find out *why* each champion in a meta team is there, and replace missing ones with owned champions covering the same roles. Use `data/kits.json` and `pipeline/roles.py`.
 
 ## Answer style
 

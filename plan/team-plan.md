@@ -1,100 +1,136 @@
 # Raid Team Plan — Murali
 
-Updated 2026-12-07. Names only: stats and levels are ignored, per the user.
-**Priority modes: Hydra, the other clan bosses (Demon Lord, Chimera) and Faction Wars.** Arena and dungeons come after.
-Evidence: AyumiLove champion pages (Oct 2026), plus YouTube videos from the last ~3 months. Video *titles and ages* were read. Video contents could not be, so a video backs a champion's role, not an exact lineup. Details are in `research/2026-12-07-youtube-pass.md`.
+Updated 2026-12-07 (role-based rewrite). Names only: stats and levels are ignored, per the user.
+**Priority modes: Hydra, Demon Lord, Chimera, Faction Wars.** Arena and dungeons come after.
+
+**How these teams are chosen now.** Every owned champion's AyumiLove guide was read: ability list plus
+star ratings for each mode, 201 of 201 pages (`data/kits/`, Oct 2026 pages). Each mode has a list of roles its
+boss demands. For Hydra the list comes from HellHades' guides to each head. A pick has to cover a role the team still needs,
+and AyumiLove's star rating for that mode breaks ties. For meta teams from YouTube, the pipeline works out *why* each champion is there (its roles).
+Then it names the owned champion that covers those roles (`pipeline/runs/<date>/substitutes.md`). The generator
+is `pipeline/roles.py`, and its full output with every alternative is in `plan/role-teams.md`.
 
 ## Relics
-- **Cat's Gaze:** Legate Teox (Hydra). Backup: Ezio Auditore.
-- **Wand of Submission ×3:** Tuhanarak, Dorothy Gale, Visix the Unbowed (arena). Move one to Mithrala Lifebane if she's fused.
+- **Cat's Gaze:** Legate Teox is no longer in a Hydra key. Move it to **Ezio Auditore** (Key 3 damage + Perfect Veil).
+- **Wand of Submission ×3:** Tuhanarak, Dorothy Gale, Visix the Unbowed (arena). Unchanged.
 
 ---
 
 ## Hydra — 3 keys, 18 different champions
-Each champion fights one Hydra battle a week, and duplicate copies count as different champions. Debuffers need ~410 ACC for Nightmare, ~265 for Hard, ~215 for Normal.
+What the heads demand (HellHades head guides):
+- Mischief redirects 75% of hits unless **Hexed**.
+- Torment True-Fears anyone attacking without **Veil**.
+- Decay is the only head that can be **Provoked**, and Provoke stops its cleanse and Life Barrier.
+- Wrath needs **Decrease ATK** before 15 Vengeance stacks (+ shields or Block Damage for the hit).
+- Blight's Poison Cloud needs **Block Buffs** or **HP Burn**.
+- Suffering's Reflect and Ally Protection need **Block Buffs**.
 
-| Key | Team (6) | What it brings |
-|---|---|---|
-| 1 (top difficulty) | Teodor the Savant (lead, ACC aura), Pythion, Rector Drath, Skeuramis, Geomancer, Legate Teox (Cat's Gaze) | Teodor poisons. Pythion cleanses and revives. Drath's Perfect Veil counters Torment. Skeuramis provokes and tanks Mischief. Geomancer's HP Burn and reflect. Teox nukes |
-| 2 | The Scarecrow (lead, ACC aura), Doompriest, Underpriest Brogni, Whisper, Mordecai, Inquisitor Shamael | Scarecrow cuts cooldowns and gives the team ACC + RES. Doompriest cleanses every turn. Brogni shields and blocks debuffs. Shamael removes Fear |
-| 3 | Khamir Scald-eye (lead, revive), Pythion (2nd copy), Stonebound Thisbe, Theimios the Everdrinker, Ezio Auditore, Tuhanarak | Thisbe is a fresh Hydra pick ("If You Have This EPIC... BUILD Her for HYDRA!", YST, 3d). Theimios provokes and poisons. Tuhanarak cleanses ("Support Cleanser Power for Hydra and Clan Boss", Skies Realm, 3mo) |
+Block Buffs is the MVP role on four of the six heads. Every key below covers all six heads.
 
-Bench: Seeker (provoke), Wallmaster Othorion, Vestele Riverthorn, Folan Silverhart, Siegehulk, Skraank, Mighty Ukko ("Build Guide for Faction Wars & Hydra", Skies Realm, 1mo).
-Video-verified (pipeline 2026-12-07): YST's Nightmare team uses Stonebound Thisbe with Dorothy Gale, and EPYRE Cob (6d) runs Tin Woodman as the main nuker next to Cowardly Lion. Neither full team is owned. See `research/2026-12-07-weekly.md`.
-Recent support for the core: "Legate Teox Build Guide for Hydra & Faction Wars" (Skies Realm, 1mo). Most Hydra record videos this month are built on Titus, Trunda or Mavara, and you don't own any of them.
+| Key | Team | Hex | Veil | Provoke | Dec ATK | Block Buffs | Revive / cleanse |
+|---|---|---|---|---|---|---|---|
+| 1 | Searsha the Charred, Siegfrund the Nephilim, Theimios the Everdrinker, Tuhanarak, Geomancer, Pythion | Searsha | Theimios | Theimios | Tuhanarak | Searsha, Tuhanarak | Siegfrund, Pythion / Tuhanarak, Pythion |
+| 2 | Mighty Ukko, Gaellut Son of the Pact, Lysanthir Beastbane, Fahrakin the Fat, Rector Drath, Dhukk the Pierced | Lysanthir | Drath | Dhukk | Ukko, Drath, Dhukk | Ukko, Gaellut | Ukko, Drath / Gaellut |
+| 3 | Mighty Ukko (2nd copy), Underpriest Brogni, Ezio Auditore, Wallmaster Othorion, Brewguard Jeroboam, Stonebound Thisbe | Thisbe | Ezio | Jeroboam | Ukko, Othorion, Thisbe | Ukko, Othorion, Thisbe | Ukko / Brogni, Jeroboam |
+
+Damage per key:
+- **Key 1:** Searsha's HP Burn, Geomancer's Weaken + HP Burn, Theimios' poisons, Siegfrund's ally attacks.
+- **Key 2:** Fahrakin's Decrease DEF + poison + HP Burn + ally attack, Lysanthir's Weaken.
+- **Key 3:** Ezio's Decrease DEF + poison, Othorion's ally attack + Enemy Max HP, Brogni's Increase ATK + HP Burn. No Weaken in this key.
+
+ACC targets: ~410 for Nightmare, ~265 for Hard. Keys 1 and 3 have an ACC aura (Theimios/Tuhanarak, Thisbe). **Key 2 has none.** If its debuffs miss, swap Fahrakin for **Teodor the Savant**: you get an ACC aura and poisons, and Decrease DEF is still there from Gaellut and Dhukk.
+
+**Video-backed alternative.** EPYRE Cob's Nightmare team ("WE 4X'd HIS CLAN BOSS DAMAGE!", 6d) is Lamasu, Bayek, Mavara, Cowardly Lion, Tin Woodman, Uugo. Rebuilt by role from your roster:
+- **The Tin Woodman** and **The Cowardly Lion** stay as they are.
+- **Tuhanarak** replaces Lamasu (Block Buffs, cleanse, Decrease ATK).
+- **Theimios** replaces Bayek (Veil, Provoke, ACC aura; loses Decrease ACC).
+- **Rector Drath** replaces Mavara (Perfect Veil, revive).
+- **Gaellut** replaces Uugo (Block Buffs, Decrease DEF, cleanse; loses Block Damage and revive).
+
+It's 6 of 6 owned, but it takes four champions out of Keys 1–2. Try it as Key 1 if the generated Key 1 underperforms. Then the leftovers (Searsha, Siegfrund, Geomancer, Pythion, Ukko, Lysanthir…) re-form Key 2.
+
+Bench, by role: Hex → none spare. Veil → none spare. Provoke → Skeuramis, Vogoth. Block Buffs → Gaellut / Ukko are the only extras. Damage → Teodor, Legate Teox, Dorothy Gale, Tin Woodman, Vestele (Hydra 5★, Weaken).
 
 ## Demon Lord — killable, Quick Battle (no speed tune)
-**Team:** The Tin Woodman (lead, team DEF aura), Tuhanarak, Underpriest Brogni, Dorothy Gale, Vestele Riverthorn.
-- Damage: Dorothy's Decrease DEF + Weaken, Vestele's Weaken, Brogni's Increase ATK, Tin Woodman's ally attack + Increase C.DMG.
-- Survival: Tuhanarak's Decrease ATK, Brogni's Shield + Block Debuffs.
-- Swaps: Rhazin Scarhide (Nov 2026 rework: allies take 15% less damage from bosses; six rework videos in the last month), Teodor (ACC aura) if debuffs miss, Mighty Ukko (team revive) if the team dies early.
-- No recent video contradicts this. This month's 1-key UNM videos (Wixwell, double-Maneater unkillable) use champions you don't own, or an unkillable style you don't want.
+**Team:** Fahrakin the Fat, Underpriest Brogni, Ursala the Mourner, Jintoro, Frozen Banshee. Each has 5★ for Demon Lord on AyumiLove.
+- Fahrakin: Decrease DEF, poison, HP Burn, Increase ATK, ally attack. The engine of the team.
+- Jintoro: Decrease DEF + Weaken, ATK aura.
+- Frozen Banshee: poisons + Poison Sensitivity, Turn Meter boost.
+- Brogni: Increase ATK, HP Burn, Block Debuffs (stops the AoE stun), cleanse, shield, heal.
+- Ursala: Decrease ATK, Increase DEF, Increase ATK, revive.
+
+Swaps: **Rhazin Scarhide** (Demon Lord 5★: Decrease DEF + Weaken + ally attack, and since Nov 2026 allies take 15% less damage from bosses) for Jintoro. **Teodor** (Demon Lord 5★, poisons + ACC aura) if poisons miss. **Vestele** (Demon Lord 5★, Weaken + Unkillable) if the team dies early.
+Previous team, still fine: Tin Woodman (Demon Lord 5★), Tuhanarak, Brogni, Dorothy, Vestele.
 
 ## Chimera — path to Embrys
-**Team:** Dorothy Gale, The Scarecrow, Godseeker Aniri, Ezio Auditore, The Cowardly Lion.
-- Scarecrow: cooldown cut + team ACC/RES. "SCARECROW Chimera Quick Battle Team!" (Bronko, 1mo).
-- Dorothy: Oz bonus with Scarecrow and Lion. "The Lazy Men Chimera Dorothy Quick Battle Team" (Bronko, 2mo).
-- Godseeker Aniri: extends buffs. BlueStacks' Scarecrow guide pairs him with Dorothy and a buff extender ([link](https://www.bluestacks.com/blog/game-guides/raid-shadow-legends/rsl-scarecrow-build-guide-en.html)).
-- Ezio: damage. "EZIO NEVER DISAPPOINTS! This F2P Team Does 18 CHIMERA TRIALS" (CoolKids, 10d).
-- Cowardly Lion: Oz bonus, Counterattack + Reflect.
-- **Test in Lion's slot:** Rhazin Scarhide ("RHAZIN GOT BUFFED! Can He BEAT 18 Chimera Trials?!", CoolKids, 3w) and Keberon the Underflame ("Keberon HITS 19 TRIALS In Chimera!", CoolKids, 1mo).
-- Previous team (still valid): Dorothy, Tin Woodman, Lion, Pythion, Ezio.
+Chimera punishes debuffs and strips buffs, so the role-built team leans on Block Debuffs, shields, revives and cleanse.
+- **Option A (role-built):** Siegfrund the Nephilim, Ruella, Brewguard Jeroboam, Tuhanarak, Underpriest Brogni.
+  - Siegfrund: Block Debuffs, revive, cleanse, Block Damage, ally attack.
+  - Ruella: Decrease DEF + Weaken + Increase ATK.
+  - Jeroboam: shield, cooldown reset, buff extend.
+  - Tuhanarak: Chimera 5★, cleanse + heal + Increase DEF.
+  - Brogni: Block Debuffs + shield.
+- **Option B (video titles):** Dorothy Gale, The Scarecrow, Godseeker Aniri, Ezio Auditore, The Cowardly Lion. This is the Oz Quick Battle style ("SCARECROW Chimera Quick Battle Team!", Bronko, 1mo). Scarecrow brings cooldown cuts + ACC/RES. Lion brings Counterattack/Reflect.
+- Cold Brew's UNM team (2d), rebuilt by role:
+  - Elva → **Pythion** (Block Debuffs, cleanse, heal, revive, Turn Meter: a full match).
+  - Marius → **Tuhanarak** (Increase DEF).
+  - Helicath → **Kunoichi** (Block Damage, Weaken).
+  - Riho and Lydia could not be looked up, so their slots stay open.
+- Try Option A first. Its Chimera star ratings are higher and it covers more of the survival roles.
 
 ---
 
 ## Faction Wars (Normal) — road to Lydia
-Lydia comes at 945 stars (15 crypts × 63). As of 2026-12-07 you have 715. Crypts at 63/63: Lizardmen, High Elves, Ogryn Tribes, Sylvan Watchers.
-**Argonites has no crypt in 2026** ("RAID NEWS: No Argonite Faction Crypt in 2026", RAID News & Guides, 3mo), so ignore it.
-King Vegeta posted a "100% FREE-TO-PLAY … STAGES 1–21 (NORMAL) FULL CLEAR" for almost every crypt in the last 2 weeks. Watch the one for each crypt before running it.
+Lydia comes at 945 stars (15 crypts × 63). As of 2026-12-07 you have 715. Crypts at 63/63: Lizardmen, High Elves, Ogryn Tribes, Sylvan Watchers. **Argonites has no crypt in 2026.**
+Teams are built only from champions of that faction (faction per AyumiLove), picked by Faction Wars rating + roles (crowd control, turn meter, heal, revive, cleanse, Decrease DEF). King Vegeta has a "100% FREE-TO-PLAY … STAGES 1–21 (NORMAL) FULL CLEAR" for almost every crypt (last 2 weeks). Watch the one for a crypt before running it.
 
-| Crypt | Stars | Team | Notes / recent video |
+| Crypt | Stars | Team | Gap to watch |
 |---|---|---|---|
-| Barbarians | 55 | Scyl of the Drakes, Tuhanarak, Yakarl the Scourge, High Khatun, Valeria (or Armina) | Valeria: "FREE LOGIN VALERIA SHOWCASE" (Boozor, 7d). Video-verified: Nub Raids' Stage 21 team (13d) runs Scyl + Valeria too. King Vegeta full clear (5d) |
-| Sacred Order | 56 | Siegfrund the Nephilim, Ezio Auditore, Godseeker Aniri, Mordecai, Inquisitor Shamael | King Vegeta full clear (5d). Fenax and Lightsworn are the bench |
-| Dwarves | 49 | Underpriest Brogni, Geomancer, Keeyra the Watcher, Morag Bronzelock, Hilda Arnorndottr | King Vegeta full clear (7d) |
-| Banner Lords | 46 | Dorothy Gale, The Tin Woodman, Lady Annabelle, Ursala the Mourner, Archmage Hellmut | King Vegeta full clear (11d) |
-| Knights Revenant | 45 | Teodor the Savant, Rector Drath, Whisper, Doompriest, Skeletor | Bench: Arix, Dawncaller Sabitha. King Vegeta 1–20 clear (8d) |
-| Dark Elves | 42 | Visix the Unbowed, Coldheart, Kael, Pain Keeper, Madame Serris | Bench: Psylar. King Vegeta Dark Elf clear (3w) |
-| Undead Hordes | 41 | Vallaryn the Equalizer, The Scarecrow, Seeker, Frozen Banshee, Vogoth | Bench: Anax, Elegaius, Nethril. King Vegeta full clear (2d) |
-| Skinwalkers | 40 | The Cowardly Lion, Mighty Ukko, Fren'zi the Cackler, Weregren Suncursed, Yuzan the Marooned | Bench: Bowf the Rancid. King Vegeta full clear (4d) |
-| Shadowkin | 37 | Toragi the Frog, Fenshi, Hotatsu, Jintoro, Lady Kimi | King Vegeta full clear (4d) |
-| Orcs | 27 | Tagoar, Zargala, Matriarch Zarguna, Kreela Witch-Arm, Gaellut Son of the Pact | Bench: Dhukk the Pierced. King Vegeta full clear (7d) |
-| Demonspawn | 25 | Hephraak, Fellhound, Peydma, Gorlos Hellmaw + 1 | Peydma: "Peydma Can Actually Do DAMAGE?! Demonspawn FWH" (Dennis Cowfish, 2mo). Check in game that Gorlos Hellmaw is Demonspawn, and look for a 5th among Aeshma, Excruciator and Tidemaster Dexikos. King Vegeta full clear (6d) |
+| Barbarians | 55 | Scyl of the Drakes, Valeria, Baroth the Bloodsoaked, Fahrakin the Fat, Armina | Video-verified: Nub Raids' Stage 21 (13d) runs Scyl + Valeria |
+| Sacred Order | 56 | Siegfrund the Nephilim, Mordecai, Ezio Auditore, Inquisitor Shamael, Anchorite | No gap |
+| Dwarves | 49 | Underpriest Brogni, Geomancer, Fodbor the Bard, Conellia, Melga Steelgirdle | No revive |
+| Banner Lords | 46 | Dorothy Gale, Archmage Hellmut, Ursala the Mourner, Giscard the Sigiled, Lordly Legionary | No cleanse; Tin Woodman (FW 5★) instead of Legionary for damage |
+| Knights Revenant | 45 | Arix, Dawncaller Sabitha, Miscreated Monster, Skeletor, Teodor the Savant | No gap |
+| Dark Elves | 42 | Madame Serris, Visix the Unbowed, Crimson Helm, Captain Temila, Kaiden | No cleanse |
+| Undead Hordes | 41 | Mausoleum Mage, Nethril, Anax, Elegaius, Seeker | No revive; The Scarecrow (revive) instead of Elegaius |
+| Skinwalkers | 40 | Yuzan the Marooned, The Cowardly Lion, Mighty Ukko, Hoforees the Tusked, Scabrius | No Decrease DEF |
+| Shadowkin | 37 | Lady Kimi, Jintoro, Toragi the Frog, Hotatsu, Tomoe | No revive, no cleanse |
+| Orcs | 27 | Gaellut Son of the Pact, Tagoar, Kreela Witch-Arm, Dhukk the Pierced, Zargala | No gap |
+| Demonspawn | 25 | Alure, Tainix Hateflower, Peydma, Magnarr, Excruciator | No revive, no cleanse. The hardest crypt |
 
-Order: Barbarians and Dark Elves first, because they're open now, and +15 stars ends reward part 14 at 730. Then Sacred Order, Dwarves and Banner Lords. Demonspawn and Orcs are the long poles.
-Lydia guides: "GET LYDIA FAST! - Build Faction Wars Teams LIKE THIS" (EPYRE Cob, 2mo), "The ULTIMATE Factions Wars Guide" (EPYRE Bibi, 2mo).
+Order: Barbarians and Dark Elves first (open now, and +15 stars ends reward part 14 at 730). Then Sacred Order, Dwarves and Banner Lords. Demonspawn and Orcs are the long poles.
 
 ---
 
 ## Arena (lower priority)
-- **Offence A:** Dorothy Gale (lead), Tuhanarak, Folan Silverhart, Vestele Riverthorn ("Build Guide for Faction Wars & Arena", Skies Realm, 1mo).
-- **Offence B:** Siegfrund the Nephilim (lead), Mighty Ukko, The Cowardly Lion, Visix the Unbowed. Visix's Provoke bypasses Mercurial's Total Guard. Talenna Soulseer comes in when there's no Mercurial.
-- **Defence:** Tuhanarak, Underpriest Brogni (RES build: "Resistance Is Back In Meta For PVP", Shini, 2mo), Visix the Unbowed, Mighty Ukko. Alternative: Dorothy, Lion, Tin Woodman, Siegfrund.
+- **Offence A:** Dorothy Gale (lead), Tuhanarak, Folan Silverhart, Vestele Riverthorn.
+- **Offence B:** Siegfrund the Nephilim (lead), Mighty Ukko, The Cowardly Lion, Visix the Unbowed. Visix's Provoke bypasses Mercurial's Total Guard.
+- **Defence:** Tuhanarak, Underpriest Brogni (RES build), Visix the Unbowed, Mighty Ukko.
+- Theimios is a recent Provoke + poison arena piece (EPYRE Cob, 7d), but he is in Hydra Key 1. Arena doesn't lock champions, so use him in both.
 
 ## Dungeons (lower priority)
 | Dungeon | Team |
 |---|---|
-| Hard Fire Knight | **Unverified — see note.** Video team (Gemini, 2026-12-07): Thor Faehammer, Grand Oak Padraig, Coldheart, Mad Hatter, Fenax. You own only Coldheart and Fenax; the weekly pipeline will look for owned substitutes. Until then: Criodan the Blue, Blizaar the Howler, Yakarl the Scourge, Legate Teox, Pythion |
+| Hard Fire Knight | Unverified. Video team: Thor Faehammer, Grand Oak Padraig, Coldheart, Mad Hatter, Fenax (you own Coldheart and Fenax). Until checked: Criodan the Blue, Blizaar the Howler, Yakarl the Scourge, Legate Teox, Pythion |
 | Hard Ice Golem | Searsha the Charred solo ("SOLO Ice Golem Hard 10!", SnackBox, 3w). Fallback: Geomancer, Mordecai, Skraank, Archmage Hellmut, Tuhanarak (HP Burn) |
 | Hard Dragon | Teodor, Venomage, Madame Serris, Pythion, Ezio |
 | Hard Spider | Khamir, Mordecai, Geomancer, Siegehulk, Wallmaster Othorion |
 
-## Build order (priority modes first)
-1. **Siegfrund the Nephilim.** Sacred Order crypt, arena, every Hard dungeon ("SIEGFRUND is even BETTER than I thought!", Noah RSL, 2mo).
-2. **The Scarecrow.** Leads Hydra Key 2 and anchors Chimera. Finish his books.
-3. **Teodor, Pythion (both copies), Khamir, Legate Teox.** Hydra keys 1 and 3, plus the Knights Revenant crypt.
-4. **Stonebound Thisbe, Theimios, Doompriest, Whisper, Mordecai, Inquisitor Shamael.** These fill out the Hydra keys.
-5. **Rhazin Scarhide.** Demon Lord and Chimera swap after the rework.
-6. **Faction Wars gaps:** Valeria (Barbarians; the watched videos also use her in Demon Lord and dungeons, so build her first), Hilda (Dwarves), Archmage Hellmut (Banner Lords), Seeker (Undead), Jintoro + Lady Kimi (Shadowkin), Matriarch Zarguna + Kreela + Gaellut (Orcs), Peydma + Gorlos Hellmaw (Demonspawn).
-7. **Fuse Mithrala Lifebane** if a fusion or Champion Chase for her appears. None was found for December 2026.
+## Build order: champions that serve the most priority teams first
+1. **Underpriest Brogni**: Hydra K3, Demon Lord, Chimera A, Dwarves.
+2. **Fahrakin the Fat**: Hydra K2, Demon Lord (the engine), Barbarians.
+3. **Siegfrund the Nephilim**: Hydra K1, Chimera A, Sacred Order, arena.
+4. **Tuhanarak**: Hydra K1, Chimera A, arena.
+5. **Mighty Ukko ×2**: Hydra K2 + K3 (Block Buffs, Decrease ATK, revive, Block Damage), Skinwalkers.
+6. **The Hex + Veil + Provoke carriers**: Searsha, Lysanthir, Stonebound Thisbe; Theimios, Rector Drath, Ezio; Dhukk, Brewguard Jeroboam. Without these the Hydra keys break.
+7. **Gaellut**: Hydra K2, Orcs. **Valeria** + **Scyl**: Barbarians.
+8. The rest of each key: Geomancer, Pythion, Wallmaster Othorion. Then Demon Lord: Jintoro, Ursala, Frozen Banshee. Then Chimera A: Ruella.
+9. Faction Wars gaps after that, crypt by crypt in the order above.
 
-**Fusion tokens (3):** Gnut (PvE boss farmer) or Lord Entertainer Fabian (PvP). Don't spend them on Pythion, Brogni or Mighty Ukko, because you already own them.
-
-**Talent Tree (Update 12.00):** it upgrades whole alliances. Your deepest alliance is the Telerian League (Banner Lords, High Elves, Sacred Order, Barbarians). Confirm the alliance groupings in game. Sources: [HellHades](https://hellhades.com/raid-shadow-legends-new-talent-tree-progression-system-revealed/).
+**Fusion tokens (3):** Gnut (PvE boss farmer) or Lord Entertainer Fabian (PvP). Don't spend them on champions you already own.
 
 ## Sources
-- AyumiLove champion pages, e.g. https://ayumilove.net/raid-shadow-legends-dorothy-gale-skill-mastery-equip-guide/
-- Hydra weekly lock: https://hellhades.com/?p=22844
+- AyumiLove guide for every owned champion (abilities + mode ratings): `data/kits/*.json`, `data/kits.json`
+- Hydra heads: https://hellhades.com/hydra-clan-boss-heads/ and https://hellhades.com/hydra-guide-the-head-of-mischief/ (likewise -torment, -suffering, -blight, -wrath, -decay)
+- Video teams + role substitutes: `pipeline/runs/2026-12-07/feasibility.md`, `pipeline/runs/2026-12-07/substitutes.md`
 - Rhazin rework: https://hellhades.com/rhazin-scarhide-champion-spotlight/
-- Mercurial changes: https://forum.plarium.com/raid-shadow-legends/843_news/43788_update-highlights-11-75/
-- YouTube titles/ages: `research/2026-12-07-youtube-pass.md`
