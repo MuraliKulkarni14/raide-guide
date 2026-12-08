@@ -6,7 +6,7 @@ From the 2026-12-06 recording, plus Visix; 10 Epics the first pass missed were a
 
 - Siegfrund the Nephilim (Sacred Order)
 
-## Legendary (41)
+## Legendary (42)
 
 - Arix (Knights Revenant)
 - Blizaar the Howler (Ogryn Tribes)
@@ -41,6 +41,7 @@ From the 2026-12-06 recording, plus Visix; 10 Epics the first pass missed were a
 - The Scarecrow (Undead Hordes, ★3 awakened)
 - The Tin Woodman (Banner Lords, ★1 awakened)
 - Theimios the Everdrinker (Argonites)
+- Pelagus the Wavewalker (Argonites) — new pull, 2026-12-07
 - Tuhanarak (Barbarians, ★1 awakened)
 - Underpriest Brogni (Dwarves)
 - Valeria (Barbarians)

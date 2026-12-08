@@ -1475,5 +1475,12 @@
   "faction": "Sacred Order",
   "copies": 1,
   "awakening": 0
+ },
+ {
+  "name": "Pelagus the Wavewalker",
+  "rarity": "Legendary",
+  "faction": "Argonites",
+  "copies": 1,
+  "awakening": 0
  }
 ]
