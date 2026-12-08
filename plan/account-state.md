@@ -7,7 +7,7 @@ As of 2026-12-06. Update this file when things change.
 - Wand of Submission x3 (reflects hard CC; arena relic)
 
 ## Currencies and tokens
-- Fusion tokens: 3 (Tier 1 swap costs 3; swapping also forfeits that fusion's token). Recommendation 2026-12-08: **Gnut**; fallback Mad Hatter + Greathoof Loriaca (team-plan.md).
+- Fusion tokens: 3 (Tier 1 swap costs 3; swapping also forfeits that fusion's token). Recommendation 2026-12-08 (revised): for Nightmare Hydra, **Packmaster Shy'ek now (2), save for Krokhad (3)**; Gnut if tokens are rare. Details in team-plan.md.
 
 ## Goals
 - Nightmare Hydra

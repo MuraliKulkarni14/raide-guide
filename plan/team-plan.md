@@ -184,17 +184,29 @@ From DanMind's Hydra video (3 weeks old):
 - **Gear presets:** save a Hydra preset and move your best gear onto the Nightmare six only for the run, then swap back (DanMind).
 - **Great Hall:** Bibi says Ignore DEF and Crit Damage first, plus a few levels of Speed. DanMind's NM video says Speed, RES and ACC before Crit Damage. **For Nightmare, ACC and RES come first.**
 
-### Fusion tokens (3) — recommendation: **Gnut**
-- **Gnut** is the one champion both token videos rank at the top for PvE:
-  - Cece Raid, "The BEST Champions To Use Fusion Tokens On" (2 months): "must-have for any account".
-  - Dissonance, "Ranking Every Fusion Token Champion by Value" (2 months): "Amazing Value".
-  - AyumiLove rates him **5★ for Hydra, Demon Lord, Chimera and Faction Wars**, all four of your priorities. He's Weaken + Decrease ATK + Enemy MAX HP damage, and he's a Dwarf, which helps that crypt.
-  - EPYRE Bibi's Brutal Hydra team runs him as its Max HP damage dealer.
-- **Why not a role pick:** running your roster through the team builder with each option added showed your roles are already covered. The token is best spent on raw damage, and Gnut is the damage pick.
-- **Alternative if Gnut isn't in your list:** **Mad Hatter** (2 tokens: Hydra 5★, Hex, Weaken, ally attack, ACC aura, Knights Revenant crypt) **+ Greathoof Loriaca** (1 token: Chimera Block Debuffs + Increase ACC).
-- **Titus Blackplume** and **Vault Keeper Wixwell** are top picks but work best as a pair, which takes 6 tokens. With 3, don't start the pair.
-- **Skip:** Mighty Ukko (you already own two), Armanz, Rotos.
-- **Check first:** the two videos show different token lists, so check which of these is in your in-game list before swapping.
+### Fusion tokens (3) — revised 2026-12-08 after the user asked about Krokhad and Packmaster Shy'ek
+**If Nightmare Hydra stays the #1 goal: Packmaster Shy'ek now (2 tokens), keep the 3rd token, and add Krokhad (3) once you have 3 tokens again. If you won't see 2 more tokens for a long time, Gnut (3) is still the safer all-round pick.**
+
+**Packmaster Shy'ek** (2 tokens, Orcs, Hydra 5★ / Chimera 4★ / FW 4★, AyumiLove):
+- AoE **Block Buffs** at 80%, raised by books. That makes him a second carrier next to Thisbe, which fixes the Nightmare key's weak spot.
+- A **Taunt + Reflect + Shield** self-tank. When a head attacks him, his passive **Hexes that head**, so attacks bend toward him and every attacker ends up Hexed.
+- **Allies deal +20% damage** to heads under his Hex. His A1 also places 60% Decrease DEF.
+- **You own a Fellhound (awakened 4, lvl 50), one of the beasts his kit names.** With a Fellhound on the team, his Block Buffs can't be resisted and his Taunt, Reflect and Shield can't be removed. Fellhound is a Rare with Hydra 1★, though, so that's a slot traded for consistency. Try it on Hard first.
+- The team builder puts him straight into the Nightmare key: **Thisbe, Siegfrund, Theimios, Geomancer, Shy'ek, Rector Drath**.
+
+**Krokhad the Throatripper** (3 tokens, Orcs, Hydra 5★, FW 5★, 30% ATK aura):
+- He ignores Mischief's redirect, Blight's Poison Cloud, Life Barrier, Reflect and Ally Protection.
+- **With Shy'ek on the team:**
+  - his Weaken and Leech can't be resisted;
+  - his single-target skill hits twice;
+  - his counterattacks deal double damage, and Shy'ek makes him counterattack every time Shy'ek is hit;
+  - **he auto-attacks a head the moment it swallows an ally, which frees them.** That's exactly the "second damage dealer frees the first" job both Hydra guides ask for.
+- **Without Shy'ek, most of that is switched off,** so don't buy him first.
+- Both are Orcs, which also helps your Orcs crypt (27/63 stars).
+
+**The trade-off, honestly:** Dissonance ("Ranking Every Fusion Token Champion by Value", 2 months) rates each of them only "Base Value" alone but "insane" as a pair, and the pair costs 5 tokens. Gnut is "Amazing Value" for one champion who is 5★ in all four of your priority modes. The pair is the better *Hydra* engine; Gnut is the better *account* pick. Both token videos show different lists, so check that Shy'ek and Krokhad are in your in-game list before swapping.
+
+Other options (unchanged): Mad Hatter (2) + Greathoof Loriaca (1). Titus needs Wixwell and two cooldown resetters you don't own.
 
 **No duplicates:** don't feed books, gear or masteries to second copies (Mighty Ukko #2, Pythion #2) for now.
 

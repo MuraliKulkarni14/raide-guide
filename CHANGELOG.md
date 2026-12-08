@@ -78,3 +78,4 @@
 - YouTube research via Gemini (DanMind, EPYRE Bibi ×2, Dissonance, Cece Raid): Hydra needs two damage dealers; Nightmare targets 420 ACC / 420 RES / 251 SPD; masteries Warmaster/Helmsmasher for dealers, Defense+Support for supports; fusion consensus Gnut.
 - roles.py: damage dealers are a required Hydra role (count 2); only team Veils count (Ezio's self-Veil no longer does); level penalty under 50 raised; Thisbe pinned in the Nightmare key (config `nightmare_core`).
 - Nightmare key: Theimios (lead), Thisbe, Siegfrund, Geomancer, Dorothy, Brogni. Books: 5 Mythical tomes → Siegfrund; Epic → Thisbe A2; Legendary → Theimios A1, A3, A2, then Ukko, Lysanthir.
+- Fusion revisited at the user's question: Packmaster Shy'ek (2) now + Krokhad (3) later as the Nightmare Hydra pair (user owns a Fellhound, one of Shy'ek's beasts); Gnut stays the all-round fallback.
