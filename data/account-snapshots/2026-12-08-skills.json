@@ -621,67 +621,50 @@
    ],
    "books_needed": 14,
    "frames": 2
+  },
+  "The Cowardly Lion": {
+   "short": "The Lion",
+   "skills": [
+    "4/4",
+    "6/6",
+    "3/3",
+    "1/1"
+   ],
+   "books_needed": 0,
+   "frames": null
+  },
+  "The Tin Woodman": {
+   "short": "Tin Man",
+   "skills": [
+    "4/4",
+    "5/5",
+    "4/4",
+    "1/1"
+   ],
+   "books_needed": 0,
+   "frames": null
+  },
+  "Pelagus the Wavewalker": {
+   "short": "Pelagus",
+   "skills": [
+    "1/4",
+    "1/5",
+    "1/4"
+   ],
+   "books_needed": 10,
+   "frames": null
+  },
+  "Siegfrund the Nephilim": {
+   "short": "detail screen",
+   "skills": [
+    "1/2",
+    "1/3",
+    "1/3"
+   ],
+   "books_needed": 5,
+   "frames": null,
+   "note": "read by eye from the champion detail screen at 5:28; Mythical tomes"
   }
  },
- "unmatched": [
-  {
-   "read": "The Lion",
-   "skills": [
-    [
-     4,
-     4
-    ],
-    [
-     6,
-     6
-    ],
-    [
-     3,
-     3
-    ],
-    [
-     1,
-     1
-    ]
-   ]
-  },
-  {
-   "read": "Tin Man",
-   "skills": [
-    [
-     4,
-     4
-    ],
-    [
-     5,
-     5
-    ],
-    [
-     4,
-     4
-    ],
-    [
-     1,
-     1
-    ]
-   ]
-  },
-  {
-   "read": "Pelagus",
-   "skills": [
-    [
-     1,
-     4
-    ],
-    [
-     1,
-     5
-    ],
-    [
-     1,
-     4
-    ]
-   ]
-  }
- ]
+ "unmatched": []
 }

@@ -14,6 +14,7 @@ This folder is a team-planning workspace for one Raid: Shadow Legends account. U
 | `data/kits.json`, `data/kits/` | AyumiLove guide data for every owned champion: ability tags, role, faction, per-mode star ratings, skill text |
 | `plan/role-teams.md` | Generated role-based teams (Hydra keys, Demon Lord, Chimera, FW per crypt) from `pipeline/roles.py` |
 | `data/souls.md`, `data/souls.json` | Altar of Souls collection (113/130 souls by rarity) and soul currencies, 2026-12-06 |
+| `data/account-snapshots/*-skills.md` | Skill-book levels per champion from Tavern recordings (`pipeline/skill_reader.py`) |
 | `plan/account-state.md` | Relics, fusion tokens, goals and progress that are not in the roster |
 
 Duplicate copies of a champion are separate roster rows. **Don't plan around second copies** (user, 2026-12-07: building duplicates wastes resources for now); `pipeline/config.json` `build_duplicates: false`.
@@ -45,6 +46,8 @@ Duplicate copies of a champion are separate roster rows. **Don't plan around sec
 - Only recommend champions that are in `data/roster.csv` unless the user asks about pulls or fusions.
 - **Consider synergy before recommending a team** (user, 2026-12-07). Roles first: a team must cover the mode's needs. Then prefer the champions that work together, judged from kit text: team-up attacks firing debuffing A1s, poison/HP Burn detonators, Veil-dependent debuffs, cooldown cutters, the Oz four and partner passives. Avoid stacked HP Burners. `pipeline/roles.py` scores this and lists the pairs; say the synergy in one line per team.
 - **Current focus** (user, 2026-12-07): clear **Nightmare Hydra with one key** first, then Faction Wars.
+- **Hydra keys need two real damage dealers** (EPYRE Bibi, Nov 2026), so one can free the other when devoured. `roles.py` has a sourced `DEALERS` list; add to it only with a source.
+- **Next steps the user wants answered** (2026-12-08): who to level to 60, who to book (and which skill), masteries and gear. Masteries progress is coming from the user.
 - **Pick by role, not by name** (user's instruction, 2026-12-07): work out what a mode demands (e.g. the Hydra heads' Hex / Veil / Provoke / Decrease ATK / Block Buffs needs), find out *why* each champion in a meta team is there, and replace missing ones with owned champions covering the same roles. Use `data/kits.json` and `pipeline/roles.py`.
 
 ## Answer style

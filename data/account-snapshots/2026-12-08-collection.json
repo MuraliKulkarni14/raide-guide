@@ -1,0 +1,206 @@
+{
+ "source": "1t32Pwcn117HVmH8jW43Dl3XbzyRwFRMl-screen-20261207-213043.mp4",
+ "method": "header OCR + star colours",
+ "legend": "red star = awakening, pink = ascension, gold = rank; copies sorted by level, first = main copy",
+ "champions": {
+  "The Cowardly Lion": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 5,
+    "ascension": 6,
+    "stars": "RRRRRP",
+    "frames": 18,
+    "t": 296.17
+   }
+  ],
+  "Dorothy Gale": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 5,
+    "ascension": 6,
+    "stars": "RRRRRP",
+    "frames": 7,
+    "t": 299.17
+   }
+  ],
+  "Ezio Auditore": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 5,
+    "ascension": 6,
+    "stars": "RRRRRP",
+    "frames": 2,
+    "t": 300.33
+   }
+  ],
+  "Khamir Scald-eye": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 3,
+    "ascension": 6,
+    "stars": "RRRPPP",
+    "frames": 9,
+    "t": 301.67
+   }
+  ],
+  "Folan Silverhart": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 3,
+    "ascension": 6,
+    "stars": "RRRPPP",
+    "frames": 7,
+    "t": 303.17
+   }
+  ],
+  "Tuhanarak": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 10,
+    "t": 304.33
+   }
+  ],
+  "Pythion": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 6,
+    "t": 306.0
+   }
+  ],
+  "The Tin Woodman": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 4,
+    "t": 307.5
+   }
+  ],
+  "Vestele Riverthorn": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 6,
+    "t": 308.17
+   }
+  ],
+  "Wallmaster Othorion": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 6,
+    "t": 309.17
+   }
+  ],
+  "Talenna Soulseer": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 6,
+    "t": 310.17
+   }
+  ],
+  "Legate Teox": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 8,
+    "t": 311.17
+   }
+  ],
+  "Vallaryn the Equalizer": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 5,
+    "ascension": 5,
+    "stars": "RRRRR",
+    "frames": 6,
+    "t": 312.5
+   }
+  ],
+  "Skeletor": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 5,
+    "ascension": 5,
+    "stars": "RRRRR",
+    "frames": 6,
+    "t": 313.5
+   }
+  ],
+  "Scyl of the Drakes": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 2,
+    "ascension": 5,
+    "stars": "RRPPP",
+    "frames": 5,
+    "t": 314.83
+   }
+  ],
+  "The Scarecrow": [
+   {
+    "level": 44,
+    "rank": 5,
+    "awakening": 3,
+    "ascension": 5,
+    "stars": "RRRPP",
+    "frames": 5,
+    "t": 315.67
+   }
+  ],
+  "Jintoro": [
+   {
+    "level": 9,
+    "rank": 5,
+    "awakening": 3,
+    "ascension": 3,
+    "stars": "RRRYY",
+    "frames": 14,
+    "t": 316.5
+   }
+  ],
+  "Siegfrund the Nephilim": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYYY",
+    "frames": 24,
+    "t": 330.0
+   }
+  ]
+ },
+ "unmatched": []
+}

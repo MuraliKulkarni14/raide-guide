@@ -76,6 +76,7 @@ SKIP = re.compile(r"\b(not|immune|ignor\w*|remov\w*|transfer\w*|steal\w*|cannot|
 # Hydra: HellHades head guides (hellhades.com/hydra-guide-the-head-of-<head>/).
 MODES = {
     "Hydra": {"rating": "Hydra", "size": 6, "needs": [
+        ("dealer", 9, "Two real damage dealers, so one can free the other when a head devours it (EPYRE Bibi, Nov 2026)"),
         ("block_buffs", 10, "Stops Suffering's Ally Protection/Reflect, Blight's Poison Cloud, Wrath's Increase ATK, Mischief's stolen buffs"),
         ("hex", 9, "Mischief redirects 75% of attacks unless Hexed"),
         ("decrease_def", 8, "Damage"),
@@ -152,7 +153,8 @@ MODES["Hydra (Nightmare)"] = {"rating": "Hydra", "size": 6, "needs": [
     for r, w, why in MODES["Hydra"]["needs"]]}
 # Head counters a Hydra key cannot go without (HellHades head guides): each uncovered one is worth +15 on top of its
 # weight, so neither stars nor synergy can push it out of a key.
-MUST = {"Hydra": {"block_buffs", "hex", "perfect_veil", "provoke", "decrease_atk"}}
+MUST = {"Hydra": {"block_buffs", "hex", "perfect_veil", "provoke", "decrease_atk", "dealer"}}
+COUNT = {"dealer": 2}  # roles a team needs more than one carrier of
 MUST["Hydra (Nightmare)"] = MUST["Hydra"]
 ABBR = {"def": "DEF", "atk": "ATK", "acc": "ACC", "spd": "SPD", "res": "RES", "hp": "HP", "tm": "TM"}
 
@@ -171,7 +173,11 @@ def roles_of(kit):
         for part in clause:
             if SKIP.search(part):
                 continue
-            out |= {r for r, eff in TEXT_ROLES.items() if f"[{eff}]" in part}
+            found = {r for r, eff in TEXT_ROLES.items() if f"[{eff}]" in part}
+            # a Veil on "this Champion" protects nobody else from Torment's Fear: only team Veils count
+            if "perfect_veil" in found and not re.search(r"all allies|an ally|each ally|target ally", part):
+                found.discard("perfect_veil")
+            out |= found
     return out
 
 
@@ -306,12 +312,31 @@ def team_synergies(team, champs, mode):
     return sorted(out, key=lambda x: -x[0])
 
 
+# Hydra damage dealers. Kit numbers can't tell a carry from a support (Tin Woodman's damage comes from buffs,
+# Whisper's from extra turns), so this is a sourced list plus every Enemy MAX HP hitter.
+DEALERS = {
+    "The Tin Woodman": "Max HP nuker, 'essential' (EPYRE Bibi, HYDRA TEAMS FOR DUMMIES, Nov 2026)",
+    "Whisper": "single-target nuker, extra turns under Decrease DEF + Weaken (same video)",
+    "Fenax": "top single-target Hydra damage dealer, build to 60 (EPYRE Bibi, Hydra NM team, Nov 2026)",
+    "The Cowardly Lion": "counterattack secondary DPS in the Hard preset (same video)",
+    "Inquisitor Shamael": "single-target damage + Fear counter in the Hard preset (same video)",
+    "Siegfrund the Nephilim": "ATK hitter, Cat's Gaze holder (HellHades relic list)",
+    "Ezio Auditore": "Assassin bonus damage + Decrease DEF + poisons (AyumiLove Hydra 5★)",
+    "Geomancer": "HP Burn + reflected damage, Hydra 5★ (AyumiLove)",
+}
+
+
+def is_dealer(name, roles):
+    return name in DEALERS or "enemy_max_hp" in roles
+
+
 def latest_levels():
-    """Main-copy level per champion from the newest collection read (pipeline/header_reader.py)."""
-    snaps = sorted((ROOT / "data" / "account-snapshots").glob("*-collection.json"))
-    if not snaps:
-        return {}
-    return {n: c[0]["level"] for n, c in json.loads(snaps[-1].read_text())["champions"].items() if c}
+    """Main-copy level per champion: each collection read (pipeline/header_reader.py) overrides older ones,
+    so a partial recording only updates the champions it shows."""
+    out = {}
+    for snap in sorted((ROOT / "data" / "account-snapshots").glob("*-collection.json")):
+        out.update({n: c[0]["level"] for n, c in json.loads(snap.read_text())["champions"].items() if c})
+    return out
 
 
 def load_owned():
@@ -328,6 +353,8 @@ def load_owned():
         if "error" in k or not k.get("abilities"):
             continue
         roles = roles_of(k)
+        if is_dealer(name, roles):
+            roles.add("dealer")
         tr, partners = traits(name, k, roles)
         champs[name] = {"roles": roles, "traits": tr, "partners": partners, "level": level.get(name), "ratings": k.get("ratings", {}), "copies": copies.get(name, 1),
                         "faction": k.get("faction", ""), "awakening": awake.get(name),
@@ -337,11 +364,12 @@ def load_owned():
 
 def score_pick(c, mode, covered, name=None, team=(), champs=None):
     need = dict((r, w) for r, w, _ in MODES[mode]["needs"])
-    # Two carriers of a role = insurance against a resist or a cooldown; a third is a wasted slot.
     carried = Counter(r for m in team for r in champs[m]["roles"]) if champs else Counter()
-    waste = sum(w * 0.5 for r, w in need.items() if r in c["roles"] and carried[r] >= 2)
-    gain = sum(w + (15 if r in MUST.get(mode, ()) else 0) for r, w in need.items() if r in c["roles"] and r not in covered)
-    overlap = sum(w * 0.25 for r, w in need.items() if r in c["roles"] and r in covered)
+    # Two carriers of a role = insurance against a resist or a cooldown; a third is a wasted slot.
+    waste = sum(w * 0.5 for r, w in need.items() if r in c["roles"] and carried[r] >= max(2, COUNT.get(r, 1)))
+    open_ = {r for r in need if r not in covered or carried[r] < COUNT.get(r, 1)}
+    gain = sum(w + (15 if r in MUST.get(mode, ()) else 0) for r, w in need.items() if r in c["roles"] and r in open_)
+    overlap = sum(w * 0.25 for r, w in need.items() if r in c["roles"] and r in covered and r not in open_)
     stars = c["ratings"].get(MODES[mode]["rating"], 0)
     # Awakened champions hit harder and survive more: 0.5 per awakening star (max 3 = one AyumiLove star), a
     # tie-breaker that never outweighs a missing boss role. Unknown awakening counts as 0.
@@ -399,10 +427,11 @@ def role_teams():
 
     def ready(n):  # Nightmare heads need ~410 ACC and real HP/DEF: an underlevelled champion can't carry a role there
         lv = champs[n].get("level")
-        return -5 if lv is None else 0 if lv >= 60 else -3 if lv >= 50 else -10
+        return -5 if lv is None else 0 if lv >= 60 else -3 if lv >= 50 else -25  # a level-9 champion is dead weight in Nightmare
 
-    ideal, _ = build("Hydra (Nightmare)", champs, list(pool))
-    nm, _ = build("Hydra (Nightmare)", champs, list(pool), bias=ready)
+    core = CONFIG.get("nightmare_core")  # champion pinned into the Nightmare key on video evidence (config.json)
+    ideal, _ = build("Hydra (Nightmare)", champs, list(pool), lead=core)
+    nm, _ = build("Hydra (Nightmare)", champs, list(pool), lead=core, bias=ready)
     for n in nm:
         pool[n] -= 1
     keys, cov = [[], []], [set(), set()]

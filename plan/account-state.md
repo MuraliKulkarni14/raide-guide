@@ -7,7 +7,7 @@ As of 2026-12-06. Update this file when things change.
 - Wand of Submission x3 (reflects hard CC; arena relic)
 
 ## Currencies and tokens
-- Fusion tokens: 3 (Tier 1 swap costs 3; swapping also forfeits that fusion's token)
+- Fusion tokens: 3 (Tier 1 swap costs 3; swapping also forfeits that fusion's token). Recommendation 2026-12-08: **Gnut**; fallback Mad Hatter + Greathoof Loriaca (team-plan.md).
 
 ## Goals
 - Nightmare Hydra
@@ -17,6 +17,14 @@ As of 2026-12-06. Update this file when things change.
 - Hard mode dungeons; finish Normal Faction Wars (then Hard)
 
 ## Progress notes
+- **2026-12-07 recording (synced 2026-12-08):**
+  - Demon Lord: **Ultra-Nightmare Quick Battle**, 37.76M (Khamir, Teox, Ezio, Coldheart, Tuhanarak) and 39.65M (Lion in for Coldheart), 2/2 keys used.
+  - Hydra: Rotation #6, clan position 3/5, 3/3 keys left; the current Hydra team is led by Khamir, with The Cowardly Lion, Tuhanarak and The Scarecrow plus two others.
+  - Chimera: Rotation #3, clan position 2/5.
+  - Siegfrund is level 60, 6★.
+  - Tomes: Mythical 5, Epic 1, Legendary 0, Rare 0.
+  - New pull: **Pelagus the Wavewalker** (Legendary, Argonites).
+  - Skill levels for 63 champions are in `data/account-snapshots/2026-12-08-skills.md`.
 - Faction Wars Normal: 715/730 stars on part 14/21 of the reward chain. Crypts at 63/63: Lizardmen, High Elves, Ogryn Tribes, Sylvan Watchers.
 - Can clear Doom Tower; Cursed City is harder because faction teams are weak.
 - Currently booking: The Scarecrow, Criodan the Blue. Most top-tier champions have their major skills booked.

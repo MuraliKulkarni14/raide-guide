@@ -6,52 +6,54 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 
 ## Hydra (3 keys, 18 different champions)
 
-### Key 1, Nightmare (ready now: champions at level 60 preferred, under 50 avoided): Stonebound Thisbe, Theimios the Everdrinker, Underpriest Brogni, Ezio Auditore, Mighty Ukko, Dorothy Gale
+### Key 1, Nightmare (ready now: champions at level 60 preferred, under 50 avoided): Stonebound Thisbe, Siegfrund the Nephilim, Theimios the Everdrinker, Geomancer, Dorothy Gale, Underpriest Brogni
 - **Stonebound Thisbe** (Hydra 3★, awakened 1, lvl 50): Block Buffs, Hex, Decrease ATK, Aura ACC
+- **Siegfrund the Nephilim** (Hydra 4★, awakened 0, lvl 60): Dealer, Cleanse, Revive, Block Damage, Ally Attack, Block Debuffs
 - **Theimios the Everdrinker** (Hydra 3★, awakened 0, lvl 50): Perfect Veil, Provoke, Shield, Poison, Aura ACC
-- **Underpriest Brogni** (Hydra 5★, awakened 0, lvl 60): Cleanse, HP Burn, Shield, Increase ATK, Block Debuffs
-- **Ezio Auditore** (Hydra 5★, awakened 5, lvl 60): Decrease DEF, Perfect Veil, Poison
-- **Mighty Ukko** (Hydra 5★, awakened 0, lvl 50): Block Buffs, Decrease ATK, Revive, Block Damage, Decrease ACC
-- **Dorothy Gale** (Hydra 4★, awakened 5, lvl 60): Decrease DEF, Weaken, Decrease ACC
-- *Synergies:* Theimios the Everdrinker extends Stonebound Thisbe, Underpriest Brogni, Ezio Auditore, Mighty Ukko, Dorothy Gale's debuffs (+1.5 each); Ezio Auditore's Poison Sensitivity makes Theimios the Everdrinker's Poison hit harder (+4); Ezio Auditore's Poisons raise Theimios the Everdrinker's Evade and get extended by him (+3); Theimios the Everdrinker gives Ezio Auditore's Poison extra ticks (+2)
-
-#### Nightmare key once everyone is levelled: Stonebound Thisbe, Theimios the Everdrinker, Siegfrund the Nephilim, Searsha the Charred, Dorothy Gale, Underpriest Brogni
-- **Stonebound Thisbe** (Hydra 3★, awakened 1, lvl 50): Block Buffs, Hex, Decrease ATK, Aura ACC
-- **Theimios the Everdrinker** (Hydra 3★, awakened 0, lvl 50): Perfect Veil, Provoke, Shield, Poison, Aura ACC
-- **Siegfrund the Nephilim** (Hydra 4★, awakened 0, lvl 8): Cleanse, Revive, Block Damage, Ally Attack, Block Debuffs
-- **Searsha the Charred** (Hydra 5★, awakened 0, lvl 9): Block Buffs, Hex, Decrease DEF, HP Burn
+- **Geomancer** (Hydra 5★, awakened 1, lvl 60): Dealer, Weaken, HP Burn, Decrease ACC
 - **Dorothy Gale** (Hydra 4★, awakened 5, lvl 60): Decrease DEF, Weaken, Decrease ACC
 - **Underpriest Brogni** (Hydra 5★, awakened 0, lvl 60): Cleanse, HP Burn, Shield, Increase ATK, Block Debuffs
-- *Synergies:* Siegfrund the Nephilim's team-up attack makes Stonebound Thisbe, Searsha the Charred, Dorothy Gale, Underpriest Brogni use a debuffing A1 (+3 each); Siegfrund the Nephilim extends Stonebound Thisbe, Theimios the Everdrinker, Searsha the Charred, Dorothy Gale, Underpriest Brogni's debuffs (+1.5 each); Theimios the Everdrinker extends Stonebound Thisbe, Searsha the Charred, Dorothy Gale, Underpriest Brogni's debuffs (+1.5 each); Searsha the Charred extends Stonebound Thisbe, Theimios the Everdrinker, Dorothy Gale, Underpriest Brogni's debuffs (+1.5 each); Searsha the Charred + Underpriest Brogni: only one HP Burn per enemy, so the second burner is wasted (-2)
+- *Synergies:* Siegfrund the Nephilim's team-up attack makes Stonebound Thisbe, Geomancer, Dorothy Gale, Underpriest Brogni use a debuffing A1 (+3 each); Siegfrund the Nephilim extends Stonebound Thisbe, Theimios the Everdrinker, Geomancer, Dorothy Gale, Underpriest Brogni's debuffs (+1.5 each); Theimios the Everdrinker extends Stonebound Thisbe, Geomancer, Dorothy Gale, Underpriest Brogni's debuffs (+1.5 each); Geomancer + Underpriest Brogni: only one HP Burn per enemy, so the second burner is wasted (-2)
 
-### Key 2, Hard: Searsha the Charred, Rector Drath, Brewguard Jeroboam, Siegfrund the Nephilim, Geomancer, Wallmaster Othorion
+#### Nightmare key once everyone is levelled: Stonebound Thisbe, Siegfrund the Nephilim, Theimios the Everdrinker, Geomancer, Searsha the Charred, Rector Drath
+- **Stonebound Thisbe** (Hydra 3★, awakened 1, lvl 50): Block Buffs, Hex, Decrease ATK, Aura ACC
+- **Siegfrund the Nephilim** (Hydra 4★, awakened 0, lvl 60): Dealer, Cleanse, Revive, Block Damage, Ally Attack, Block Debuffs
+- **Theimios the Everdrinker** (Hydra 3★, awakened 0, lvl 50): Perfect Veil, Provoke, Shield, Poison, Aura ACC
+- **Geomancer** (Hydra 5★, awakened 1, lvl 60): Dealer, Weaken, HP Burn, Decrease ACC
 - **Searsha the Charred** (Hydra 5★, awakened 0, lvl 9): Block Buffs, Hex, Decrease DEF, HP Burn
 - **Rector Drath** (Hydra 5★, awakened 1, lvl 60): Perfect Veil, Decrease ATK, Revive
-- **Brewguard Jeroboam** (Hydra 5★, awakened 0, lvl 50): Cleanse, Provoke, Shield
-- **Siegfrund the Nephilim** (Hydra 4★, awakened 0, lvl 8): Cleanse, Revive, Block Damage, Ally Attack, Block Debuffs
-- **Geomancer** (Hydra 5★, awakened 1, lvl 60): Weaken, HP Burn, Decrease ACC
-- **Wallmaster Othorion** (Hydra 5★, awakened 1, lvl 60): Block Buffs, Decrease ATK, Ally Attack, Enemy Max HP
-- *Synergies:* Siegfrund the Nephilim's team-up attack makes Searsha the Charred, Rector Drath, Geomancer use a debuffing A1 (+3 each); Wallmaster Othorion's team-up attack makes Searsha the Charred, Rector Drath, Geomancer use a debuffing A1 (+3 each); Brewguard Jeroboam cuts cooldowns, so Searsha the Charred, Rector Drath, Siegfrund the Nephilim, Wallmaster Othorion's key skill comes back sooner (+2 each); Brewguard Jeroboam extends Searsha the Charred, Rector Drath, Geomancer, Wallmaster Othorion's debuffs (+1.5 each); Siegfrund the Nephilim extends Searsha the Charred, Rector Drath, Geomancer, Wallmaster Othorion's debuffs (+1.5 each); Searsha the Charred extends Rector Drath, Geomancer, Wallmaster Othorion's debuffs (+1.5 each); Brewguard Jeroboam extends Rector Drath, Siegfrund the Nephilim's buffs (+1.5 each); Searsha the Charred + Geomancer: only one HP Burn per enemy, so the second burner is wasted (-2)
+- *Synergies:* Siegfrund the Nephilim's team-up attack makes Stonebound Thisbe, Geomancer, Searsha the Charred, Rector Drath use a debuffing A1 (+3 each); Siegfrund the Nephilim extends Stonebound Thisbe, Theimios the Everdrinker, Geomancer, Searsha the Charred, Rector Drath's debuffs (+1.5 each); Theimios the Everdrinker extends Stonebound Thisbe, Geomancer, Searsha the Charred, Rector Drath's debuffs (+1.5 each); Searsha the Charred extends Stonebound Thisbe, Theimios the Everdrinker, Geomancer, Rector Drath's debuffs (+1.5 each); Geomancer + Searsha the Charred: only one HP Burn per enemy, so the second burner is wasted (-2)
 
-### Key 3, Hard: Tuhanarak, Primus Atalact, Lysanthir Beastbane, Fahrakin the Fat, The Scarecrow, Gaellut, Son of the Pact
-- **Tuhanarak** (Hydra 5★, awakened 1, lvl 60): Block Buffs, Cleanse, Decrease ATK, Aura ACC
-- **Primus Atalact** (Hydra 3★, awakened 0, lvl 1): Perfect Veil, Provoke, Ally Attack
+### Key 2, Hard: Wallmaster Othorion, Ezio Auditore, Brewguard Jeroboam, Lysanthir Beastbane, Quargan the Crowned, Mighty Ukko
+- **Wallmaster Othorion** (Hydra 5★, awakened 1, lvl 60): Dealer, Block Buffs, Decrease ATK, Ally Attack, Enemy Max HP
+- **Ezio Auditore** (Hydra 5★, awakened 5, lvl 60): Dealer, Decrease DEF, Poison
+- **Brewguard Jeroboam** (Hydra 5★, awakened 0, lvl 50): Cleanse, Provoke, Shield
 - **Lysanthir Beastbane** (Hydra 5★, awakened 0, lvl 50): Hex, Weaken
-- **Fahrakin the Fat** (Hydra 3★, awakened 4, lvl 9): Decrease DEF, HP Burn, Increase ATK, Ally Attack, Poison
+- **Quargan the Crowned** (Hydra 3★, awakened 0, lvl 14): Perfect Veil, Shield, Increase ATK, Block Debuffs
+- **Mighty Ukko** (Hydra 5★, awakened 0, lvl 50): Block Buffs, Decrease ATK, Revive, Block Damage, Decrease ACC
+- *Synergies:* Brewguard Jeroboam cuts cooldowns, so Wallmaster Othorion, Ezio Auditore, Lysanthir Beastbane, Quargan the Crowned, Mighty Ukko's key skill comes back sooner (+2 each); Wallmaster Othorion's team-up attack makes Ezio Auditore, Lysanthir Beastbane, Mighty Ukko use a debuffing A1 (+3 each); Brewguard Jeroboam extends Wallmaster Othorion, Ezio Auditore, Lysanthir Beastbane, Mighty Ukko's debuffs (+1.5 each); Brewguard Jeroboam extends Quargan the Crowned, Mighty Ukko's buffs (+1.5 each); Quargan the Crowned extends Brewguard Jeroboam, Mighty Ukko's buffs (+1.5 each)
+- *Not covered:* HP Burn (Goes through Blight's Poison Cloud; Blight's decap damages burned heads)
+
+### Key 3, Hard: Searsha the Charred, Rector Drath, The Tin Woodman, Toragi the Frog, Whisper, The Scarecrow
+- **Searsha the Charred** (Hydra 5★, awakened 0, lvl 9): Block Buffs, Hex, Decrease DEF, HP Burn
+- **Rector Drath** (Hydra 5★, awakened 1, lvl 60): Perfect Veil, Decrease ATK, Revive
+- **The Tin Woodman** (Hydra 4★, awakened 1, lvl 60): Dealer, Increase ATK, Ally Attack
+- **Toragi the Frog** (Hydra 3★, awakened 2, lvl 60): Provoke, Decrease ATK, Shield, Poison
+- **Whisper** (Hydra 3★, awakened 3, lvl 50): Dealer, Decrease DEF, Weaken
 - **The Scarecrow** (Hydra 4★, awakened 3, lvl 44): Revive, Block Damage, Decrease ACC, Aura ACC
-- **Gaellut, Son of the Pact** (Hydra 5★, awakened 0, lvl 1): Block Buffs, Decrease DEF, Cleanse, Shield
-- *Synergies:* Primus Atalact's team-up attack makes Tuhanarak, Lysanthir Beastbane, Fahrakin the Fat, The Scarecrow, Gaellut, Son of the Pact use a debuffing A1 (+3 each); Fahrakin the Fat's team-up attack makes Tuhanarak, Lysanthir Beastbane, The Scarecrow, Gaellut, Son of the Pact use a debuffing A1 (+3 each); The Scarecrow cuts cooldowns, so Tuhanarak, Primus Atalact, Lysanthir Beastbane, Fahrakin the Fat, Gaellut, Son of the Pact's key skill comes back sooner (+2 each)
+- *Synergies:* The Tin Woodman's team-up attack makes Searsha the Charred, Rector Drath, Toragi the Frog, Whisper, The Scarecrow use a debuffing A1 (+3 each); The Scarecrow cuts cooldowns, so Searsha the Charred, Rector Drath, Toragi the Frog, Whisper's key skill comes back sooner (+2 each); Searsha the Charred extends Rector Drath, Toragi the Frog, Whisper's debuffs (+1.5 each); The Tin Woodman + The Scarecrow: Oz allies (Oz Unity; Tin Woodman takes 30% of their damage) (+2)
+- *Not covered:* Cleanse (Provoke from Suffering/Wrath, poisons from Blight, Fear from Torment)
 
 ## Demon Lord (killable, Quick Battle): Fahrakin the Fat, Tuhanarak, Siegfrund the Nephilim, Anax, Giscard the Sigiled
 - **Fahrakin the Fat** (Demon Lord 5★, awakened 4, lvl 9): Decrease DEF, Poison, HP Burn, Increase ATK, Ally Attack
 - **Tuhanarak** (Demon Lord 5★, awakened 1, lvl 60): Decrease ATK, Cleanse, Increase DEF, Heal
-- **Siegfrund the Nephilim** (Demon Lord 4★, awakened 0, lvl 8): Ally Attack, Block Debuffs, Cleanse, Heal, Revive, Aura ATK
+- **Siegfrund the Nephilim** (Demon Lord 4★, awakened 0, lvl 60): Ally Attack, Block Debuffs, Cleanse, Heal, Revive, Aura ATK
 - **Anax** (Demon Lord 5★, awakened 1, lvl 50): Decrease DEF, Weaken, Poison
 - **Giscard the Sigiled** (Demon Lord 5★, awakened 0, lvl 23): Decrease ATK, Increase ATK, Increase DEF, Shield
 - *Synergies:* Siegfrund the Nephilim's team-up attack makes Fahrakin the Fat, Tuhanarak, Anax, Giscard the Sigiled use a debuffing A1 (+3 each); Fahrakin the Fat's team-up attack makes Tuhanarak, Anax, Giscard the Sigiled use a debuffing A1 (+3 each); Siegfrund the Nephilim extends Fahrakin the Fat, Tuhanarak, Anax, Giscard the Sigiled's debuffs (+1.5 each)
 
 ## Chimera: Siegfrund the Nephilim, Brewguard Jeroboam, Ruella, Ursala the Mourner, Dorothy Gale
-- **Siegfrund the Nephilim** (Chimera 4★, awakened 0, lvl 8): Block Debuffs, Revive, Cleanse, Block Damage, Heal, Ally Attack
+- **Siegfrund the Nephilim** (Chimera 4★, awakened 0, lvl 60): Block Debuffs, Revive, Cleanse, Block Damage, Heal, Ally Attack
 - **Brewguard Jeroboam** (Chimera 3★, awakened 0, lvl 50): Shield, Cleanse, Cooldown Reset, Heal, Buff Extend, TM Boost
 - **Ruella** (Chimera 4★, awakened 1, lvl 40): Decrease DEF, Weaken, Increase ATK, TM Boost
 - **Ursala the Mourner** (Chimera 4★, awakened 1, lvl 50): Revive, Increase ATK, Increase DEF
@@ -120,12 +122,12 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 - *Synergies:* Kreela Witch-Arm's team-up attack makes Gaellut, Son of the Pact, Old Hermit Jorrg, Trumborr use a debuffing A1 (+3 each); Trumborr hits harder for each debuff Gaellut, Son of the Pact, Old Hermit Jorrg places (+1 each)
 
 ### Sacred Order (18 owned): Siegfrund the Nephilim, Mordecai, Ezio Auditore, Hope, Anchorite
-- **Siegfrund the Nephilim** (Faction Wars 5★, awakened 0, lvl 8): Heal, Revive, Cleanse, Block Debuffs
+- **Siegfrund the Nephilim** (Faction Wars 5★, awakened 0, lvl 60): Heal, Revive, Cleanse, Block Debuffs
 - **Mordecai** (Faction Wars 5★, awakened 1, lvl 48): TM Reduce, TM Boost, Increase ATK
 - **Ezio Auditore** (Faction Wars 5★, awakened 5, lvl 60): Decrease DEF, Buff Strip
 - **Hope** (Faction Wars 5★, awakened 0): Buff Strip, Shield
 - **Anchorite** (Faction Wars 5★, awakened 0, lvl 14): Heal, Cleanse, Increase ATK
-- *Synergies:* Siegfrund the Nephilim's team-up attack makes Mordecai, Ezio Auditore, Hope use a debuffing A1 (+3 each); Hope extends Siegfrund the Nephilim, Mordecai, Ezio Auditore, Anchorite's buffs (+1.5 each); Anchorite extends Siegfrund the Nephilim, Mordecai, Ezio Auditore, Hope's buffs (+1.5 each); Siegfrund the Nephilim extends Mordecai, Ezio Auditore, Hope's debuffs (+1.5 each)
+- *Synergies:* Siegfrund the Nephilim's team-up attack makes Mordecai, Ezio Auditore, Hope use a debuffing A1 (+3 each); Siegfrund the Nephilim extends Mordecai, Ezio Auditore, Hope's debuffs (+1.5 each); Hope extends Siegfrund the Nephilim, Mordecai, Anchorite's buffs (+1.5 each); Anchorite extends Siegfrund the Nephilim, Mordecai, Hope's buffs (+1.5 each)
 - *Not covered:* Crowd Control (Waves and bosses)
 
 ### Shadowkin (14 owned): Lady Kimi, Jintoro, Toragi the Frog, Hotatsu, Tomoe
@@ -179,7 +181,7 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 | Djamarsa | 4 | 2 | 3 | 5 | Revive |
 | Doompriest | 4 | 5 | 3 | 5 | Cleanse |
 | Dorothy Gale | 4 | 4 | 4 | 5 | Decrease DEF, Weaken |
-| Ezio Auditore | 5 | 4 | 4 | 5 | Perfect Veil, Decrease DEF, Poison |
+| Ezio Auditore | 5 | 4 | 4 | 5 | Decrease DEF, Poison |
 | Fahrakin the Fat | 3 | 5 | 4 | 5 | Decrease DEF, HP Burn, Poison, Ally Attack |
 | Fayne | 2 | 5 | 4 | 4 | Decrease DEF, Weaken, Decrease ATK, Poison |
 | Fenshi | 2 | 4 | 3 | 5 | Poison |
@@ -219,7 +221,7 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 | Mordecai | 4 | 4 | 2 | 5 | HP Burn |
 | Neldor Rimeblade | 3 | 1 | 3 | 5 | Decrease ATK |
 | Nethril | 3 | 5 | 2 | 5 | Poison |
-| Old Hermit Jorrg | 3 | 4 | 3 | 5 | Perfect Veil, HP Burn |
+| Old Hermit Jorrg | 3 | 4 | 3 | 5 | HP Burn |
 | Peydma | 3 | 5 | 2 | 5 | Decrease ATK |
 | Psylar | 4 | 1 | 2 | 5 |  |
 | Pythion | 5 | 4 | 4 | 5 | Cleanse, Revive, Block Debuffs |
@@ -270,7 +272,7 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 | Burangiri | 2 | 2 | 2 | 4 | Provoke, Shield |
 | Captain Temila | 2 | 3 | 2 | 4 |  |
 | Carlinia | 4 | 3 | 2 | 4 | Decrease ATK, HP Burn |
-| Ceez | 2 | 3 | 1 | 4 | Perfect Veil |
+| Ceez | 2 | 3 | 1 | 4 |  |
 | Chonoru | 2 | 2 | 2 | 4 | Block Buffs, Weaken |
 | Crimson Helm | 2 | 4 | 1 | 4 | Provoke, Decrease ATK, Revive |
 | Criodan the Blue | 1 | 3 | 3 | 4 |  |
@@ -301,7 +303,7 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 | Pain Keeper | 3 | 4 | 2 | 4 | Cooldown Reset |
 | Pann the Bowhorn | 2 | 2 | 2 | 4 | Weaken |
 | Pitiless One | 1 | 1 | 2 | 4 |  |
-| Primus Atalact | 3 | 4 | 3 | 4 | Provoke, Perfect Veil, Ally Attack |
+| Primus Atalact | 3 | 4 | 3 | 4 | Provoke, Ally Attack |
 | Rowan | 1 | 4 | 2 | 3 | Poison |
 | Sachi | 3 | 4 | 3 | 4 |  |
 | Scabrius | 2 | 4 | 3 | 4 | Weaken, Poison |

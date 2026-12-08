@@ -19,13 +19,13 @@ AyumiLove star rating for that mode.
 - ✘ Harima is there for **Decrease ATK, Provoke** → **Dhukk the Pierced** covers Decrease ATK, Provoke (alts: Skeuramis, Vogoth)
 - ✘ Ash'nar is there for **Decrease DEF, HP Burn, Increase ATK, Provoke, Weaken** → **Fahrakin the Fat** covers Decrease DEF, HP Burn, Increase ATK; loses Provoke, Weaken (alts: Searsha the Charred, Underpriest Brogni)
 - ✔ **Stonebound Thisbe**: Block Buffs / Hex / Turn Meter Fill / Heal
-- ✘ Mavara the Web Diviner is there for **Perfect Veil, Revive** → **Rector Drath** covers Perfect Veil, Revive (alts: Ezio Auditore, Mighty Ukko)
+- ✘ Mavara the Web Diviner is there for **Perfect Veil, Revive** → **Rector Drath** covers Perfect Veil, Revive (alts: Mighty Ukko, Pythion)
 
 ## hydra nightmare — [WE 4X'd HIS CLAN BOSS DAMAGE! Hydra Takeover Tips - (Also Cooking With Cob)](https://www.youtube.com/watch?v=eAPMlvz2D0k) · EPYRE Cob - RAID Shadow Legends
 
 - ✘ Authoratrix Lamasu is there for **Block Buffs, Cleanse, Decrease ATK** → **Tuhanarak** covers Block Buffs, Cleanse, Decrease ATK (alts: Gaellut, Son of the Pact, Mighty Ukko)
 - ✘ Bayek is there for **Aura ACC, Decrease ACC, Perfect Veil, Provoke** → **Theimios the Everdrinker** covers Aura ACC, Perfect Veil, Provoke; loses Decrease ACC (alts: The Scarecrow, Dhukk the Pierced)
-- ✘ Mavara the Web Diviner is there for **Perfect Veil, Revive** → **Rector Drath** covers Perfect Veil, Revive (alts: Ezio Auditore, Mighty Ukko)
+- ✘ Mavara the Web Diviner is there for **Perfect Veil, Revive** → **Rector Drath** covers Perfect Veil, Revive (alts: Mighty Ukko, Pythion)
 - ✔ **The Cowardly Lion**: Damage, Increase DEF, Fervor, Counterattack, Reflect Damage
 - ✔ **The Tin Woodman**: Main Damage Dealer / Nuker
 - ✘ Uugo is there for **Block Buffs, Block Damage, Cleanse, Decrease DEF, Revive** → **Gaellut, Son of the Pact** covers Block Buffs, Cleanse, Decrease DEF; loses Block Damage, Revive (alts: Mighty Ukko, Siegfrund the Nephilim)
@@ -50,10 +50,10 @@ AyumiLove star rating for that mode.
 
 - ✔ **Stonebound Thisbe**: Block Buffs / Hex / Turn Meter Fill
 - ✘ Graazur is there for **Ally Attack, Enemy Max HP, Provoke, Shield** → **Brewguard Jeroboam** covers Provoke, Shield; loses Ally Attack, Enemy Max HP (alts: Wallmaster Othorion, Matriarch Zarguna)
-- ✘ Mavara the Web Diviner is there for **Perfect Veil, Revive** → **Rector Drath** covers Perfect Veil, Revive (alts: Ezio Auditore, Mighty Ukko)
+- ✘ Mavara the Web Diviner is there for **Perfect Veil, Revive** → **Rector Drath** covers Perfect Veil, Revive (alts: Mighty Ukko, Pythion)
 - ✘ Lydia the Deathsiren is there for **Block Buffs, Decrease DEF, Revive, Weaken** → **Gaellut, Son of the Pact** covers Block Buffs, Decrease DEF; loses Revive, Weaken (alts: Mighty Ukko, Searsha the Charred)
 - ✘ Lady Mikage is there for **Ally Attack, Aura ACC, Cleanse, Increase ATK, Shield, Weaken** → **Underpriest Brogni** covers Cleanse, Increase ATK, Shield; loses Ally Attack, Aura ACC, Weaken (alts: Kreela Witch-Arm, Rhazin Scarhide)
-- ✘ Ninja is there for **Decrease DEF, HP Burn, Perfect Veil** → **Ezio Auditore** covers Decrease DEF, Perfect Veil; loses HP Burn (alts: Searsha the Charred, Keberon the Underflame)
+- ✘ Ninja is there for **Decrease DEF, HP Burn** → **Searsha the Charred** covers Decrease DEF, HP Burn (alts: Keberon the Underflame, Magnarr)
 
 ## chimera Ultra-Nightmare — [TAKEN TOO FAR? CHIMERA TRICK FOR MAX RELICS | RAID SHADOW LEGENDS](https://www.youtube.com/watch?v=wNc5YmHc5iI) · Cold Brew Gaming
 
@@ -67,7 +67,7 @@ AyumiLove star rating for that mode.
 
 - ✘ Authoratrix Lamasu is there for **Block Buffs, Cleanse, Decrease ATK** → **Tuhanarak** covers Block Buffs, Cleanse, Decrease ATK (alts: Gaellut, Son of the Pact, Mighty Ukko)
 - ✘ Bayek is there for **Aura ACC, Decrease ACC, Perfect Veil, Provoke** → **Theimios the Everdrinker** covers Aura ACC, Perfect Veil, Provoke; loses Decrease ACC (alts: The Scarecrow, Dhukk the Pierced)
-- ✘ Mavara the Web Diviner is there for **Perfect Veil, Revive** → **Rector Drath** covers Perfect Veil, Revive (alts: Ezio Auditore, Mighty Ukko)
+- ✘ Mavara the Web Diviner is there for **Perfect Veil, Revive** → **Rector Drath** covers Perfect Veil, Revive (alts: Mighty Ukko, Pythion)
 - ✘ Pelops is there for **Decrease ATK, HP Burn, Increase ATK, Shield** → **Underpriest Brogni** covers HP Burn, Increase ATK, Shield; loses Decrease ATK (alts: Giscard the Sigiled, Mordecai)
 - ✘ Glorious Pallas is there for **Ally Attack, Block Debuffs, Cleanse, Revive, Shield** → **Siegfrund the Nephilim** covers Ally Attack, Block Debuffs, Cleanse, Revive; loses Shield (alts: Pythion, Brewguard Jeroboam)
 - ✘ Mikey is there for **Aura ACC, Decrease ATK, Decrease DEF, Shield** → **Venomage** covers Aura ACC, Decrease ATK, Decrease DEF; loses Shield (alts: Madame Serris, Baroth the Bloodsoaked)

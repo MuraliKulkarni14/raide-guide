@@ -69,3 +69,12 @@
 - User: Theimios wants poisons on the heads; Ukko, Othorion and Thisbe carry the same debuffs.
 - roles.py: a third carrier of the same role now costs points, so Othorion leaves the Nightmare key and Dorothy joins (fills Weaken). Poison rules split: Sensitivity +4, poisons feeding Theimios' Evade +3, activation (extra ticks) +2. The Veil rule ignores self-veiled champions; Ezio veils himself, so the claimed Theimios→Ezio Veil synergy was wrong and is removed.
 - Nightmare key: Theimios (lead), Thisbe, Ukko, Ezio, Dorothy, Brogni. Toragi is the Ezio swap if activation is seen to strip stacks in game. Key 2 now has Geomancer and Othorion.
+
+## 2026-12-08 (second recording: skills, Pelagus, Hydra research, fusion)
+- New `pipeline/skill_reader.py`: skill-book levels from the Tavern "Upgrade Skills" screen (OCR, 2-frame agreement). 63 champions read; Siegfrund's from his detail screen.
+- Pelagus the Wavewalker added (Legendary, Argonites; AoE Weaken, Block Passive Skills).
+- Siegfrund is level 60 (the old "8" predated his levelling); levels now merge across all collection reads.
+- Demon Lord: user runs Ultra-Nightmare Quick Battle (37.76M / 39.65M).
+- YouTube research via Gemini (DanMind, EPYRE Bibi ×2, Dissonance, Cece Raid): Hydra needs two damage dealers; Nightmare targets 420 ACC / 420 RES / 251 SPD; masteries Warmaster/Helmsmasher for dealers, Defense+Support for supports; fusion consensus Gnut.
+- roles.py: damage dealers are a required Hydra role (count 2); only team Veils count (Ezio's self-Veil no longer does); level penalty under 50 raised; Thisbe pinned in the Nightmare key (config `nightmare_core`).
+- Nightmare key: Theimios (lead), Thisbe, Siegfrund, Geomancer, Dorothy, Brogni. Books: 5 Mythical tomes → Siegfrund; Epic → Thisbe A2; Legendary → Theimios A1, A3, A2, then Ukko, Lysanthir.

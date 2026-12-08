@@ -14,10 +14,10 @@ is `pipeline/roles.py`, and its full output with every alternative is in `plan/r
 - **Cat's Gaze → Siegfrund the Nephilim.**
   - What HellHades' relic tier list (updated Jan 2026) says: "Best use: any non-HP-based direct damage dealer. Watch out for champions with built-in Ignore Defence, since going above 100% gives no benefit." It lists **Siegfrund** under "Good on".
   - Siegfrund hits on ATK (multipliers 2–6 ATK). His built-in Ignore DEF is 50% on one skill only, so the relic still adds value.
-  - He is in more priority teams than anyone else who could hold it: Hydra (Key 2 now; Nightmare once levelled), Chimera A, the Sacred Order crypt, and leading Arena B.
+  - He is in more priority teams than anyone else who could hold it: the Nightmare Hydra key, Chimera A, the Sacred Order crypt, and leading Arena B.
   - Runner-up: **Fahrakin the Fat** (4.3/7.3 ATK, no built-in Ignore DEF, so every stack counts). Pick him if Demon Lord damage matters more to you than everything else.
   - Weaker fits: Ezio (built-in 35%, plus a bonus hit that already ignores 100%) and Legate Teox (built-in up to 50%).
-  - **Until Siegfrund is levelled:** he's level 8 in the 2026-12-06 recording, so leave Cat's Gaze on its current holder or put it on Ezio (level 60, awakened 5). Move it once Siegfrund is built.
+  - **Move it now.** The 2026-12-07 recording shows Siegfrund at **level 60**, 6★ (the earlier "level 8" was from before you levelled him).
 - **Wand of Submission ×3:** Tuhanarak, Dorothy Gale, Visix the Unbowed (arena). Unchanged.
 
 ---
@@ -33,29 +33,33 @@ What the heads demand (HellHades head guides):
 
 Since 2026-12-07 these five head counters are **mandatory** in every key, and synergy is scored too (see "How synergy is scored" below).
 
-### Key 1 — Nightmare
-**Theimios the Everdrinker (lead), Stonebound Thisbe, Mighty Ukko, Ezio Auditore, Dorothy Gale, Underpriest Brogni.**
-Revised 2026-12-08 after the user pointed out that Ukko, Othorion and Thisbe carry the same debuffs. Othorion is out and Dorothy is in, which also fills the Weaken gap.
-- **Theimios** (lvl 50), lead: ACC aura +60, team Perfect Veil for Torment, Provoke for Decay. He wants **poisons sitting on the heads**: his Evade rises 5% per Poison on the enemy team (up to 65%), and each time he isn't evaded past he extends the attacker's poisons by a turn.
-- **Ezio** (awakened 5, lvl 60): his A3 places two Poisons plus Poison Sensitivity on every head, which feeds Theimios' Evade. His "instantly activates all Poison" (only on heads under 4+ debuffs) is an extra tick, in the same wording as Theimios' own passive, so it shouldn't strip the stacks. See the note below if you see otherwise in game. He veils himself every round, so his Decrease DEF is unresistable on its own; Theimios isn't needed for that.
-- **Thisbe** (awakened 1, lvl 50): AoE Hex + Block Buffs on every head in one cast, Decrease ATK on her A1, +10% team damage against heads carrying her debuffs.
-- **Mighty Ukko** (lvl 50): the second Block Buffs + Decrease ATK carrier. That isn't waste: it's insurance when Thisbe's skill is resisted or on cooldown. He also brings Block Damage for Wrath's big hit and a revive.
-- **Dorothy** (awakened 5, lvl 60): Weaken + a second Decrease DEF, plus buff strip.
-- **Brogni** (lvl 60): Block Debuffs stops Suffering's and Wrath's Provoke; cleanse, shield, Increase ATK, and the only HP Burn for Blight's Poison Cloud.
-- **Rule now in the builder:** two carriers of the same role is insurance, and a third costs points. That's what removed Othorion.
-- **If you see Ezio wiping Theimios' stacks in game,** swap Ezio for **Toragi the Frog** (lvl 60, awakened 2: poison, Provoke, Decrease ATK, shield). The team keeps a poisoner without any activation, but loses Ezio's Decrease DEF and Veil (Dorothy keeps Decrease DEF).
-- **Before Nightmare: level Thisbe, Theimios and Ukko from 50 to 60,** then build ACC to about 410.
-- **Once the champions under level 10 are built,** the best Nightmare key becomes Thisbe, Theimios, Siegfrund, Searsha, Dorothy, Brogni.
+### Key 1 — Nightmare (revised 2026-12-08)
+**Theimios the Everdrinker (lead), Stonebound Thisbe, Siegfrund the Nephilim, Geomancer, Dorothy Gale, Underpriest Brogni.**
+
+Two things changed this:
+- Both Hydra guides watched on 2026-12-08 say a key needs **two real damage dealers**, so one can free the other when a head devours it. The previous key had none.
+- **Siegfrund is level 60 now.**
+
+Damage dealers are now a required role (a sourced list in `pipeline/roles.py`: Tin Woodman, Whisper, Fenax, Cowardly Lion, Shamael, Siegfrund, Ezio, Geomancer, plus every Enemy MAX HP hitter). Thisbe is pinned in on DanMind's advice.
+
+- **Theimios** (lvl 50), lead: ACC aura +60, team Perfect Veil for Torment, Provoke for Decay. His Provoke is only 15% per hit on his A1 until booked: books raise it to 40% per hit (see Books).
+- **Thisbe** (awakened 1, lvl 50): AoE **Hex + Block Buffs** on every head in one cast, Decrease ATK on her A1, and +10% team damage against heads under her debuffs. DanMind ("10 Tips to MASSIVELY Improve Your Hydra Damage!", 3 weeks) uses her as the example of a 4-role Hydra champion.
+- **Siegfrund** (lvl 60, Cat's Gaze), damage dealer: his team-up attack makes Thisbe, Dorothy, Brogni and Geomancer use their debuffing A1s. He also brings revive, Block Damage for Wrath's big hit, cleanse, Block Debuffs, and extends the team's debuffs.
+- **Geomancer** (awakened 1, lvl 60), damage dealer: Weaken + HP Burn. HP Burn gets through Blight's Poison Cloud, and his passive reflects damage onto burned heads.
+- **Dorothy** (awakened 5, lvl 60): Decrease DEF, Weaken, buff strip.
+- **Brogni** (lvl 60, skills maxed): Block Debuffs stops Suffering's and Wrath's Provoke; cleanse, shield, Increase ATK. Geomancer holds the HP Burn slot, so Brogni's own burn is a backup.
+- **Weak spot:** only Thisbe carries Block Buffs. If she's resisted, Suffering's reflect goes up. Mighty Ukko (lvl 50) is the swap for Geomancer if that happens often.
+- **Before Nightmare: level Thisbe and Theimios from 50 to 60.** Nightmare stat targets (DanMind, Rotation 4): about **420 ACC, 420 RES, 251 SPD**.
+- **Once Searsha and Rector Drath are built,** the best Nightmare key swaps Dorothy and Brogni for **Searsha** (a second Hex + Block Buffs) and **Rector Drath** (a second Veil + revive).
 
 ### Keys 2 and 3 — Hard, from everyone left
-| Key | Team | Hex | Veil | Provoke | Dec ATK | Block Buffs | ACC aura |
+| Key | Team | Hex | Veil | Provoke | Dec ATK | Block Buffs | Dealers |
 |---|---|---|---|---|---|---|---|
-| 2 | Searsha the Charred, Rector Drath, Brewguard Jeroboam, Siegfrund the Nephilim, Geomancer, Wallmaster Othorion | Searsha | Drath | Jeroboam | Drath, Othorion | Searsha, Othorion | none: Searsha needs the ACC from gear |
-| 3 | Tuhanarak, Primus Atalact, Lysanthir Beastbane, Fahrakin the Fat, The Scarecrow, Gaellut Son of the Pact | Lysanthir | Primus | Primus | Tuhanarak | Tuhanarak, Gaellut | Tuhanarak (70) |
+| 2 | Wallmaster Othorion, Ezio Auditore, Brewguard Jeroboam, Lysanthir Beastbane, Quargan the Crowned, Mighty Ukko | Lysanthir | Quargan (lvl 14) | Jeroboam | Othorion, Ukko | Othorion, Ukko | Othorion, Ezio |
+| 3 | Searsha the Charred, Rector Drath, The Tin Woodman, Toragi the Frog, Whisper, The Scarecrow | Searsha | Drath | Toragi | Drath, Toragi | Searsha | Tin Woodman, Whisper |
 
-- **Key 2 synergy:** Jeroboam cuts cooldowns and extends buffs and debuffs. Siegfrund's and Othorion's team-up attacks fire Searsha's and Drath's A1s.
-- **Key 3 synergy:** Primus' and Fahrakin's team-up attacks fire Lysanthir's **Hex A1**, a second way to keep Mischief Hexed. Scarecrow cuts every cooldown.
-- **The trade-off:** the Nightmare key takes your six best level-50/60 counters, so the Hard keys now lean on champions under level 10 (Searsha 9, Siegfrund 8, Fahrakin 9, Primus 1, Gaellut 1). Until those are levelled, Hard damage will drop. If you would rather keep Hard steady, run Key 1 on Hard too until Thisbe, Theimios and Ukko reach 60.
+- **Key 2:** Othorion's team-up attack fires Lysanthir's **Hex A1**, Ukko's Decrease ATK and Ezio's Decrease DEF. Jeroboam cuts cooldowns. Quargan is level 14; until he's built, **Pythion** (lvl 60) can fill the slot, but the key then has no Veil.
+- **Key 3:** Tin Woodman's team-up attack fires everyone's A1. Whisper gets extra turns when a head is under Decrease DEF + Weaken (EPYRE Bibi). Searsha is level 9, so this key is the weakest until she's built.
 - **No duplicate copies are built (user's choice).** To change that, set `build_duplicates` in `pipeline/config.json`.
 
 ### How synergy is scored (`pipeline/roles.py`)
@@ -79,6 +83,8 @@ Every rule comes from kit text, and each team in `plan/role-teams.md` lists the 
 **Video-backed alternative.** EPYRE Cob's Nightmare team ("WE 4X'd HIS CLAN BOSS DAMAGE!", 6d) is Lamasu, Bayek, Mavara, Cowardly Lion, Tin Woodman, Uugo. Rebuilt by role from your roster: Tin Woodman, Cowardly Lion, Tuhanarak (for Lamasu), Theimios (for Bayek), Rector Drath (for Mavara), Gaellut (for Uugo). It has the Oz pair's synergy (Lion's counterattacks, Tin Woodman's team-up and damage share), but Gaellut is level 1. Keep it as the second option for Nightmare once Gaellut is built.
 
 ## Demon Lord — killable, Quick Battle (no speed tune)
+**What you actually run (2026-12-07 recording):** **Ultra-Nightmare Quick Battle** with Khamir (lead, 20% SPD aura), Legate Teox, Ezio, Tuhanarak, plus Coldheart (**37.76M**) or The Cowardly Lion (**39.65M**). The Lion key did more, so keep him in. The team below is the role-built alternative. Try it against those numbers before switching.
+
 **Team:** Fahrakin the Fat, Underpriest Brogni, Fayne, Khamir Scald-eye, Ezio Auditore.
 - Fahrakin (Demon Lord 5★, awakened 4): Decrease DEF, poison, HP Burn, Increase ATK, ally attack. The engine of the team, but **he's level 9**, so level him first.
 - Fayne (Demon Lord 5★, awakened 2, level 40): Decrease DEF + Weaken + Decrease ATK + poison. She was missing from the first roster read; the 2026-12-06 recording shows her.
@@ -144,22 +150,53 @@ Order: Barbarians and Dark Elves first (open now, and +15 stars ends reward part
 | Hard Dragon | Teodor, Venomage, Madame Serris, Pythion, Ezio |
 | Hard Spider | Khamir, Mordecai, Geomancer, Siegehulk, Wallmaster Othorion |
 
-## Build order: champions that serve the most priority teams first
-Levels and awakening come from the 2026-12-06 recording (`data/account-snapshots/2026-12-07-collection.md`). Teams are still chosen by role; levels only say who needs building.
+## Build order, books, masteries and gear (2026-12-08)
+Levels and awakening come from the collection reads (`data/account-snapshots/*-collection.md`). Skill levels come from the Tavern recording (`data/account-snapshots/2026-12-08-skills.md`). In the bag at that time: **Mythical tomes 5, Epic 1, Legendary 0, Rare 0.**
 
-**Nightmare Hydra first (user, 2026-12-07), then Faction Wars.**
-1. **Stonebound Thisbe, Theimios the Everdrinker, Mighty Ukko: level 50 → 60.** They're the Nightmare key's Hex, Block Buffs, Veil, Provoke and Decrease ATK, and the only thing stopping that key is their level. After that, give the six Nightmare champions ACC up to ~410.
-2. **Underpriest Brogni** (level 60, not awakened): Nightmare key, Demon Lord, Dwarves. Awaken him first when soulstones allow. Next in line to awaken are Thisbe (awakened 1) and Othorion (awakened 1).
-3. **Fahrakin the Fat** (level 9, awakened 4): Hydra K3, Demon Lord (the engine), Barbarians. The cheapest big gain outside Nightmare: he's already awakened.
-4. **Siegfrund the Nephilim** (level 8, Cat's Gaze): Hydra K2, Chimera A, Sacred Order, arena, and the best Nightmare key once he's built.
-5. **Searsha the Charred** (level 9): Hydra K2's Hex + Block Buffs, and the levelled Nightmare key.
-6. **Gaellut, Son of the Pact** (level 1) and **Primus Atalact** (level 1): Hydra K3's Block Buffs, Veil and Provoke, plus Orcs (Gaellut).
-7. **Fayne** (level 40): Demon Lord. **Valeria** (level 9) + **Scyl**: Barbarians.
-8. Ruella (level 40) for Chimera A. Then Faction Wars gaps, crypt by crypt.
+### Level to 60 (Nightmare first, then Faction Wars)
+1. **Stonebound Thisbe** and **Theimios the Everdrinker** (both 50): the Nightmare key's Hex, Block Buffs, Veil and Provoke. This is the only thing between you and the Nightmare key.
+2. **Mighty Ukko** and **Lysanthir Beastbane** (50): Key 2's Block Buffs, Decrease ATK and Hex, and Ukko is the Nightmare swap.
+3. **Whisper** (50, awakened 3, skills maxed): Key 3's damage dealer. EPYRE Bibi names her as a Hydra build.
+4. **Searsha the Charred** (9): the second Hex + Block Buffs for the levelled Nightmare key. **Fahrakin the Fat** (9, awakened 4): Demon Lord and Barbarians.
+5. **Fenax** (50, skills maxed): EPYRE Bibi's Hydra Nightmare video says to take him to 60 as a single-target Hydra dealer.
+
+### Skill books (what each book buys, from the kits)
+- **Mythical tomes ×5 → Siegfrund, all of them.** His three skills are 1/2, 1/3 and 1/3, exactly 5 books. They cut two cooldowns by 1 and Light of the Beyond's by 2. Nobody else can use Mythical tomes.
+- **Epic tome ×1 → Stonebound Thisbe's A2** (Hex + Block Buffs): +10% and +15% chance at levels 3–4, then cooldown −1 twice. Her skill levels weren't in the recording; book A2 before her A3.
+- **Next Legendary tomes, in order:**
+  1. **Theimios A1** (2 books): Provoke chance per hit goes from 15% to 40%, which turns his Decay control from luck into a plan.
+  2. **Theimios A3** (2 books): Veil + ACC cooldown 6 → 4 turns, so Perfect Veil stays up for Torment.
+  3. **Theimios A2** (5 books): buff strip + poison chance, then cooldown −2.
+  4. **Mighty Ukko** A2 (4 books, AoE Block Buffs/Decrease ATK chance) and A3 (2 books, revive cooldown −2).
+  5. **Lysanthir** A1 (Hex chance) and A3.
+- **Already maxed, so skip them:** Ezio, Dorothy, Brogni, Othorion, Geomancer, Rector Drath, Tuhanarak, Whisper, Fenax, Pythion, Talenna, Tin Woodman, Cowardly Lion and others (full table in the skills snapshot).
+- **Not yet:** Pelagus (new; his AoE Weaken and Block Passive Skills are useful later), Inquisitor Shamael (16 books needed).
+
+### Masteries (you'll send progress tomorrow)
+From DanMind's Hydra video (3 weeks old):
+- **Damage dealers** (Siegfrund, Geomancer, Othorion, Ezio, Tin Woodman, Whisper, Fenax): Offense tree down to **Warmaster** or **Helmsmasher**.
+- **Supports and debuffers** (Thisbe, Theimios, Dorothy, Brogni, Ukko, Jeroboam, Lysanthir): **Defense + Support** trees. Don't trade their accuracy or survival for Warmaster.
+- **Order:** the six Nightmare champions first, then Key 2. The exact picks wait on your mastery screen (scroll count and which trees are open).
+
+### Gear
+- **Nightmare targets** (DanMind, Rotation 4): ~420 ACC, ~420 RES, 251 SPD on supports and debuffers.
+- **Sets used:** Merciless, Protection, Reflex, Speed, Defense, Shield. Tin Woodman-style Max HP hitters use **Lethal** (25% Ignore DEF) or Savage (EPYRE Bibi).
+- **Gear presets:** save a Hydra preset and move your best gear onto the Nightmare six only for the run, then swap back (DanMind).
+- **Great Hall:** Bibi says Ignore DEF and Crit Damage first, plus a few levels of Speed. DanMind's NM video says Speed, RES and ACC before Crit Damage. **For Nightmare, ACC and RES come first.**
+
+### Fusion tokens (3) — recommendation: **Gnut**
+- **Gnut** is the one champion both token videos rank at the top for PvE:
+  - Cece Raid, "The BEST Champions To Use Fusion Tokens On" (2 months): "must-have for any account".
+  - Dissonance, "Ranking Every Fusion Token Champion by Value" (2 months): "Amazing Value".
+  - AyumiLove rates him **5★ for Hydra, Demon Lord, Chimera and Faction Wars**, all four of your priorities. He's Weaken + Decrease ATK + Enemy MAX HP damage, and he's a Dwarf, which helps that crypt.
+  - EPYRE Bibi's Brutal Hydra team runs him as its Max HP damage dealer.
+- **Why not a role pick:** running your roster through the team builder with each option added showed your roles are already covered. The token is best spent on raw damage, and Gnut is the damage pick.
+- **Alternative if Gnut isn't in your list:** **Mad Hatter** (2 tokens: Hydra 5★, Hex, Weaken, ally attack, ACC aura, Knights Revenant crypt) **+ Greathoof Loriaca** (1 token: Chimera Block Debuffs + Increase ACC).
+- **Titus Blackplume** and **Vault Keeper Wixwell** are top picks but work best as a pair, which takes 6 tokens. With 3, don't start the pair.
+- **Skip:** Mighty Ukko (you already own two), Armanz, Rotos.
+- **Check first:** the two videos show different token lists, so check which of these is in your in-game list before swapping.
 
 **No duplicates:** don't feed books, gear or masteries to second copies (Mighty Ukko #2, Pythion #2) for now.
-
-**Fusion tokens (3):** Gnut (PvE boss farmer) or Lord Entertainer Fabian (PvP). Don't spend them on champions you already own.
 
 ## Sources
 - AyumiLove guide for every owned champion (abilities + mode ratings): `data/kits/*.json`, `data/kits.json`
