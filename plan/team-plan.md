@@ -34,24 +34,26 @@ What the heads demand (HellHades head guides):
 Since 2026-12-07 these five head counters are **mandatory** in every key, and synergy is scored too (see "How synergy is scored" below).
 
 ### Key 1 — Nightmare
-**Stonebound Thisbe, Theimios the Everdrinker (lead), Underpriest Brogni, Ezio Auditore, Mighty Ukko, Wallmaster Othorion.**
-- **Stonebound Thisbe** (awakened 1, lvl 50): one skill places **Hex + Block Buffs on every head at once**, so Mischief, Blight, Suffering and Wrath are covered by a single cast. Her A1 places Decrease ATK. Her passive gives allies +10% damage against enemies under her debuffs. ACC aura 40.
-- **Theimios the Everdrinker** (lvl 50), **lead**: the best ACC aura in the key (+60). He gives a team **Perfect Veil** for Torment, **Provokes** Decay, places shields and poisons, and extends debuffs.
-- **Ezio Auditore** (awakened 5, lvl 60, holds Cat's Gaze for now): his A1 places Decrease DEF, which **can't be resisted while he's Veiled**. Theimios keeps him Veiled. He also brings Poison Sensitivity, so his and Theimios' poisons hit harder.
-- **Wallmaster Othorion** (awakened 1, lvl 60): Block Buffs and Decrease ATK. His **team-up attack makes Thisbe, Ezio, Ukko and Brogni use their A1s**, which places Decrease ATK, Decrease DEF, AoE Decrease ATK and HP Burn. That gives every debuff extra chances to land at 410 ACC.
-- **Mighty Ukko** (lvl 50): AoE Decrease ATK for Wrath, a third Block Buffs, **Block Damage** for Wrath's big hit, and a revive.
-- **Underpriest Brogni** (lvl 60): **Block Debuffs** stops Suffering's and Wrath's Provoke, plus cleanse, shield and Increase ATK. He carries the key's only HP Burn, which goes through Blight's Poison Cloud.
-- *Missing:* Weaken. No owned Weaken carrier fits without dropping a head counter. Dorothy (Weaken, Decrease DEF, awakened 5, lvl 60) is the first swap if you find you have the counters to spare.
-- **Before Nightmare: level Thisbe, Theimios and Ukko from 50 to 60.** Nightmare wants about 410 ACC on every debuffer; at level 50 they won't hold it, and the heads hit far harder than on Hard. This is the cheapest step to a working Nightmare key.
-- **Once the champions under level 10 are built,** the best Nightmare key becomes: Thisbe, Theimios, Siegfrund, Searsha, Dorothy, Brogni (Siegfrund's team-up attack plus Searsha's Hex/Block Buffs).
+**Theimios the Everdrinker (lead), Stonebound Thisbe, Mighty Ukko, Ezio Auditore, Dorothy Gale, Underpriest Brogni.**
+Revised 2026-12-08 after the user pointed out that Ukko, Othorion and Thisbe carry the same debuffs. Othorion is out and Dorothy is in, which also fills the Weaken gap.
+- **Theimios** (lvl 50), lead: ACC aura +60, team Perfect Veil for Torment, Provoke for Decay. He wants **poisons sitting on the heads**: his Evade rises 5% per Poison on the enemy team (up to 65%), and each time he isn't evaded past he extends the attacker's poisons by a turn.
+- **Ezio** (awakened 5, lvl 60): his A3 places two Poisons plus Poison Sensitivity on every head, which feeds Theimios' Evade. His "instantly activates all Poison" (only on heads under 4+ debuffs) is an extra tick, in the same wording as Theimios' own passive, so it shouldn't strip the stacks. See the note below if you see otherwise in game. He veils himself every round, so his Decrease DEF is unresistable on its own; Theimios isn't needed for that.
+- **Thisbe** (awakened 1, lvl 50): AoE Hex + Block Buffs on every head in one cast, Decrease ATK on her A1, +10% team damage against heads carrying her debuffs.
+- **Mighty Ukko** (lvl 50): the second Block Buffs + Decrease ATK carrier. That isn't waste: it's insurance when Thisbe's skill is resisted or on cooldown. He also brings Block Damage for Wrath's big hit and a revive.
+- **Dorothy** (awakened 5, lvl 60): Weaken + a second Decrease DEF, plus buff strip.
+- **Brogni** (lvl 60): Block Debuffs stops Suffering's and Wrath's Provoke; cleanse, shield, Increase ATK, and the only HP Burn for Blight's Poison Cloud.
+- **Rule now in the builder:** two carriers of the same role is insurance, and a third costs points. That's what removed Othorion.
+- **If you see Ezio wiping Theimios' stacks in game,** swap Ezio for **Toragi the Frog** (lvl 60, awakened 2: poison, Provoke, Decrease ATK, shield). The team keeps a poisoner without any activation, but loses Ezio's Decrease DEF and Veil (Dorothy keeps Decrease DEF).
+- **Before Nightmare: level Thisbe, Theimios and Ukko from 50 to 60,** then build ACC to about 410.
+- **Once the champions under level 10 are built,** the best Nightmare key becomes Thisbe, Theimios, Siegfrund, Searsha, Dorothy, Brogni.
 
 ### Keys 2 and 3 — Hard, from everyone left
 | Key | Team | Hex | Veil | Provoke | Dec ATK | Block Buffs | ACC aura |
 |---|---|---|---|---|---|---|---|
-| 2 | Searsha the Charred, Rector Drath, Brewguard Jeroboam, Siegfrund the Nephilim, Dorothy Gale, Venomage | Searsha | Drath | Jeroboam | Drath, Venomage | Searsha | Venomage (45) |
+| 2 | Searsha the Charred, Rector Drath, Brewguard Jeroboam, Siegfrund the Nephilim, Geomancer, Wallmaster Othorion | Searsha | Drath | Jeroboam | Drath, Othorion | Searsha, Othorion | none: Searsha needs the ACC from gear |
 | 3 | Tuhanarak, Primus Atalact, Lysanthir Beastbane, Fahrakin the Fat, The Scarecrow, Gaellut Son of the Pact | Lysanthir | Primus | Primus | Tuhanarak | Tuhanarak, Gaellut | Tuhanarak (70) |
 
-- **Key 2 synergy:** Jeroboam cuts cooldowns and extends buffs and debuffs. Siegfrund's team-up attack fires Searsha's, Drath's and Dorothy's A1s.
+- **Key 2 synergy:** Jeroboam cuts cooldowns and extends buffs and debuffs. Siegfrund's and Othorion's team-up attacks fire Searsha's and Drath's A1s.
 - **Key 3 synergy:** Primus' and Fahrakin's team-up attacks fire Lysanthir's **Hex A1**, a second way to keep Mischief Hexed. Scarecrow cuts every cooldown.
 - **The trade-off:** the Nightmare key takes your six best level-50/60 counters, so the Hard keys now lean on champions under level 10 (Searsha 9, Siegfrund 8, Fahrakin 9, Primus 1, Gaellut 1). Until those are levelled, Hard damage will drop. If you would rather keep Hard steady, run Key 1 on Hard too until Thisbe, Theimios and Ukko reach 60.
 - **No duplicate copies are built (user's choice).** To change that, set `build_duplicates` in `pipeline/config.json`.
@@ -59,10 +61,13 @@ Since 2026-12-07 these five head counters are **mandatory** in every key, and sy
 ### How synergy is scored (`pipeline/roles.py`)
 Every rule comes from kit text, and each team in `plan/role-teams.md` lists the pairs it found.
 - **Partner passives** (Sikara + Alika): +6.
-- **Poison amplified or detonated** (Ezio, Teodor, Theimios, Frozen Banshee): +4.
+- **Poison Sensitivity on a poisoner's targets** (Ezio, Teodor, Frozen Banshee): +4.
+- **Poisons feeding Theimios' Evade** (he wants poisons to stay on the enemy): +3.
+- **Poison activation** (extra ticks): +2.
 - **HP Burn detonated** (Teodor, Keberon): +4.
 - **Team-up or ally attacks firing a teammate's debuffing A1** (Othorion, Siegfrund, Fahrakin, Tin Woodman, Primus, Teox…): +3.
-- **Veil making a teammate's debuffs unresistable** (Ezio): +3.
+- **Veil making a teammate's debuffs unresistable:** +3, but only for a champion who doesn't veil himself (Ezio does, so he no longer counts).
+- **A third carrier of the same role:** −half that role's weight.
 - **Cooldown cuts on a teammate with a key cooldown skill** (Jeroboam, Scarecrow): +2.
 - **The Oz four together** (Tin Woodman shares their damage): +2.
 - **Debuff or buff extension:** +1.5.

@@ -198,8 +198,12 @@ def traits(name, kit, roles):
     t = set()
     if any(f"[{e}]" in a1 for e in A1_EFFECTS.values()) or "RSL_Target_Poison_2.5%" in tags:
         t.add("a1_debuff")
-    if re.search(r"Poison_Activate|PoisonSensitivity|IncreasePoisonDuration", tags):
+    if re.search(r"PoisonSensitivity", tags):
         t.add("poison_amp")
+    if re.search(r"Poison_Activate", tags):
+        t.add("poison_tick")
+    if re.search(r"for each \[Poison\] debuff on the enemy|Increases the duration of all \[Poison\]", text):
+        t.add("poison_stacker")  # wants poisons to SIT on the enemy (Theimios: +5% Evade per poison, extends them)
     if re.search(r"HpBurn_Activate", tags):
         t.add("burn_amp")
     if re.search(r"RSL_(Aoe|Target)_CounterAttack", tags):
@@ -225,7 +229,8 @@ def traits(name, kit, roles):
         t.add("burner")
     if "poison" in roles:
         t.add("poisoner")
-    if re.search(r"cannot be resisted if this Champion is under a \[(?:Veil|Perfect Veil)", text):
+    if re.search(r"cannot be resisted if this Champion is under a \[(?:Veil|Perfect Veil)", text) \
+            and not re.search(r"(PsvSelf|Self)_Veil", tags):  # Ezio veils himself every round: no teammate needed
         t.add("needs_veil")
     if "Fear] or [True Fear] is placed on this Champion" in text:
         t.add("fear_lover")
@@ -243,7 +248,11 @@ def pair_synergy(a, b, champs, mode):
         if "needs_veil" in X["traits"] and "perfect_veil" in Y["roles"]:
             out.append((3, f"{y}'s team Veil makes {x}'s debuffs unresistable"))
         if "poison_amp" in X["traits"] and "poisoner" in Y["traits"]:
-            out.append((4, f"{x} boosts or detonates {y}'s Poison"))
+            out.append((4, f"{x}'s Poison Sensitivity makes {y}'s Poison hit harder"))
+        if "poison_tick" in X["traits"] and "poisoner" in Y["traits"] and "poison_amp" not in X["traits"]:
+            out.append((2, f"{x} gives {y}'s Poison extra ticks"))
+        if "poison_stacker" in X["traits"] and "poisoner" in Y["traits"]:
+            out.append((3, f"{y}'s Poisons raise {x}'s Evade and get extended by him"))
         if "burn_amp" in X["traits"] and "burner" in Y["traits"]:
             out.append((4, f"{x} detonates {y}'s HP Burn"))
         if "ally_attack" in X["traits"] and "a1_debuff" in Y["traits"]:
@@ -328,6 +337,9 @@ def load_owned():
 
 def score_pick(c, mode, covered, name=None, team=(), champs=None):
     need = dict((r, w) for r, w, _ in MODES[mode]["needs"])
+    # Two carriers of a role = insurance against a resist or a cooldown; a third is a wasted slot.
+    carried = Counter(r for m in team for r in champs[m]["roles"]) if champs else Counter()
+    waste = sum(w * 0.5 for r, w in need.items() if r in c["roles"] and carried[r] >= 2)
     gain = sum(w + (15 if r in MUST.get(mode, ()) else 0) for r, w in need.items() if r in c["roles"] and r not in covered)
     overlap = sum(w * 0.25 for r, w in need.items() if r in c["roles"] and r in covered)
     stars = c["ratings"].get(MODES[mode]["rating"], 0)
@@ -335,7 +347,7 @@ def score_pick(c, mode, covered, name=None, team=(), champs=None):
     # tie-breaker that never outweighs a missing boss role. Unknown awakening counts as 0.
     # Capped at 6, so synergy decides between champions that cover the boss, never instead of a missing counter.
     syn = min(6, synergy(name, team, champs, mode)) if champs and name else 0
-    return gain + overlap + stars * 3 + (c.get("awakening") or 0) * 0.5 + syn
+    return gain + overlap - waste + stars * 3 + (c.get("awakening") or 0) * 0.5 + syn
 
 
 def build(mode, champs, available, lead=None, bias=lambda n: 0):

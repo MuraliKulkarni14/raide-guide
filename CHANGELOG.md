@@ -64,3 +64,8 @@
 - The Hydra head counters (Hex, Veil, Provoke, Decrease ATK, Block Buffs) are now mandatory in every key.
 - Hydra plan is Nightmare-first: Key 1 (Nightmare) = Stonebound Thisbe, Theimios (lead, 60 ACC aura), Brogni, Ezio, Mighty Ukko, Wallmaster Othorion; Keys 2-3 (Hard) drafted from the rest. Levels from the collection read decide only who must be levelled (Thisbe, Theimios, Ukko 50 → 60 first).
 - Build order reordered for Nightmare first, then Faction Wars.
+
+## 2026-12-08 (Nightmare key revision, user feedback)
+- User: Theimios wants poisons on the heads; Ukko, Othorion and Thisbe carry the same debuffs.
+- roles.py: a third carrier of the same role now costs points, so Othorion leaves the Nightmare key and Dorothy joins (fills Weaken). Poison rules split: Sensitivity +4, poisons feeding Theimios' Evade +3, activation (extra ticks) +2. The Veil rule ignores self-veiled champions; Ezio veils himself, so the claimed Theimios→Ezio Veil synergy was wrong and is removed.
+- Nightmare key: Theimios (lead), Thisbe, Ukko, Ezio, Dorothy, Brogni. Toragi is the Ezio swap if activation is seen to strip stacks in game. Key 2 now has Geomancer and Othorion.
