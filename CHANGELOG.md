@@ -83,3 +83,4 @@
 ## 2026-12-09
 - Mythical tomes go to Siegfrund's Base Form (A3, A2, then A1); Alternate Form later. Legendary tomes: Scarecrow first (user's call), then Theimios A1. Epic: Thisbe A2.
 - Fusion: swaps need a completed fusion. Next fusion is Jaxios Zale (Dec 14, Arena pick, not must-fuse per EPYRE Cob); advice is complete-and-swap for Gnut, or Shy'ek, or skip.
+- Fusion-token mechanics corrected from Cece's video: the swap happens *during* a live Classic or Hybrid fusion, and you still have to finish it. Tokens are refunded if you don't finish. Owned champions are greyed out.
