@@ -161,9 +161,9 @@ Levels and awakening come from the collection reads (`data/account-snapshots/*-c
 5. **Fenax** (50, skills maxed): EPYRE Bibi's Hydra Nightmare video says to take him to 60 as a single-target Hydra dealer.
 
 ### Skill books (what each book buys, from the kits)
-- **Mythical tomes ×5 → Siegfrund, all of them.** His three skills are 1/2, 1/3 and 1/3, exactly 5 books. They cut two cooldowns by 1 and Light of the Beyond's by 2. Nobody else can use Mythical tomes.
+- **Mythical tomes ×5 → Siegfrund's Base Form, all of them** (user asked which form, 2026-12-09). The 1/2 · 1/3 · 1/3 read is his Base Form, and Base Form is the one that fights in Hydra: he only flips to Alternate Form when his last ally dies. Order: **Rage of the Nephilim (A3) ×2** (damage +20%, cooldown 4→3; 6× ATK, ignores 50% DEF, the single-target hit on a head), then **Seraphic Wave (A2) ×2** (damage +20%, cooldown 4→3; hits every head, crits refill his Turn Meter), then **Excoriating Edge (A1) ×1** (+10%). Alternate Form (Nephilic Ward ×1, Light of the Beyond ×2, Burn It Out ×1 = 4 more) comes later; it only matters when he's left alone in Faction Wars or Doom Tower.
 - **Epic tome ×1 → Stonebound Thisbe's A2** (Hex + Block Buffs): +10% and +15% chance at levels 3–4, then cooldown −1 twice. Her skill levels weren't in the recording; book A2 before her A3.
-- **Next Legendary tomes, in order:**
+- **Legendary tomes:** you're starting with **The Scarecrow** (6 books, 2026-12-09). After him, in order:
   1. **Theimios A1** (2 books): Provoke chance per hit goes from 15% to 40%, which turns his Decay control from luck into a plan.
   2. **Theimios A3** (2 books): Veil + ACC cooldown 6 → 4 turns, so Perfect Veil stays up for Torment.
   3. **Theimios A2** (5 books): buff strip + poison chance, then cooldown −2.
@@ -184,7 +184,14 @@ From DanMind's Hydra video (3 weeks old):
 - **Gear presets:** save a Hydra preset and move your best gear onto the Nightmare six only for the run, then swap back (DanMind).
 - **Great Hall:** Bibi says Ignore DEF and Crit Damage first, plus a few levels of Speed. DanMind's NM video says Speed, RES and ACC before Crit Damage. **For Nightmare, ACC and RES come first.**
 
-### Fusion tokens (3) — revised 2026-12-08 after the user asked about Krokhad and Packmaster Shy'ek
+### Fusion tokens (3) — swap timing, 2026-12-09
+**A swap only happens when you complete a fusion, and it forfeits that fusion's champion.** So the Shy'ek + Krokhad pair needs two completed fusions and 5 tokens; plan around one swap at a time.
+
+**The next fusion is Jaxios Zale** (Christmas, Void Legendary, Knights Revenant, classic fusion, starts **Dec 14**; Summon Rush ~Dec 18, Champion Chase ~Dec 25; EPYRE Cob estimates 15–20 Sacred shards to finish safely). His kit is Freeze, buff theft and a Void SPD aura: built for Arena. EPYRE Cob ("CHRISTMAS FUSION REVEALED! ...Is Jaxios Unskippable??", 1 day old) rates him 6–7/10, "not a must-fuse", and not for Hydra, Clan Boss or dungeons. Notes: `research/2026-12-08-videos/jaxios-epyre-cob.md`.
+
+**Advice:** complete Jaxios only if the shard cost is in reach, then **swap him for Gnut (3 tokens)**, the one-champion upgrade for Hydra, Demon Lord, Chimera and Faction Wars. If you'd rather start the Hydra pair, swap for **Packmaster Shy'ek (2)** and keep 1 token; Krokhad then waits for a later completed fusion. If the fusion is out of reach, skip it; tokens keep.
+
+#### Earlier note (2026-12-08) after the user asked about Krokhad and Packmaster Shy'ek
 **If Nightmare Hydra stays the #1 goal: Packmaster Shy'ek now (2 tokens), keep the 3rd token, and add Krokhad (3) once you have 3 tokens again. If you won't see 2 more tokens for a long time, Gnut (3) is still the safer all-round pick.**
 
 **Packmaster Shy'ek** (2 tokens, Orcs, Hydra 5★ / Chimera 4★ / FW 4★, AyumiLove):

@@ -79,3 +79,7 @@
 - roles.py: damage dealers are a required Hydra role (count 2); only team Veils count (Ezio's self-Veil no longer does); level penalty under 50 raised; Thisbe pinned in the Nightmare key (config `nightmare_core`).
 - Nightmare key: Theimios (lead), Thisbe, Siegfrund, Geomancer, Dorothy, Brogni. Books: 5 Mythical tomes → Siegfrund; Epic → Thisbe A2; Legendary → Theimios A1, A3, A2, then Ukko, Lysanthir.
 - Fusion revisited at the user's question: Packmaster Shy'ek (2) now + Krokhad (3) later as the Nightmare Hydra pair (user owns a Fellhound, one of Shy'ek's beasts); Gnut stays the all-round fallback.
+
+## 2026-12-09
+- Mythical tomes go to Siegfrund's Base Form (A3, A2, then A1); Alternate Form later. Legendary tomes: Scarecrow first (user's call), then Theimios A1. Epic: Thisbe A2.
+- Fusion: swaps need a completed fusion. Next fusion is Jaxios Zale (Dec 14, Arena pick, not must-fuse per EPYRE Cob); advice is complete-and-swap for Gnut, or Shy'ek, or skip.
