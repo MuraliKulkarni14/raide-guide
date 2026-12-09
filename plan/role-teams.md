@@ -62,99 +62,108 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 
 ## Faction Wars, per crypt
 
-### Banner Lords (13 owned): Dorothy Gale, Archmage Hellmut, Ursala the Mourner, The Tin Woodman, Giscard the Sigiled
+### Banner Lords (13 owned): Dorothy Gale, The Tin Woodman, Ursala the Mourner, Lordly Legionary, Lady Annabelle
 - **Dorothy Gale** (Faction Wars 5★, awakened 5, lvl 60): Crowd Control, Decrease DEF, Weaken, Buff Strip
-- **Archmage Hellmut** (Faction Wars 5★, awakened 0, lvl 33): Crowd Control, TM Reduce, Increase SPD, Increase ATK
+- **The Tin Woodman** (Faction Wars 5★, awakened 1, lvl 60): Nuker, Increase ATK
 - **Ursala the Mourner** (Faction Wars 5★, awakened 1, lvl 50): TM Reduce, Revive, Increase ATK
-- **The Tin Woodman** (Faction Wars 5★, awakened 1, lvl 60): Increase ATK
-- **Giscard the Sigiled** (Faction Wars 5★, awakened 0, lvl 23): Crowd Control, Shield, Increase ATK
-- *Synergies:* The Tin Woodman's team-up attack makes Dorothy Gale, Giscard the Sigiled use a debuffing A1 (+3 each); Dorothy Gale + The Tin Woodman: Oz allies (Oz Unity; Tin Woodman takes 30% of their damage) (+2)
-- *Not covered:* Heal (Survival); Cleanse (Survival)
-
-### Barbarians (16 owned): Scyl of the Drakes, Valeria, Fahrakin the Fat, Djamarsa, Baroth the Bloodsoaked
-- **Scyl of the Drakes** (Faction Wars 5★, awakened 2, lvl 50): Crowd Control, TM Reduce, Heal, Revive, Increase SPD
-- **Valeria** (Faction Wars 5★, awakened 0, lvl 9): Cleanse, TM Boost, Increase SPD, Buff Strip
-- **Fahrakin the Fat** (Faction Wars 5★, awakened 4, lvl 9): Decrease DEF, Increase ATK
-- **Djamarsa** (Faction Wars 5★, awakened 0, lvl 9): Crowd Control, Revive, TM Boost
-- **Baroth the Bloodsoaked** (Faction Wars 4★, awakened 0, lvl 23): TM Reduce, Heal, Decrease DEF, Buff Strip, Shield
-- *Synergies:* Fahrakin the Fat's team-up attack makes Scyl of the Drakes, Djamarsa use a debuffing A1 (+3 each)
-
-### Dark Elves (9 owned): Madame Serris, Visix the Unbowed, Pain Keeper, Coldheart, Crimson Helm
-- **Madame Serris** (Faction Wars 5★, awakened 1, lvl 50): Crowd Control, Decrease DEF, Buff Strip, Shield, Block Debuffs
-- **Visix the Unbowed** (Faction Wars 5★): Crowd Control, TM Reduce, Shield
-- **Pain Keeper** (Faction Wars 4★, awakened 3, lvl 60): Heal
-- **Coldheart** (Faction Wars 5★, awakened 4, lvl 60): TM Reduce
-- **Crimson Helm** (Faction Wars 4★, awakened 0, lvl 16): Crowd Control, Revive
-- *Synergies:* Pain Keeper cuts cooldowns, so Madame Serris, Visix the Unbowed, Crimson Helm's key skill comes back sooner (+2 each)
+- **Lordly Legionary** (Faction Wars 3★, awakened 0, lvl 27): TM Reduce, Heal
+- **Lady Annabelle** (Faction Wars 4★, awakened 3, lvl 60): Revive, Increase SPD
+- *Synergies:* The Tin Woodman's team-up attack makes Dorothy Gale use a debuffing A1 (+3 each); Dorothy Gale + The Tin Woodman: Oz allies (Oz Unity; Tin Woodman takes 30% of their damage) (+2)
 - *Not covered:* Cleanse (Survival)
+- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Ursala the Mourner 50→60; Lordly Legionary 27→50
 
-### Demonspawn (10 owned): Alure, Tainix Hateflower, Peydma, Magnarr, Fellhound
-- **Alure** (Faction Wars 5★, awakened 2, lvl 40): Crowd Control, TM Reduce, Decrease DEF
-- **Tainix Hateflower** (Faction Wars 5★, awakened 0, lvl 9): Heal
+### Barbarians (16 owned): Scyl of the Drakes, Armina, Tuhanarak, Fahrakin the Fat, High Khatun
+- **Scyl of the Drakes** (Faction Wars 5★, awakened 2, lvl 50): Crowd Control, TM Reduce, Heal, Revive, Increase SPD
+- **Armina** (Faction Wars 5★, awakened 3, lvl 50): Nuker, Crowd Control, TM Reduce, Decrease DEF
+- **Tuhanarak** (Faction Wars 5★, awakened 1, lvl 60): Heal, Cleanse, Increase SPD
+- **Fahrakin the Fat** (Faction Wars 5★, awakened 4, lvl 9): Decrease DEF, Increase ATK
+- **High Khatun** (Faction Wars 5★, awakened 1, lvl 60): TM Reduce, TM Boost, Increase SPD
+- *Synergies:* Fahrakin the Fat's team-up attack makes Scyl of the Drakes, Tuhanarak, High Khatun use a debuffing A1 (+3 each)
+- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Scyl of the Drakes 50→60; Armina 50→60; Fahrakin the Fat 9→50
+
+### Dark Elves (9 owned): Madame Serris, Coldheart, Pain Keeper, Crimson Helm, Kael
+- **Madame Serris** (Faction Wars 5★, awakened 1, lvl 50): Crowd Control, Decrease DEF, Buff Strip, Shield, Block Debuffs
+- **Coldheart** (Faction Wars 5★, awakened 4, lvl 60): Nuker, TM Reduce
+- **Pain Keeper** (Faction Wars 4★, awakened 3, lvl 60): Heal
+- **Crimson Helm** (Faction Wars 4★, awakened 0, lvl 16): Crowd Control, Revive
+- **Kael** (Faction Wars 5★, awakened 3, lvl 60): Nuker
+- *Synergies:* Pain Keeper cuts cooldowns, so Madame Serris, Crimson Helm's key skill comes back sooner (+2 each)
+- *Not covered:* Cleanse (Survival)
+- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Madame Serris 50→60; Crimson Helm 16→60
+
+### Demonspawn (10 owned): Alure, Fellhound, Peydma, Magnarr, Souldrinker
+- **Alure** (Faction Wars 5★, awakened 2, lvl 40): Nuker, Crowd Control, TM Reduce, Decrease DEF
+- **Fellhound** (Faction Wars 4★, awakened 4, lvl 50): Heal
 - **Peydma** (Faction Wars 5★, awakened 0, lvl 9): Buff Strip
 - **Magnarr** (Faction Wars 5★, awakened 0, lvl 9): Crowd Control, Decrease DEF
-- **Fellhound** (Faction Wars 4★, awakened 4, lvl 50): Heal
+- **Souldrinker** (Faction Wars 4★, awakened 0, lvl 40): Nuker
 - *Not covered:* Revive (Survival); Cleanse (Survival)
+- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Alure 40→60; Peydma 9→50; Magnarr 9→60; Souldrinker 40→60
 
-### Dwarves (11 owned): Underpriest Brogni, Fodbor the Bard, Geomancer, Conellia, Melga Steelgirdle
+### Dwarves (11 owned): Fodbor the Bard, Underpriest Brogni, Geomancer, Morag Bronzelock, Keeyra the Watcher
+- **Fodbor the Bard** (Faction Wars 4★, awakened 0, lvl 9): Nuker, Crowd Control, Decrease DEF, Buff Strip
 - **Underpriest Brogni** (Faction Wars 5★, awakened 0, lvl 60): Heal, Cleanse, Buff Strip, Shield, Increase ATK, Block Debuffs
-- **Fodbor the Bard** (Faction Wars 4★, awakened 0, lvl 9): Crowd Control, Decrease DEF, Buff Strip
-- **Geomancer** (Faction Wars 5★, awakened 1, lvl 60): TM Reduce, Weaken, Buff Strip
-- **Conellia** (Faction Wars 5★, awakened 0, lvl 14): Crowd Control, TM Boost
-- **Melga Steelgirdle** (Faction Wars 5★, awakened 0, lvl 40): Heal, Cleanse, Shield
-- *Synergies:* Underpriest Brogni + Geomancer: only one HP Burn per enemy, so the second burner is wasted (-2)
+- **Geomancer** (Faction Wars 5★, awakened 1, lvl 60): Nuker, TM Reduce, Weaken, Buff Strip
+- **Morag Bronzelock** (Faction Wars 3★, awakened 1, lvl 50): damage / filler
+- **Keeyra the Watcher** (Faction Wars 5★, awakened 0, lvl 50): damage / filler
+- *Synergies:* Morag Bronzelock's team-up attack makes Underpriest Brogni, Geomancer, Keeyra the Watcher use a debuffing A1 (+3 each); Underpriest Brogni + Geomancer: only one HP Burn per enemy, so the second burner is wasted (-2)
 - *Not covered:* Revive (Survival)
+- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Fodbor the Bard 9→60
 
-### Knights Revenant (18 owned): Skeletor, Doompriest, Miscreated Monster, Rector Drath, Whisper
+### Knights Revenant (18 owned): Dawncaller Sabitha, Skeletor, Skullcrown, Arix, Whisper
+- **Dawncaller Sabitha** (Faction Wars 5★, awakened 0, lvl 50): Heal, Revive, Increase ATK
 - **Skeletor** (Faction Wars 4★, awakened 5, lvl 50): Crowd Control, TM Reduce, Buff Strip
-- **Doompriest** (Faction Wars 5★, awakened 1, lvl 50): Heal, Cleanse, Increase ATK
-- **Miscreated Monster** (Faction Wars 5★, awakened 0, lvl 9): Crowd Control, Decrease DEF, Shield
-- **Rector Drath** (Faction Wars 5★, awakened 1, lvl 60): Heal, Revive
+- **Skullcrown** (Faction Wars 4★, awakened 0): Nuker, Weaken
+- **Arix** (Faction Wars 5★, awakened 0, lvl 50): Crowd Control, Cleanse, Buff Strip
 - **Whisper** (Faction Wars 4★, awakened 3, lvl 50): Decrease DEF, Weaken
-- *Synergies:* Skeletor extends Miscreated Monster, Rector Drath, Whisper's debuffs (+1.5 each)
+- *Synergies:* Skeletor extends Skullcrown, Whisper's debuffs (+1.5 each)
+- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Dawncaller Sabitha 50→60; Skeletor 50→60; Skullcrown (level not read yet); Arix 50→60
 
-### Orcs (10 owned): Gaellut, Son of the Pact, Tagoar, Old Hermit Jorrg, Kreela Witch-Arm, Trumborr
+### Orcs (10 owned): Gaellut, Son of the Pact, Zargala, Tagoar, Old Hermit Jorrg, Kreela Witch-Arm
 - **Gaellut, Son of the Pact** (Faction Wars 5★, awakened 0, lvl 1): Crowd Control, TM Reduce, Heal, Decrease DEF, Cleanse, Shield
+- **Zargala** (Faction Wars 4★, awakened 0, lvl 50): Nuker, Decrease DEF, Weaken
 - **Tagoar** (Faction Wars 4★, awakened 1, lvl 50): Heal, Revive, Increase SPD, Shield
 - **Old Hermit Jorrg** (Faction Wars 5★, awakened 0): TM Boost, Increase ATK
 - **Kreela Witch-Arm** (Faction Wars 5★, awakened 0, lvl 9): Crowd Control, Shield, Increase ATK
-- **Trumborr** (Faction Wars 4★, awakened 0, lvl 9): Cleanse, Weaken
-- *Synergies:* Kreela Witch-Arm's team-up attack makes Gaellut, Son of the Pact, Old Hermit Jorrg, Trumborr use a debuffing A1 (+3 each); Trumborr hits harder for each debuff Gaellut, Son of the Pact, Old Hermit Jorrg places (+1 each)
+- *Synergies:* Kreela Witch-Arm's team-up attack makes Gaellut, Son of the Pact, Zargala, Old Hermit Jorrg use a debuffing A1 (+3 each)
+- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Gaellut, Son of the Pact 1→60; Zargala 50→60; Tagoar 50→60; Old Hermit Jorrg (level not read yet); Kreela Witch-Arm 9→60
 
-### Sacred Order (18 owned): Siegfrund the Nephilim, Mordecai, Ezio Auditore, Hope, Anchorite
-- **Siegfrund the Nephilim** (Faction Wars 5★, awakened 0, lvl 60): Heal, Revive, Cleanse, Block Debuffs
+### Sacred Order (18 owned): Siegfrund the Nephilim, Missionary, Ezio Auditore, Godseeker Aniri, Mordecai
+- **Siegfrund the Nephilim** (Faction Wars 5★, awakened 0, lvl 60): Nuker, Heal, Revive, Cleanse, Block Debuffs
+- **Missionary** (Faction Wars 4★, awakened 0, lvl 40): Crowd Control, TM Reduce
+- **Ezio Auditore** (Faction Wars 5★, awakened 5, lvl 60): Nuker, Decrease DEF, Buff Strip
+- **Godseeker Aniri** (Faction Wars 5★, awakened 1, lvl 60): Heal, Revive
 - **Mordecai** (Faction Wars 5★, awakened 1, lvl 48): TM Reduce, TM Boost, Increase ATK
-- **Ezio Auditore** (Faction Wars 5★, awakened 5, lvl 60): Decrease DEF, Buff Strip
-- **Hope** (Faction Wars 5★, awakened 0): Buff Strip, Shield
-- **Anchorite** (Faction Wars 5★, awakened 0, lvl 14): Heal, Cleanse, Increase ATK
-- *Synergies:* Siegfrund the Nephilim's team-up attack makes Mordecai, Ezio Auditore, Hope use a debuffing A1 (+3 each); Siegfrund the Nephilim extends Mordecai, Ezio Auditore, Hope's debuffs (+1.5 each); Hope extends Siegfrund the Nephilim, Mordecai, Anchorite's buffs (+1.5 each); Anchorite extends Siegfrund the Nephilim, Mordecai, Hope's buffs (+1.5 each)
-- *Not covered:* Crowd Control (Waves and bosses)
+- *Synergies:* Siegfrund the Nephilim's team-up attack makes Ezio Auditore, Mordecai use a debuffing A1 (+3 each); Godseeker Aniri cuts cooldowns, so Siegfrund the Nephilim, Missionary, Ezio Auditore's key skill comes back sooner (+2 each); Siegfrund the Nephilim extends Missionary, Ezio Auditore, Mordecai's debuffs (+1.5 each); Godseeker Aniri extends Siegfrund the Nephilim, Mordecai's buffs (+1.5 each)
+- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Missionary 40→60; Mordecai 48→50
 
-### Shadowkin (14 owned): Lady Kimi, Jintoro, Toragi the Frog, Hotatsu, Tomoe
-- **Lady Kimi** (Faction Wars 5★, awakened 0, lvl 1): TM Reduce, TM Boost, Increase SPD, Buff Strip
-- **Jintoro** (Faction Wars 5★, awakened 3, lvl 9): TM Reduce, Decrease DEF, Weaken
+### Shadowkin (14 owned): Toragi the Frog, Hotatsu, Kinagashi, Nogoryo, Fenshi
 - **Toragi the Frog** (Faction Wars 5★, awakened 2, lvl 60): Crowd Control, Shield
 - **Hotatsu** (Faction Wars 5★, awakened 0, lvl 50): Heal
-- **Tomoe** (Faction Wars 4★, awakened 0, lvl 40): TM Boost, Buff Strip, Increase ATK
-- *Synergies:* Tomoe's Counterattack makes Toragi the Frog, Hotatsu hit back with a debuffing A1 (+2 each)
-- *Not covered:* Revive (Survival); Cleanse (Survival)
+- **Kinagashi** (Faction Wars 3★, awakened 0, lvl 23): TM Reduce, Revive, TM Boost
+- **Nogoryo** (Faction Wars 3★, awakened 0, lvl 14): Nuker
+- **Fenshi** (Faction Wars 5★, awakened 0, lvl 50): TM Reduce
+- *Synergies:* Kinagashi's team-up attack makes Toragi the Frog, Hotatsu, Fenshi use a debuffing A1 (+3 each); Fenshi's Poisons raise Toragi the Frog's Evade and get extended by him (+3)
+- *Not covered:* Decrease DEF (Damage); Cleanse (Survival)
+- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Kinagashi 23→60; Nogoryo 14→60
 
-### Skinwalkers (13 owned): Yuzan the Marooned, The Cowardly Lion, Mighty Ukko, Fayne, Hoforees the Tusked
+### Skinwalkers (13 owned): The Cowardly Lion, Yuzan the Marooned, Mighty Ukko, Fayne, Bowf the Rancid
+- **The Cowardly Lion** (Faction Wars 5★, awakened 5, lvl 60): Nuker, Crowd Control, TM Reduce
 - **Yuzan the Marooned** (Faction Wars 4★, awakened 0, lvl 50): Heal, Cleanse, Buff Strip, Block Debuffs
-- **The Cowardly Lion** (Faction Wars 5★, awakened 5, lvl 60): Crowd Control, TM Reduce
 - **Mighty Ukko** (Faction Wars 5★, awakened 0, lvl 50): Revive, Increase SPD, Buff Strip
 - **Fayne** (Faction Wars 4★, awakened 2): TM Reduce, Decrease DEF, Weaken
-- **Hoforees the Tusked** (Faction Wars 5★, awakened 0, lvl 9): Crowd Control, Increase ATK
-- *Synergies:* The Cowardly Lion's Counterattack makes Mighty Ukko hit back with a debuffing A1 (+2 each)
+- **Bowf the Rancid** (Faction Wars 4★, awakened 0, lvl 50): Heal, Cleanse
+- *Synergies:* Bowf the Rancid extends The Cowardly Lion, Yuzan the Marooned, Mighty Ukko's buffs (+1.5 each); The Cowardly Lion's Counterattack makes Mighty Ukko hit back with a debuffing A1 (+2 each)
+- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Mighty Ukko 50→60; Fayne (level not read yet)
 
-### Undead Hordes (17 owned): Mausoleum Mage, Nethril, Anax, Elegaius, Vogoth
+### Undead Hordes (17 owned): Nethril, Mausoleum Mage, The Scarecrow, Anax, Vogoth
+- **Nethril** (Faction Wars 5★, awakened 0, lvl 9): Nuker, Crowd Control, TM Reduce
 - **Mausoleum Mage** (Faction Wars 5★, awakened 0, lvl 40): Heal, Cleanse, TM Boost, Increase ATK, Block Debuffs
-- **Nethril** (Faction Wars 5★, awakened 0, lvl 9): Crowd Control, TM Reduce
+- **The Scarecrow** (Faction Wars 4★, awakened 3, lvl 44): Revive
 - **Anax** (Faction Wars 4★, awakened 1, lvl 50): Decrease DEF, Weaken
-- **Elegaius** (Faction Wars 4★, awakened 0, lvl 9): TM Reduce, Buff Strip, Shield
 - **Vogoth** (Faction Wars 5★, awakened 2, lvl 50): Crowd Control, Heal
-- *Synergies:* Vogoth extends Nethril, Anax, Elegaius's debuffs (+1.5 each)
-- *Not covered:* Revive (Survival)
+- *Synergies:* The Scarecrow cuts cooldowns, so Anax, Vogoth's key skill comes back sooner (+2 each); Vogoth extends Nethril, Anax's debuffs (+1.5 each)
+- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Nethril 9→60; Mausoleum Mage 40→50; The Scarecrow 44→60; Vogoth 50→60
 
 ## Best priority mode per champion (AyumiLove stars, 4★+)
 

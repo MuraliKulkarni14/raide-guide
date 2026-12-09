@@ -133,6 +133,7 @@ MODES = {
         ("increase_def", 4, "Survival"),
     ]},
     "Faction Wars (general)": {"rating": "Faction Wars", "size": 5, "needs": [
+        ("nuker", 9, "AoE damage to clear waves (EPYRE Bibi FW guide, Sep 2026)"),
         ("crowd_control", 8, "Waves and bosses"),
         ("tm_reduce", 7, "Tempo against the boss"),
         ("heal", 7, "Survival"),
@@ -156,6 +157,8 @@ MODES["Hydra (Nightmare)"] = {"rating": "Hydra", "size": 6, "needs": [
 MUST = {"Hydra": {"block_buffs", "hex", "perfect_veil", "provoke", "decrease_atk", "dealer"}}
 COUNT = {"dealer": 2}  # roles a team needs more than one carrier of
 MUST["Hydra (Nightmare)"] = MUST["Hydra"]
+# Bibi's FW guide: every crypt team needs a nuker, crowd control and a reviver (3 stars = nobody dies).
+MUST["Faction Wars (general)"] = {"nuker", "crowd_control", "revive", "heal"}
 ABBR = {"def": "DEF", "atk": "ATK", "acc": "ACC", "spd": "SPD", "res": "RES", "hp": "HP", "tm": "TM"}
 
 
@@ -355,6 +358,9 @@ def load_owned():
         roles = roles_of(k)
         if is_dealer(name, roles):
             roles.add("dealer")
+        # FW "nuker" (EPYRE Bibi, Faction Wars guide, Sep 2026): an ATK-type champion with an AoE hit clears waves.
+        if (k.get("role") == "Attack" or name in DEALERS) and re.search(r"Attacks all enemies", k.get("skills", "")):
+            roles.add("nuker")
         tr, partners = traits(name, k, roles)
         champs[name] = {"roles": roles, "traits": tr, "partners": partners, "level": level.get(name), "ratings": k.get("ratings", {}), "copies": copies.get(name, 1),
                         "faction": k.get("faction", ""), "awakening": awake.get(name),
@@ -459,8 +465,21 @@ def role_teams():
         if fac in done:
             continue
         members = [n for n, c in champs.items() if c["faction"] == fac]
-        team, _ = build("Faction Wars (general)", champs, members)
+        def fw_ready(n):  # prefer who's already levelled so the level-up list stays short
+            lv = champs[n].get("level")
+            return -3 if lv is None else 0 if lv >= 60 else -2 if lv >= 50 else -6 if lv >= 40 else -10
+        team, _ = build("Faction Wars (general)", champs, members, bias=fw_ready)
         out += ["", f"### {fac} ({len(members)} owned): " + ", ".join(team)] + explain(team, "Faction Wars (general)", champs)
+        key = {"nuker", "crowd_control", "revive"}
+        todo = []
+        for n in team:
+            lv, want = champs[n].get("level"), (60 if champs[n]["roles"] & key else 50)
+            if lv is None:
+                todo.append(f"{n} (level not read yet)")
+            elif lv < want:
+                todo.append(f"{n} {lv}→{want}")
+        if todo:
+            out.append("- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* " + "; ".join(todo))
     # Best use of each champion: which priority mode rates it highest.
     out += ["", "## Best priority mode per champion (AyumiLove stars, 4★+)", "",
             "| Champion | Hydra | Demon Lord | Chimera | Faction Wars | Key roles |", "|---|---|---|---|---|---|"]
