@@ -189,6 +189,8 @@ From DanMind's Hydra video (3 weeks old):
 
 **The next fusion is Jaxios Zale** (Christmas, Void Legendary, Knights Revenant, classic fusion, starts **Dec 14**; Summon Rush ~Dec 18, Champion Chase ~Dec 25; EPYRE Cob estimates 15–20 Sacred shards to finish safely). His kit is Freeze, buff theft and a Void SPD aura: built for Arena. EPYRE Cob ("CHRISTMAS FUSION REVEALED! ...Is Jaxios Unskippable??", 1 day old) rates him 6–7/10, "not a must-fuse", and not for Hydra, Clan Boss or dungeons. Notes: `research/2026-12-08-videos/jaxios-epyre-cob.md`.
 
+**Decision (user, 2026-12-09): no swap in December.** The fusion can't be guaranteed and spending is tight this month. Maybe a low-spend try at Jaxios himself, but mostly a no. Keep all 3 tokens for a later Classic or Hybrid fusion (Gnut, or Shy'ek).
+
 **Advice:** only if the shard cost is in reach, press Change Champion on the Jaxios fusion, **pick Gnut (3 tokens)**, and finish it, the one-champion upgrade for Hydra, Demon Lord, Chimera and Faction Wars. If you'd rather start the Hydra pair, swap for **Packmaster Shy'ek (2)** and keep 1 token; Krokhad then waits for a later completed fusion. If the fusion is out of reach, skip it; tokens keep.
 
 #### Earlier note (2026-12-08) after the user asked about Krokhad and Packmaster Shy'ek
