@@ -45,7 +45,7 @@ TAG_ROLES = {
     "tm_reduce": r"_(Aoe|Target|PsvAoe)_(DecreaseTurnMeter|StealTurnMeter)",
     "cooldown_reset": r"_(Aoe|Target)_(DecreaseSkillCooldown|ResetSkillCooldown)",
     "cooldown_lock": r"_(Aoe|Target)_(IncreaseSkillCooldown|PutSkillOnCooldown|BlockActiveSkills)",
-    "ally_attack": r"AllyJoinAttack|_Ally_BasicAreaAttack",
+    "ally_attack": r"AllyJoinAttack",
     "counterattack": r"_Aoe_CounterAttack",
     "crowd_control": r"_(Aoe|Target|Random)_(Stun|Freeze|Fear|Fear_True|Sleep|Petrification|Provoke)",
     "debuff_extend": r"_IncreaseDebuffDuration",
@@ -217,7 +217,7 @@ def traits(name, kit, roles):
         t.add("burn_amp")
     if re.search(r"RSL_(Aoe|Target)_CounterAttack", tags):
         t.add("gives_counter")
-    if re.search(r"AllyJoinAttack|Ally_BasicAreaAttack", tags):
+    if re.search(r"AllyJoinAttack", tags):  # Ally_BasicAreaAttack is not a team-up (Siegfrund, Joan)
         t.add("ally_attack")
     if re.search(r"RSL_(Aoe|Target)_(DecreaseSkillCooldown|ResetSkillCooldown)", tags):
         t.add("cd_reset")

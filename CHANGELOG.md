@@ -86,3 +86,6 @@
 - Fusion-token mechanics corrected from Cece's video: the swap happens *during* a live Classic or Hybrid fusion, and you still have to finish it. Tokens are refunded if you don't finish. Owned champions are greyed out.
 - User decision: no token swap on the December (Jaxios) fusion; maybe a low-spend attempt, mostly a skip. Tokens held at 3.
 - Nightmare Hydra cleared (3 keys, 2026-12-08). Focus moved to multi-faction content: new `plan/faction-plan.md` covering FW crypt order and level-ups, Cursed City and the Talent Tree. roles.py: FW teams now need a nuker, CC, a reviver and a healer (EPYRE Bibi FW guide), prefer levelled champions, and list who to level.
+
+## 2026-12-11
+- Joan the Luminant added (Mythical, Banner Lords; roster 213); kit fetched; she leads the Banner Lords crypt. roles.py: AyumiLove's Ally_BasicAreaAttack tag no longer counts as a team-up attack (it wrongly credited Siegfrund, Joan, Othorion and Galapo).

@@ -2,9 +2,10 @@
 
 From the 2026-12-06 recording, plus Visix; 10 Epics the first pass missed were added on 2026-12-07 from the header read. Stats removed 2026-12-07 at the user's request (in git history). Awakening (red stars) from `data/account-snapshots/2026-12-07-collection.md`, shown as ★n.
 
-## Mythical (1)
+## Mythical (2)
 
 - Siegfrund the Nephilim (Sacred Order)
+- Joan the Luminant (Banner Lords) — new, 2026-12-11
 
 ## Legendary (42)
 

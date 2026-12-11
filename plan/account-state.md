@@ -25,6 +25,7 @@ As of 2026-12-06. Update this file when things change.
   - Tomes: Mythical 5, Epic 1, Legendary 0, Rare 0.
   - New pull: **Pelagus the Wavewalker** (Legendary, Argonites).
   - Skill levels for 63 champions are in `data/account-snapshots/2026-12-08-skills.md`.
+- **Joan the Luminant** (Mythical, Banner Lords) pulled 2026-12-11.
 - **Nightmare Hydra cleared with all 3 keys on 2026-12-08** (played by hand, 3 runs).
 - Faction Wars Normal: 715/730 stars on part 14/21 of the reward chain. Crypts at 63/63: Lizardmen, High Elves, Ogryn Tribes, Sylvan Watchers.
 - Can clear Doom Tower; Cursed City is harder because faction teams are weak.

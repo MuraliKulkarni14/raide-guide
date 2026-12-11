@@ -7,7 +7,7 @@ This folder is a team-planning workspace for one Raid: Shadow Legends account. U
 
 | File | What it holds |
 | --- | --- |
-| `data/roster.csv` | Every champion owned, **names only** (212 unique): name, rarity, faction, copies, awakening (0-6, from red stars) |
+| `data/roster.csv` | Every champion owned, **names only** (213 unique): name, rarity, faction, copies, awakening (0-6, from red stars) |
 | `data/roster.json` | Same roster as JSON, for scripts |
 | `data/roster.md` | Same roster as a readable list, grouped by rarity |
 | `plan/team-plan.md` | Current teams for arena, clan bosses, dungeons and Faction Wars, plus build order |

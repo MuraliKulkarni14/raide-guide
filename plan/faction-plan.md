@@ -21,7 +21,7 @@ Stars on 2026-12-07: 715 / 945 (15 crypts × 63). Four crypts are done. Hard mod
 | Sacred Order | 7 | Siegfrund, Missionary, Ezio, Godseeker Aniri, Mordecai | Missionary 40→60, Mordecai 48→50 |
 | Barbarians | 8 | Scyl, Armina, Tuhanarak, Fahrakin, High Khatun | Scyl, Armina 50→60; Fahrakin 9→50 |
 | Dwarves | 14 | Fodbor, Brogni, Geomancer, Morag, Keeyra | Fodbor 9→60. No reviver: Brogni's shields and heals carry it |
-| Banner Lords | 17 | Dorothy, Tin Woodman, Ursala, Lordly Legionary, Lady Annabelle | Ursala 50→60, Legionary 27→50 |
+| Banner Lords | 17 | **Joan the Luminant**, Dorothy, Tin Woodman, Lady Annabelle, Giscard | Joan to 60 (her level not read yet), Giscard 23→60. Joan fills the missing cleanse and adds a revive |
 | Knights Revenant | 18 | Dawncaller Sabitha, Skeletor, Skullcrown, Arix, Whisper | Sabitha, Skeletor, Arix 50→60; Skullcrown level not read |
 | Dark Elves | 21 | Madame Serris, Coldheart, Pain Keeper, Crimson Helm, Kael | Serris 50→60, Crimson Helm 16→60 |
 | Undead Hordes | 22 | Nethril, Mausoleum Mage, Scarecrow, Anax, Vogoth | Scarecrow 44→60, Vogoth 50→60, Mausoleum Mage 40→50, Nethril 9→60 |
@@ -51,3 +51,15 @@ Rule of thumb: the cheapest stars first (Sacred Order, Barbarians, Dwarves), the
 - Nodes give stat and mastery-like boosts to a whole alliance in particular modes. Milestone pins boost an alliance in every mode; they come from the clan shop, events, or **unbinding duplicate Legendaries**. Your duplicate copies may finally have a use there.
 - Talent resources come from the **Abyss Devourer**: a 3-player live co-op boss (level 37+), 2 champions each, 3 auras, 30 boss turns.
 - **What this means now:** every Faction Wars level-up also feeds an alliance. Telerian League is your deepest and the natural first path, but wait for the release before spending.
+
+## Joan the Luminant (new Mythical, 2026-12-11)
+Banner Lords, Magic, Telerian League. AyumiLove (`data/kits/joan-the-luminant.json`): Hydra 5★, Faction Wars 5★, Dragon Hard 5★, Floors 5★, Arena Offense 5★, Demon Lord 4★, Chimera 4★.
+- **Base Form is a support.** Her A1 heals all allies, scaled on RES and 5% of their max HP. Her A2 cleanses all allies, gives them +50% ATK and +50% RES and 15% Turn Meter. Her A3 revives one ally at 75% HP with Unkillable and an Instant Turn. Her passive gives the team +15% damage against enemies with lower RES than theirs, and fires a revive or cleanse whenever an **enemy** revives.
+- **Alternate Form is a nuker.** AoE hits plus double-damage counterattacks. Pierced By Light steals 25% Turn Meter from all enemies (can't be resisted) and gives her Block Damage. Seraphic Swoop ignores Shield, Block Damage and Unkillable, and places Block Revive.
+- **Aura:** +80 RES for allies in all battles.
+- **Build:** RES is in every one of her damage and heal formulas, so build ATK + RES + HP, not ACC.
+- **Where she goes:**
+  - She leads the **Banner Lords** crypt as nuker + reviver + cleanser in one slot.
+  - She fits **Hydra** (5★): cleanse + revive + Block Damage.
+  - She counters **enemy revivers** (Faction Wars waves, Arena).
+- **Mythical tomes:** Base Form A2 (Symbol of Hope) and A3 (Faith Restored) take 1 tome each, cooldown 4→3. That's the best 2 tomes on the account after Siegfrund's Base Form.
