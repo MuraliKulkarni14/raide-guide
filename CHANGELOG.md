@@ -94,3 +94,4 @@
 - Scarecrow fully booked; Folan awakened 6★ with Crushing Rend; Sacred Order FW done (fw-complete.json).
 - Cat's Gaze rethought: Armina now (Barbarians next), Joan the Luminant long-term; Siegfrund no longer in any remaining crypt.
 - Next Legendary books for FW: Mighty Ukko (A3 first), then Skeletor.
+- FW screenshots 2026-12-13: 730/945; crypt table re-sorted by next opening time, with a levelling queue.

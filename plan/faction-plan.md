@@ -16,21 +16,24 @@ Stars on 2026-12-07: 715 / 945 (15 crypts × 63). Four crypts are done. Hard mod
 
 **Order and who to level** (teams from `pipeline/roles.py`, now with Bibi's nuker/CC/reviver musts, preferring champions already levelled; full lists in `plan/role-teams.md`):
 
-| Crypt | Stars missing | Team | To level |
-|---|---|---|---|
-| ~~Sacred Order~~ | **done 2026-12-13** (Siegfrund carried) | | |
-| Barbarians | 8 | Scyl, Armina, Tuhanarak, Fahrakin, High Khatun | Scyl, Armina 50→60; Fahrakin 9→50 |
-| Dwarves | 14 | Fodbor, Brogni, Geomancer, Morag, Keeyra | Fodbor 9→60. No reviver: Brogni's shields and heals carry it |
-| Banner Lords | 17 | **Joan the Luminant**, Dorothy, Tin Woodman, Lady Annabelle, Giscard | Joan to 60 (her level not read yet), Giscard 23→60. Joan fills the missing cleanse and adds a revive |
-| Knights Revenant | 18 | Dawncaller Sabitha, Skeletor, Skullcrown, Arix, Whisper | Sabitha, Skeletor, Arix 50→60; Skullcrown level not read |
-| Dark Elves | 21 | Madame Serris, Coldheart, Pain Keeper, Crimson Helm, Kael | Serris 50→60, Crimson Helm 16→60 |
-| Undead Hordes | 22 | Nethril, Mausoleum Mage, Scarecrow, Anax, Vogoth | Scarecrow 44→60, Vogoth 50→60, Mausoleum Mage 40→50, Nethril 9→60 |
-| Skinwalkers | 23 | Cowardly Lion, Yuzan, Mighty Ukko, Fayne, Bowf | Ukko 50→60; Fayne level not read |
-| Shadowkin | 26 | Toragi, Hotatsu, Kinagashi, Nogoryo, Fenshi | Kinagashi 23→60, Nogoryo 14→60 |
-| Orcs | 36 | Gaellut, Zargala, Tagoar, Old Hermit Jorrg, Kreela | Gaellut 1→60, Kreela 9→60, Zargala and Tagoar 50→60 |
-| Demonspawn | 38 | Alure, Fellhound, Peydma, Magnarr, Souldrinker | Alure, Souldrinker 40→60; Magnarr 9→60; Peydma 9→50. No reviver or cleanse yet |
+**Stars on 2026-12-13: 730 / 945** (screenshots `data/account-snapshots/2026-12-13-fw-map-*.png`). That's reward-chain part 15/21; the next chest is at 735, and Lydia is at 945. Done: Lizardmen, High Elves, Ogryn Tribes, Sylvan Watchers, Sacred Order. Since 2026-12-07: Sacred Order +7, Knights Revenant +3, Demonspawn +3, Dwarves +2.
 
-The star counts are from 2026-12-07. Send a new Faction Wars screen and this table gets re-sorted.
+Sorted by **when the crypt opens next**, so nothing waits a week:
+
+| Crypt | Stars | Missing | Opens (from 2026-12-13) | Team | To level |
+|---|---|---|---|---|---|
+| Dwarves | 51 | 12 | **open now** (9h 37m left) | Fodbor, Brogni, Geomancer, Morag, Keeyra | Fodbor 9→60. No reviver: Brogni's shields and heals carry it |
+| Skinwalkers | 40 | 23 | **open now** (9h 37m left) | Cowardly Lion, Yuzan, Mighty Ukko, Fayne, Bowf | Ukko 50→60 + A3 books; Fayne level not read |
+| Barbarians | 55 | 8 | in 9h 37m | Scyl, Armina (Cat's Gaze), Tuhanarak, Fahrakin, High Khatun | Scyl, Armina 50→60; Fahrakin 9→50 |
+| Banner Lords | 46 | 17 | in 9h 37m | **Joan the Luminant**, Dorothy, Tin Woodman, Lady Annabelle, Giscard | Joan to 60, Giscard 23→60 |
+| Orcs | 27 | 36 | in 2d | Gaellut, Zargala, Tagoar, Old Hermit Jorrg, Kreela | Gaellut 1→60, Kreela 9→60, Zargala and Tagoar 50→60 |
+| Shadowkin | 37 | 26 | in 4d | Toragi, Hotatsu, Kinagashi, Nogoryo, Fenshi | Kinagashi 23→60, Nogoryo 14→60 |
+| Knights Revenant | 48 | 15 | in 5d | Dawncaller Sabitha, Skeletor, Skullcrown, Arix, Whisper | Sabitha, Skeletor, Arix 50→60 |
+| Dark Elves | 42 | 21 | in 5d | Madame Serris, Coldheart, Pain Keeper, Crimson Helm, Kael | Serris 50→60, Crimson Helm 16→60 |
+| Undead Hordes | 41 | 22 | in 5d | Nethril, Mausoleum Mage, Scarecrow, Anax, Vogoth | Scarecrow 44→60, Vogoth 50→60, Mausoleum Mage 40→50, Nethril 9→60 |
+| Demonspawn | 28 | 35 | in 1w 3d | Alure, Fellhound, Peydma, Magnarr, Souldrinker | Alure, Souldrinker 40→60; Magnarr 9→60; Peydma 9→50. No reviver or cleanse yet |
+
+**Levelling queue, ordered by crypt opening:** Armina and Scyl (Barbarians, in 9h) and Joan (Banner Lords, in 9h) first. Then Zargala and Tagoar before the Orcs open in 2 days. Then Skeletor, Sabitha and Arix before Knights Revenant opens in 5 days.
 Rule of thumb: the cheapest stars first (Sacred Order, Barbarians, Dwarves), then the big level-up crypts. Orcs and Demonspawn are the long tail; a pull or fusion from those factions shortens it most.
 
 ## 2. Cursed City (Sintranos)

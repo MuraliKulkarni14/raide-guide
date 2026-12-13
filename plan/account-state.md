@@ -25,6 +25,7 @@ As of 2026-12-06. Update this file when things change.
   - Tomes: Mythical 5, Epic 1, Legendary 0, Rare 0.
   - New pull: **Pelagus the Wavewalker** (Legendary, Argonites).
   - Skill levels for 63 champions are in `data/account-snapshots/2026-12-08-skills.md`.
+- 2026-12-13: Faction Wars Normal **730/945** (part 15/21). Crypts still short: Barbarians 55, Dwarves 51, Knights Revenant 48, Banner Lords 46, Dark Elves 42, Undead 41, Skinwalkers 40, Shadowkin 37, Demonspawn 28, Orcs 27.
 - 2026-12-13: Scarecrow fully booked; **Folan Silverhart awakened 6★ with the Crushing Rend blessing**; **Sacred Order FW Normal finished** (Siegfrund carried).
 - **Joan the Luminant** (Mythical, Banner Lords) pulled 2026-12-11.
 - **Nightmare Hydra cleared with all 3 keys on 2026-12-08** (played by hand, 3 runs).
