@@ -208,13 +208,14 @@
   "The Scarecrow": {
    "short": "Scarecrow",
    "skills": [
-    "3/5",
-    "2/3",
-    "1/3",
-    "1/2"
+    "5/5",
+    "3/3",
+    "3/3",
+    "2/2"
    ],
-   "books_needed": 6,
-   "frames": 5
+   "books_needed": 0,
+   "frames": 5,
+   "note": "fully booked by user report 2026-12-13"
   },
   "Blizaar the Howler": {
    "short": "Blizaar",

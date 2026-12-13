@@ -95,3 +95,4 @@
 - Cat's Gaze rethought: Armina now (Barbarians next), Joan the Luminant long-term; Siegfrund no longer in any remaining crypt.
 - Next Legendary books for FW: Mighty Ukko (A3 first), then Skeletor.
 - FW screenshots 2026-12-13: 730/945; crypt table re-sorted by next opening time, with a levelling queue.
+- General Legendary book order: Ukko → Theimios → Jeroboam → Skeletor. Scarecrow's skills marked maxed in the skills JSON.
