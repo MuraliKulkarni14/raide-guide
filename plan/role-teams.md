@@ -127,15 +127,6 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 - *Synergies:* Kreela Witch-Arm's team-up attack makes Gaellut, Son of the Pact, Zargala, Old Hermit Jorrg use a debuffing A1 (+3 each)
 - *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Gaellut, Son of the Pact 1→60; Zargala 50→60; Tagoar 50→60; Old Hermit Jorrg (level not read yet); Kreela Witch-Arm 9→60
 
-### Sacred Order (18 owned): Siegfrund the Nephilim, Missionary, Ezio Auditore, Godseeker Aniri, Mordecai
-- **Siegfrund the Nephilim** (Faction Wars 5★, awakened 0, lvl 60): Nuker, Heal, Revive, Cleanse, Block Debuffs
-- **Missionary** (Faction Wars 4★, awakened 0, lvl 40): Crowd Control, TM Reduce
-- **Ezio Auditore** (Faction Wars 5★, awakened 5, lvl 60): Nuker, Decrease DEF, Buff Strip
-- **Godseeker Aniri** (Faction Wars 5★, awakened 1, lvl 60): Heal, Revive
-- **Mordecai** (Faction Wars 5★, awakened 1, lvl 48): TM Reduce, TM Boost, Increase ATK
-- *Synergies:* Godseeker Aniri cuts cooldowns, so Siegfrund the Nephilim, Missionary, Ezio Auditore's key skill comes back sooner (+2 each); Siegfrund the Nephilim extends Missionary, Ezio Auditore, Mordecai's debuffs (+1.5 each); Godseeker Aniri extends Siegfrund the Nephilim, Mordecai's buffs (+1.5 each)
-- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Missionary 40→60; Mordecai 48→50
-
 ### Shadowkin (14 owned): Toragi the Frog, Hotatsu, Kinagashi, Nogoryo, Fenshi
 - **Toragi the Frog** (Faction Wars 5★, awakened 2, lvl 60): Crowd Control, Shield
 - **Hotatsu** (Faction Wars 5★, awakened 0, lvl 50): Heal
