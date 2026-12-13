@@ -89,3 +89,8 @@
 
 ## 2026-12-11
 - Joan the Luminant added (Mythical, Banner Lords; roster 213); kit fetched; she leads the Banner Lords crypt. roles.py: AyumiLove's Ally_BasicAreaAttack tag no longer counts as a team-up attack (it wrongly credited Siegfrund, Joan, Othorion and Galapo).
+
+## 2026-12-13
+- Scarecrow fully booked; Folan awakened 6★ with Crushing Rend; Sacred Order FW done (fw-complete.json).
+- Cat's Gaze rethought: Armina now (Barbarians next), Joan the Luminant long-term; Siegfrund no longer in any remaining crypt.
+- Next Legendary books for FW: Mighty Ukko (A3 first), then Skeletor.

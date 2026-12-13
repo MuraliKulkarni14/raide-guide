@@ -18,7 +18,7 @@ Stars on 2026-12-07: 715 / 945 (15 crypts × 63). Four crypts are done. Hard mod
 
 | Crypt | Stars missing | Team | To level |
 |---|---|---|---|
-| Sacred Order | 7 | Siegfrund, Missionary, Ezio, Godseeker Aniri, Mordecai | Missionary 40→60, Mordecai 48→50 |
+| ~~Sacred Order~~ | **done 2026-12-13** (Siegfrund carried) | | |
 | Barbarians | 8 | Scyl, Armina, Tuhanarak, Fahrakin, High Khatun | Scyl, Armina 50→60; Fahrakin 9→50 |
 | Dwarves | 14 | Fodbor, Brogni, Geomancer, Morag, Keeyra | Fodbor 9→60. No reviver: Brogni's shields and heals carry it |
 | Banner Lords | 17 | **Joan the Luminant**, Dorothy, Tin Woodman, Lady Annabelle, Giscard | Joan to 60 (her level not read yet), Giscard 23→60. Joan fills the missing cleanse and adds a revive |
@@ -63,3 +63,10 @@ Banner Lords, Magic, Telerian League. AyumiLove (`data/kits/joan-the-luminant.js
   - She fits **Hydra** (5★): cleanse + revive + Block Damage.
   - She counters **enemy revivers** (Faction Wars waves, Arena).
 - **Mythical tomes:** Base Form A2 (Symbol of Hope) and A3 (Faith Restored) take 1 tome each, cooldown 4→3. That's the best 2 tomes on the account after Siegfrund's Base Form.
+
+## Legendary skill books for Faction Wars (2026-12-13)
+Scarecrow is fully booked (user, 2026-12-13). Next:
+1. **Mighty Ukko** (Skinwalkers reviver, 10 books). **A3 Ukko's Mercy first: 2 books, cooldown 6→4.** It revives *all* allies with Block Damage plus 30% SPD, and 3 stars means no deaths. Then A2 (4 books: buff strip and Block Buffs chance +25%, damage +20%), then A1 (4 books). He also sits in Hydra Key 2 and needs 50→60.
+2. **Skeletor** (Knights Revenant crowd control, awakened 5, 13 books). A2 Skull Comet first: Petrification chance +25%, cooldown 5→3. Then A3: cooldown 5→3, steal chance +25%.
+3. Not read yet: Scyl of the Drakes, Arix, Keeyra the Watcher. Send their skill screens before booking them.
+The other Legendaries in the remaining crypt teams (Dorothy, Tin Woodman, Tuhanarak, Brogni, Cowardly Lion) are already maxed. Kreela and Nethril are level 9, so books on them can wait.
