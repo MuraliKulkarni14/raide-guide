@@ -103,3 +103,4 @@
 - Cat's Gaze → Wallmaster Othorion, from the user's Hydra experience (Siegfrund weak as damage). roles.py DEALERS: Siegfrund out, Folan and Othorion in (sourced to the user's runs); role-teams regenerated.
 - Siegfrund rebuild: tank (HP/DEF, Regeneration), aimed at his last-one-standing Alternate Form revive (HellHades Alternate Form Tank preset). Added to build-priority.
 - Siegfrund: the user says he's fine in dungeons and FW. No rebuild; a Hydra-only tank preset instead. His damage grows with Mythical tomes and awakening.
+- Siegfrund's books maxed (user). Mythical tomes now go to Joan.

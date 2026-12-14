@@ -15,7 +15,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 - **Legendary → Mighty Ukko until he's maxed** (10 tomes). Every upgrade counts: debuff chance on the Block Buffs/Decrease ATK skills, and −2 turns on the revive-all. He's in Hydra Key 2 and the Skinwalkers crypt, and he's the Nightmare swap.
 - Then **Theimios** (10; Provoke chance, Veil cooldown, poison chance; Hydra lead and Arena provoker).
 - Then **Brewguard Jeroboam** (11; Hydra Key 2 + Chimera), then **Skeletor** (13; Knights Revenant crowd control).
-- **Mythical → Siegfrund** until maxed, then **Joan the Luminant**. Both have two forms. It hasn't been checked whether a tome can land in the form the champion isn't in.
+- **Mythical → Joan the Luminant** (Siegfrund maxed 2026-12-14). Both have two forms. It hasn't been checked whether a tome can land in the form the champion isn't in.
 - **Epic → Stonebound Thisbe.**
 
 ## C. Masteries and gear
@@ -30,7 +30,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 The user says he's **fine in dungeons and Faction Wars**, but his damage isn't outstanding, and he's not tanky enough in Hydra. So:
 - **Leave his current gear alone** for dungeons and Faction Wars. It works.
 - **Add a 5th gear preset for Hydra only.** HP and DEF on the gloves, chest and banner main stats, SPD boots, Regeneration or Immortal. In Hydra his value is surviving: his Alternate Form revive-all only fires when he's the last one alive (HellHades has an "Alternate Form Tank" PvE preset for this).
-- **His damage climbs with investment, not a rebuild.** The 5 Mythical tomes add damage +20% and −1 turn cooldowns, so more resets. Awakening (0★ now) adds base stats. Cat's Gaze is better spent on Othorion either way.
+- **His damage climbs with investment, not a rebuild.** His books are now maxed (2026-12-14). Awakening (0★ now) adds base stats. Cat's Gaze is better spent on Othorion either way.
 
 ## D. Parked (not now)
 - Fusion tokens: held at 3, no December swap.
