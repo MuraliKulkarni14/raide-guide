@@ -148,6 +148,7 @@ Order: Barbarians and Dark Elves first (open now, and +15 stars ends reward part
 | Hard Spider | Khamir, Mordecai, Geomancer, Siegehulk, Wallmaster Othorion |
 
 ## Build order, books, masteries and gear (2026-12-08)
+**Superseded for day-to-day use by `plan/build-priority.md` (2026-12-14).** Skill tomes land on a random unmaxed skill, so the per-skill orders below only say which upgrades a champion has; they aren't a choice you get to make.
 Levels and awakening come from the collection reads (`data/account-snapshots/*-collection.md`). Skill levels come from the Tavern recording (`data/account-snapshots/2026-12-08-skills.md`). In the bag at that time: **Mythical tomes 5, Epic 1, Legendary 0, Rare 0.**
 
 ### Level to 60 (Nightmare first, then Faction Wars)

@@ -68,6 +68,7 @@ Banner Lords, Magic, Telerian League. AyumiLove (`data/kits/joan-the-luminant.js
 - **Mythical tomes:** Base Form A2 (Symbol of Hope) and A3 (Faith Restored) take 1 tome each, cooldown 4→3. That's the best 2 tomes on the account after Siegfrund's Base Form.
 
 ## Legendary skill books for Faction Wars (2026-12-13)
+*Tomes go to a random unmaxed skill (user, 2026-12-14): the order below picks champions; the skill notes only show what their books can buy. Queue: `plan/build-priority.md`.*
 Scarecrow is fully booked (user, 2026-12-13). Next:
 1. **Mighty Ukko** (Skinwalkers reviver, 10 books). **A3 Ukko's Mercy first: 2 books, cooldown 6→4.** It revives *all* allies with Block Damage plus 30% SPD, and 3 stars means no deaths. Then A2 (4 books: buff strip and Block Buffs chance +25%, damage +20%), then A1 (4 books). He also sits in Hydra Key 2 and needs 50→60.
 2. **Skeletor** (Knights Revenant crowd control, awakened 5, 13 books). A2 Skull Comet first: Petrification chance +25%, cooldown 5→3. Then A3: cooldown 5→3, steal chance +25%.

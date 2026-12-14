@@ -96,3 +96,6 @@
 - Next Legendary books for FW: Mighty Ukko (A3 first), then Skeletor.
 - FW screenshots 2026-12-13: 730/945; crypt table re-sorted by next opening time, with a levelling queue.
 - General Legendary book order: Ukko → Theimios → Jeroboam → Skeletor. Scarecrow's skills marked maxed in the skills JSON.
+
+## 2026-12-14
+- Corrected: skill tomes go to a random skill, so advice now names champions, not skills. New `plan/build-priority.md`, a single ordered queue: FW level-ups by crypt opening, tomes (Ukko → Theimios → Jeroboam → Skeletor; Mythical Siegfrund → Joan; Epic Thisbe), masteries and gear presets, parked items.
