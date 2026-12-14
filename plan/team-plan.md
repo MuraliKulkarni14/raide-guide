@@ -11,19 +11,19 @@ Then it names the owned champion that covers those roles (`pipeline/runs/<date>/
 is `pipeline/roles.py`, and its full output with every alternative is in `plan/role-teams.md`.
 
 ## Relics
-- **Cat's Gaze: keep it on Siegfrund (decided 2026-12-14, account-wide).** The user's rule: the relic goes to the best nuker for the whole account, not to one crypt's nuker. That replaces the 2026-12-13 "Armina" note.
-  - HellHades relic tier list: "Best use: any non-HP-based direct damage dealer… going over 100% Ignore Defence has no benefit". It names Siegfrund under "Good on".
-  - AyumiLove ratings across 11 modes (Hydra, Demon Lord, Chimera, Faction Wars, Arena offence, the 4 Hard dungeons, Doom Tower floors, Iron Twins) for every ATK-based Legendary or Mythical owned:
-
-    | Champion | Total | 5★ in | Scaling | Built-in Ignore DEF |
-    |---|---|---|---|---|
-    | **Siegfrund** | **51** | 8 of 11 | pure ATK | 50%, on one skill only |
-    | Joan the Luminant | 47 | | (x + RES/1000) × ATK | only conditional |
-    | Wallmaster Othorion | 46 | | ATK, partly enemy Max HP | |
-    | Legate Teox | 43 | | | |
-    | Folan, Ezio | 41 each | | | both already have big built-in Ignore DEF (Crushing Rend; Ezio 35% plus a 100% hit) |
-
-  - **Challenger: Joan.** Once she's 60 and booked, she becomes the holder if she does the account's damage in more places than Siegfrund. Compare them then.
+- **Cat's Gaze → Wallmaster Othorion (2026-12-14).**
+  - The rule: it goes to the best nuker for the whole account. The user's own Hydra runs say Siegfrund was a weak damage dealer, while Folan, Othorion, Tin Woodman and Cowardly Lion all hit much harder.
+  - Of those four, Othorion gains the most. He has **no built-in Ignore DEF at all**, so every % the relic adds is new damage.
+    - His hits are ATK plus 3.5% of the enemy's Max HP.
+    - AyumiLove has him at 5★ in Hydra, Demon Lord, Faction Wars, Spider Hard and Doom Tower floors.
+    - He's level 60 with skills maxed.
+  - The other three already ignore DEF:
+    - **Folan:** 20% built-in, plus Crushing Rend at 6★, which is about 31% against Hydra (1% per 40 boss levels).
+    - **Tin Woodman:** 10%, and 5% on another skill.
+    - **Cowardly Lion:** 20%.
+    - Tin Woodman and Lion are DEF-based, which still counts as direct damage, but their stacks overlap what they already have.
+  - Not checked: whether Othorion's Max HP part is reduced by DEF the same way. If his Hydra numbers barely move with the relic, try Folan next.
+  - Superseded: Siegfrund (2026-12-07) and Armina (2026-12-13).
 
 ## Hydra — Nightmare first (user, 2026-12-07), then two Hard keys
 What the heads demand (HellHades head guides):

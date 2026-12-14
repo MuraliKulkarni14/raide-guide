@@ -4,7 +4,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 **Skill tomes level a random unmaxed skill** (user, 2026-12-14), so this list picks *champions* for tomes, not skills. A champion is worth tomes when most of their upgrades matter.
 
 ## A. Before the crypts that open next (Faction Wars, 730/945)
-1. **Cat's Gaze stays on Siegfrund.** He's the best nuker for the whole account (team-plan Relics). Joan challenges him once she's 60.
+1. **Cat's Gaze → Wallmaster Othorion.** He's the best account-wide nuker with no built-in Ignore DEF; your Hydra runs put him ahead of Siegfrund (see team-plan Relics).
 2. **Armina 50→60, Scyl of the Drakes 50→60** (Barbarians: nuker + crowd-control reviver).
 3. **Joan the Luminant → 60** (Banner Lords, 17 missing). She's nuker, reviver and cleanser in one slot.
 4. **Zargala and Tagoar 50→60** before the Orcs open (36 missing, the biggest gap).

@@ -6,43 +6,43 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 
 ## Hydra (3 keys, 18 different champions)
 
-### Key 1, Nightmare (ready now: champions at level 60 preferred, under 50 avoided): Stonebound Thisbe, Theimios the Everdrinker, Siegfrund the Nephilim, Geomancer, Ezio Auditore, Underpriest Brogni
+### Key 1, Nightmare (ready now: champions at level 60 preferred, under 50 avoided): Stonebound Thisbe, Theimios the Everdrinker, Ezio Auditore, Geomancer, Siegfrund the Nephilim, Underpriest Brogni
 - **Stonebound Thisbe** (Hydra 3★, awakened 1, lvl 50): Block Buffs, Hex, Decrease ATK, Aura ACC
 - **Theimios the Everdrinker** (Hydra 3★, awakened 0, lvl 50): Perfect Veil, Provoke, Shield, Poison, Aura ACC
-- **Siegfrund the Nephilim** (Hydra 4★, awakened 0, lvl 60): Dealer, Cleanse, Revive, Block Damage, Block Debuffs
-- **Geomancer** (Hydra 5★, awakened 1, lvl 60): Dealer, Weaken, HP Burn, Decrease ACC
 - **Ezio Auditore** (Hydra 5★, awakened 5, lvl 60): Dealer, Decrease DEF, Poison
+- **Geomancer** (Hydra 5★, awakened 1, lvl 60): Dealer, Weaken, HP Burn, Decrease ACC
+- **Siegfrund the Nephilim** (Hydra 4★, awakened 0, lvl 60): Cleanse, Revive, Block Damage, Block Debuffs
 - **Underpriest Brogni** (Hydra 5★, awakened 0, lvl 60): Cleanse, HP Burn, Shield, Increase ATK, Block Debuffs
-- *Synergies:* Siegfrund the Nephilim extends Stonebound Thisbe, Theimios the Everdrinker, Geomancer, Ezio Auditore, Underpriest Brogni's debuffs (+1.5 each); Theimios the Everdrinker extends Stonebound Thisbe, Geomancer, Ezio Auditore, Underpriest Brogni's debuffs (+1.5 each); Ezio Auditore's Poison Sensitivity makes Theimios the Everdrinker's Poison hit harder (+4); Ezio Auditore's Poisons raise Theimios the Everdrinker's Evade and get extended by him (+3); Theimios the Everdrinker gives Ezio Auditore's Poison extra ticks (+2); Geomancer + Underpriest Brogni: only one HP Burn per enemy, so the second burner is wasted (-2)
+- *Synergies:* Siegfrund the Nephilim extends Stonebound Thisbe, Theimios the Everdrinker, Ezio Auditore, Geomancer, Underpriest Brogni's debuffs (+1.5 each); Theimios the Everdrinker extends Stonebound Thisbe, Ezio Auditore, Geomancer, Underpriest Brogni's debuffs (+1.5 each); Ezio Auditore's Poison Sensitivity makes Theimios the Everdrinker's Poison hit harder (+4); Ezio Auditore's Poisons raise Theimios the Everdrinker's Evade and get extended by him (+3); Theimios the Everdrinker gives Ezio Auditore's Poison extra ticks (+2); Geomancer + Underpriest Brogni: only one HP Burn per enemy, so the second burner is wasted (-2)
 
-#### Nightmare key once everyone is levelled: Stonebound Thisbe, Theimios the Everdrinker, Siegfrund the Nephilim, Geomancer, Fahrakin the Fat, Mighty Ukko
+#### Nightmare key once everyone is levelled: Stonebound Thisbe, Theimios the Everdrinker, Ezio Auditore, Geomancer, Siegfrund the Nephilim, Searsha the Charred
 - **Stonebound Thisbe** (Hydra 3★, awakened 1, lvl 50): Block Buffs, Hex, Decrease ATK, Aura ACC
 - **Theimios the Everdrinker** (Hydra 3★, awakened 0, lvl 50): Perfect Veil, Provoke, Shield, Poison, Aura ACC
-- **Siegfrund the Nephilim** (Hydra 4★, awakened 0, lvl 60): Dealer, Cleanse, Revive, Block Damage, Block Debuffs
+- **Ezio Auditore** (Hydra 5★, awakened 5, lvl 60): Dealer, Decrease DEF, Poison
 - **Geomancer** (Hydra 5★, awakened 1, lvl 60): Dealer, Weaken, HP Burn, Decrease ACC
-- **Fahrakin the Fat** (Hydra 3★, awakened 4, lvl 9): Decrease DEF, HP Burn, Increase ATK, Ally Attack, Poison
-- **Mighty Ukko** (Hydra 5★, awakened 0, lvl 50): Block Buffs, Decrease ATK, Revive, Block Damage, Decrease ACC
-- *Synergies:* Fahrakin the Fat's team-up attack makes Stonebound Thisbe, Geomancer, Mighty Ukko use a debuffing A1 (+3 each); Siegfrund the Nephilim extends Stonebound Thisbe, Theimios the Everdrinker, Geomancer, Fahrakin the Fat, Mighty Ukko's debuffs (+1.5 each); Theimios the Everdrinker extends Stonebound Thisbe, Geomancer, Fahrakin the Fat, Mighty Ukko's debuffs (+1.5 each); Fahrakin the Fat's Poisons raise Theimios the Everdrinker's Evade and get extended by him (+3); Theimios the Everdrinker gives Fahrakin the Fat's Poison extra ticks (+2); Geomancer + Fahrakin the Fat: only one HP Burn per enemy, so the second burner is wasted (-2)
+- **Siegfrund the Nephilim** (Hydra 4★, awakened 0, lvl 60): Cleanse, Revive, Block Damage, Block Debuffs
+- **Searsha the Charred** (Hydra 5★, awakened 0, lvl 9): Block Buffs, Hex, Decrease DEF, HP Burn
+- *Synergies:* Siegfrund the Nephilim extends Stonebound Thisbe, Theimios the Everdrinker, Ezio Auditore, Geomancer, Searsha the Charred's debuffs (+1.5 each); Theimios the Everdrinker extends Stonebound Thisbe, Ezio Auditore, Geomancer, Searsha the Charred's debuffs (+1.5 each); Searsha the Charred extends Stonebound Thisbe, Theimios the Everdrinker, Ezio Auditore, Geomancer's debuffs (+1.5 each); Ezio Auditore's Poison Sensitivity makes Theimios the Everdrinker's Poison hit harder (+4); Ezio Auditore's Poisons raise Theimios the Everdrinker's Evade and get extended by him (+3); Theimios the Everdrinker gives Ezio Auditore's Poison extra ticks (+2); Geomancer + Searsha the Charred: only one HP Burn per enemy, so the second burner is wasted (-2)
 
-### Key 2, Hard: Wallmaster Othorion, Brewguard Jeroboam, Whisper, Quargan the Crowned, Lysanthir Beastbane, Mighty Ukko
+### Key 2, Hard: Wallmaster Othorion, Brewguard Jeroboam, Folan Silverhart, Lysanthir Beastbane, Quargan the Crowned, Mighty Ukko
 - **Wallmaster Othorion** (Hydra 5★, awakened 1, lvl 60): Dealer, Block Buffs, Decrease ATK, Enemy Max HP
 - **Brewguard Jeroboam** (Hydra 5★, awakened 0, lvl 50): Cleanse, Provoke, Shield
-- **Whisper** (Hydra 3★, awakened 3, lvl 50): Dealer, Decrease DEF, Weaken
-- **Quargan the Crowned** (Hydra 3★, awakened 0, lvl 14): Perfect Veil, Shield, Increase ATK, Block Debuffs
+- **Folan Silverhart** (Hydra 4★, awakened 6, lvl 60): Dealer, Decrease DEF
 - **Lysanthir Beastbane** (Hydra 5★, awakened 0, lvl 50): Hex, Weaken
+- **Quargan the Crowned** (Hydra 3★, awakened 0, lvl 14): Perfect Veil, Shield, Increase ATK, Block Debuffs
 - **Mighty Ukko** (Hydra 5★, awakened 0, lvl 50): Block Buffs, Decrease ATK, Revive, Block Damage, Decrease ACC
-- *Synergies:* Brewguard Jeroboam cuts cooldowns, so Wallmaster Othorion, Whisper, Quargan the Crowned, Lysanthir Beastbane, Mighty Ukko's key skill comes back sooner (+2 each); Brewguard Jeroboam extends Wallmaster Othorion, Whisper, Lysanthir Beastbane, Mighty Ukko's debuffs (+1.5 each); Brewguard Jeroboam extends Quargan the Crowned, Mighty Ukko's buffs (+1.5 each); Quargan the Crowned extends Brewguard Jeroboam, Mighty Ukko's buffs (+1.5 each)
+- *Synergies:* Brewguard Jeroboam cuts cooldowns, so Wallmaster Othorion, Folan Silverhart, Lysanthir Beastbane, Quargan the Crowned, Mighty Ukko's key skill comes back sooner (+2 each); Brewguard Jeroboam extends Wallmaster Othorion, Folan Silverhart, Lysanthir Beastbane, Mighty Ukko's debuffs (+1.5 each); Folan Silverhart extends Wallmaster Othorion, Lysanthir Beastbane, Mighty Ukko's debuffs (+1.5 each); Brewguard Jeroboam extends Quargan the Crowned, Mighty Ukko's buffs (+1.5 each); Quargan the Crowned extends Brewguard Jeroboam, Mighty Ukko's buffs (+1.5 each); Folan Silverhart hits harder for each debuff Wallmaster Othorion, Lysanthir Beastbane, Mighty Ukko places (+1 each)
 - *Not covered:* HP Burn (Goes through Blight's Poison Cloud; Blight's decap damages burned heads)
 
-### Key 3, Hard: Searsha the Charred, Rector Drath, The Tin Woodman, Toragi the Frog, Coldheart, Gaellut, Son of the Pact
+### Key 3, Hard: Searsha the Charred, Rector Drath, The Tin Woodman, Toragi the Frog, Whisper, The Scarecrow
 - **Searsha the Charred** (Hydra 5★, awakened 0, lvl 9): Block Buffs, Hex, Decrease DEF, HP Burn
 - **Rector Drath** (Hydra 5★, awakened 1, lvl 60): Perfect Veil, Decrease ATK, Revive
 - **The Tin Woodman** (Hydra 4★, awakened 1, lvl 60): Dealer, Increase ATK, Ally Attack
 - **Toragi the Frog** (Hydra 3★, awakened 2, lvl 60): Provoke, Decrease ATK, Shield, Poison
-- **Coldheart** (Hydra 3★, awakened 4, lvl 60): Dealer, Poison, Decrease ACC, Enemy Max HP
-- **Gaellut, Son of the Pact** (Hydra 5★, awakened 0, lvl 1): Block Buffs, Decrease DEF, Cleanse, Shield
-- *Synergies:* The Tin Woodman's team-up attack makes Searsha the Charred, Rector Drath, Toragi the Frog, Gaellut, Son of the Pact use a debuffing A1 (+3 each); Searsha the Charred extends Rector Drath, Toragi the Frog, Coldheart, Gaellut, Son of the Pact's debuffs (+1.5 each); Coldheart's Poisons raise Toragi the Frog's Evade and get extended by him (+3)
-- *Not covered:* Weaken (Damage)
+- **Whisper** (Hydra 3★, awakened 3, lvl 50): Dealer, Decrease DEF, Weaken
+- **The Scarecrow** (Hydra 4★, awakened 3, lvl 44): Revive, Block Damage, Decrease ACC, Aura ACC
+- *Synergies:* The Tin Woodman's team-up attack makes Searsha the Charred, Rector Drath, Toragi the Frog, Whisper, The Scarecrow use a debuffing A1 (+3 each); The Scarecrow cuts cooldowns, so Searsha the Charred, Rector Drath, Toragi the Frog, Whisper's key skill comes back sooner (+2 each); Searsha the Charred extends Rector Drath, Toragi the Frog, Whisper's debuffs (+1.5 each); The Tin Woodman + The Scarecrow: Oz allies (Oz Unity; Tin Woodman takes 30% of their damage) (+2)
+- *Not covered:* Cleanse (Provoke from Suffering/Wrath, poisons from Blight, Fear from Torment)
 
 ## Demon Lord (killable, Quick Battle): Fahrakin the Fat, Tuhanarak, Rhazin Scarhide, Underpriest Brogni, Frozen Banshee
 - **Fahrakin the Fat** (Demon Lord 5★, awakened 4, lvl 9): Decrease DEF, Poison, HP Burn, Increase ATK, Ally Attack

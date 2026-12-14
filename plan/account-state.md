@@ -3,7 +3,7 @@
 As of 2026-12-06. Update this file when things change.
 
 ## Relics owned
-- The Cat's Gaze (legendary event relic, ignore DEF): **stays on Siegfrund**. It goes to the best account-wide nuker (user, 2026-12-14); Joan challenges once she's 60.
+- The Cat's Gaze (legendary event relic, ignore DEF): **move to Wallmaster Othorion** (2026-12-14). The user saw Siegfrund deal weak Hydra damage; Othorion has no built-in Ignore DEF.
 - Wand of Submission x3 (reflects hard CC; arena relic)
 
 ## Currencies and tokens

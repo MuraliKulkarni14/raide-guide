@@ -323,7 +323,9 @@ DEALERS = {
     "Fenax": "top single-target Hydra damage dealer, build to 60 (EPYRE Bibi, Hydra NM team, Nov 2026)",
     "The Cowardly Lion": "counterattack secondary DPS in the Hard preset (same video)",
     "Inquisitor Shamael": "single-target damage + Fear counter in the Hard preset (same video)",
-    "Siegfrund the Nephilim": "ATK hitter, Cat's Gaze holder (HellHades relic list)",
+    # Siegfrund removed 2026-12-14: in the user's own Hydra runs he was a weak damage dealer next to Folan, Othorion, Tin Woodman and Lion.
+    "Folan Silverhart": "strong Hydra damage in the user's own runs (2026-12-14); 6★ Crushing Rend ignores ~1% DEF per 40 boss levels (AyumiLove)",
+    "Wallmaster Othorion": "strong Hydra damage in the user's own runs (2026-12-14); ATK + 3.5% enemy Max HP hits, Hydra 5★ (AyumiLove)",
     "Ezio Auditore": "Assassin bonus damage + Decrease DEF + poisons (AyumiLove Hydra 5★)",
     "Geomancer": "HP Burn + reflected damage, Hydra 5★ (AyumiLove)",
 }
