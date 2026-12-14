@@ -26,6 +26,14 @@ Work from the top down. Food and silver go to one champion at a time, finished b
   - ACC debuffer
   - crit nuker: 100% crit rate, 100%+ crit damage, 180+ SPD
 
+## C2. Siegfrund rebuild: tank, not nuker (2026-12-14)
+Cat's Gaze has gone to Othorion, and your own Hydra runs say Siegfrund isn't your damage, so gear him to **stay alive**. HellHades has an "Alternate Form Tank" PvE mastery preset for him (page updated Apr 2026). His Alternate Form, with the revive-all, Block Damage and cleanse, only arrives when **he is the last one alive**, so he's worth what he survives.
+- **Stats:** HP and DEF on the gloves, chest and banner main stats; SPD boots; some RES. Drop crit rate and crit damage. They're the reason he feels paper-thin, because HellHades' default build is a crit nuker.
+- **Sets:** Regeneration (15% heal a turn) or Immortal, plus Lifesteal or Stoneskin. Keep it as a 5th gear preset.
+- **His kit already helps:** Stay the Blade blocks one fatal hit every 3 turns (heal 50%, full Turn Meter). Alternate Form takes 20% less skill damage.
+- **Masteries:** Defense + Support trees once the mastery screen arrives.
+- **Awakening** (0★ now) adds base stats. It's on the list after the Faction Wars level-ups.
+
 ## D. Parked (not now)
 - Fusion tokens: held at 3, no December swap.
 - Second copies: no investment.
