@@ -11,13 +11,19 @@ Then it names the owned champion that covers those roles (`pipeline/runs/<date>/
 is `pipeline/roles.py`, and its full output with every alternative is in `plan/role-teams.md`.
 
 ## Relics
-- **Cat's Gaze, rethought 2026-12-13: Armina now, Joan the Luminant once she's 60. Not Siegfrund any more.**
-  - HellHades relic tier list: "Best use: any non-HP-based direct damage dealer… going over 100% Ignore Defence has no benefit."
-  - **Why not Siegfrund:** Sacred Order is finished, so he's in no remaining Faction Wars crypt. His Rage of the Nephilim already ignores 50% DEF, so half the relic's job is done before it starts. Nightmare Hydra is cleared, so he no longer needs the extra damage there.
-  - **Armina** (Barbarians, ATK-based nuker, no built-in Ignore DEF, Faction Wars 5★): the next crypt is Barbarians (8 stars missing). Every stack of ignored DEF counts for her.
-  - **Joan the Luminant** (Banner Lords, ATK-based: every hit is (x + RES/1000) × ATK). Her Alternate Form is an AoE and counterattack nuker whose built-in Ignore DEF is only conditional (25% on counters, 35% against lower-RES targets). She leads the Banner Lords crypt and is Hydra 5★ and Arena 5★, which makes her the long-term holder.
-  - **Why not Folan:** at 6★ his Crushing Rend blessing ignores 1% DEF per 40 enemy levels on every hit (AyumiLove blessings page). That's ~31% on Hydra but only a few % against Faction Wars enemies. His crypt is done anyway.
-  - **Couldn't check:** whether moving a relic costs anything. If it's free like gear, move Cat's Gaze to whichever crypt's nuker you're running that day: Armina (Barbarians), Joan (Banner Lords), Kael or Coldheart (Dark Elves), Vallaryn (Undead), Whisper (Knights Revenant).
+- **Cat's Gaze: keep it on Siegfrund (decided 2026-12-14, account-wide).** The user's rule: the relic goes to the best nuker for the whole account, not to one crypt's nuker. That replaces the 2026-12-13 "Armina" note.
+  - HellHades relic tier list: "Best use: any non-HP-based direct damage dealer… going over 100% Ignore Defence has no benefit". It names Siegfrund under "Good on".
+  - AyumiLove ratings across 11 modes (Hydra, Demon Lord, Chimera, Faction Wars, Arena offence, the 4 Hard dungeons, Doom Tower floors, Iron Twins) for every ATK-based Legendary or Mythical owned:
+
+    | Champion | Total | 5★ in | Scaling | Built-in Ignore DEF |
+    |---|---|---|---|---|
+    | **Siegfrund** | **51** | 8 of 11 | pure ATK | 50%, on one skill only |
+    | Joan the Luminant | 47 | | (x + RES/1000) × ATK | only conditional |
+    | Wallmaster Othorion | 46 | | ATK, partly enemy Max HP | |
+    | Legate Teox | 43 | | | |
+    | Folan, Ezio | 41 each | | | both already have big built-in Ignore DEF (Crushing Rend; Ezio 35% plus a 100% hit) |
+
+  - **Challenger: Joan.** Once she's 60 and booked, she becomes the holder if she does the account's damage in more places than Siegfrund. Compare them then.
 
 ## Hydra — Nightmare first (user, 2026-12-07), then two Hard keys
 What the heads demand (HellHades head guides):

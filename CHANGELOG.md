@@ -99,3 +99,4 @@
 
 ## 2026-12-14
 - Corrected: skill tomes go to a random skill, so advice now names champions, not skills. New `plan/build-priority.md`, a single ordered queue: FW level-ups by crypt opening, tomes (Ukko → Theimios → Jeroboam → Skeletor; Mythical Siegfrund → Joan; Epic Thisbe), masteries and gear presets, parked items.
+- Cat's Gaze: stays on Siegfrund. The user's rule is the best account-wide nuker, so the Armina note is withdrawn. AyumiLove 11-mode total: Siegfrund 51, Joan 47, Othorion 46, Teox 43.
