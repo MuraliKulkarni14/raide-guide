@@ -1,4 +1,4 @@
-# Build priority — one queue (2026-12-14, updated 2026-12-21 from the Dec 20 recording)
+# Build priority — one queue (2026-12-14, updated 2026-12-21 from the Dec 20 recording, masteries included)
 
 Work from the top down. Food and silver go to one champion at a time, finished before the next.
 **Skill tomes level a random unmaxed skill** (user, 2026-12-14), so this list picks *champions* for tomes, not skills. A champion is worth tomes when most of their upgrades matter.
@@ -20,7 +20,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 - **Epic → Stonebound Thisbe.**
 
 ## C. Masteries and gear
-- Masteries are waiting on your mastery screen. Until then: nukers get the Offense tree (Warmaster or Helmsmasher), supports and revivers get Defense + Support.
+- Masteries read on 2026-12-21 (C1b). Rule of thumb: nukers get the Offense tree (Warmaster or Helmsmasher), supports and revivers get Defense + Support.
 - Gear swaps are free, so build **4 presets** and move them to whichever crypt is open (EPYRE Bibi's FW guide):
   - fast reviver
   - tanky support with 50k+ HP
@@ -35,14 +35,15 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 - **Wallmaster Othorion** (Cat's Gaze): SPD, ACC, ATK%, crit rate, crit damage; Slayer, Relentless, Reflex or Perception; masteries "General PvE nuke": Offense tree to **Helmsmasher**.
 - **Mighty Ukko:** SPD, ACC, HP%, DEF%; Perception, Speed, Stun, Regeneration or Bolster; HellHades' PvE masteries preset "Stun set".
 
-## C1b. Mastery order (scrolls are scarce: one champion at a time)
-1. **Othorion**: the Cat's Gaze nuker; Hydra, Demon Lord, Faction Wars, Spider Hard, floors.
-2. **Joan**: Banner Lords lead, Hydra 5★, Arena 5★.
-3. **Mighty Ukko**: Hydra Key 2 + Skinwalkers reviver.
-4. **Armina and Scyl** once they're 60 (Barbarians).
-5. **Theimios** (Hydra lead and Arena provoker).
-6. **Mina** once she's 60.
-Masteries already done are unknown, because the mastery screen hasn't been sent yet.
+## C1b. Mastery order (scrolls are scarce: one champion at a time; re-read from the Dec 20 recording, data/account-snapshots/2026-12-21-masteries.md)
+Already full: **Othorion** (Helmsmasher done), Folan, Ezio, Tin Woodman, Dorothy, Coldheart, Vestele, Teox and nine more. Nothing to do there.
+1. **Joan**: 0/15. Banner Lords lead, Hydra 5★, Arena 5★. Defense + Support for Base Form, or Offense if she's mostly nuking; one tree set has to serve both forms.
+2. **Mighty Ukko**: 0/15. Hydra Key 2 + Skinwalkers reviver ("Stun set").
+3. **Armina and Scyl** once they're 60 (Barbarians). Not opened on the mastery tab on Dec 20, so check them first.
+4. **Siegfrund**: 0/15, a maxed Mythical with nothing in his trees. Defense + Support makes him the tank the user wants in Hydra, and it also helps in dungeons and Faction Wars.
+5. **Theimios**: 0/15 (Hydra lead and Arena provoker).
+6. **Scarecrow** 8→15 (fully booked, half-mastered), then **Mina** once she's 60.
+Cheap finishes when scrolls are left over: Whisper 14/15, Aniri 13/15, Drath 13/15, Lion 12/15.
 
 ## C2. Siegfrund: keep his build, add a Hydra tank preset (revised 2026-12-14)
 The user says he's **fine in dungeons and Faction Wars**, but his damage isn't outstanding, and he's not tanky enough in Hydra. So:

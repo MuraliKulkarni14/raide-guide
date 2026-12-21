@@ -112,3 +112,7 @@
 - Dec 20 recording synced: Mina (Mythical) and Wurlim Frostking added (roster 215); awakenings Joan 1, Magnarr 5, Valeria 2 (OCR, checked by eye; Gemini's "awakening 1 for all" rejected). Kits fetched, role-teams regenerated.
 - Meta pass since Dec 13 (research/2026-12-21-weekly.md): Talent Tree live (core pins permanent; one alliance → Telerian League), Abyss Devourer fixes in March, Chimera rewards by total trials in spring.
 - build-priority: Mina after Joan for levels and Mythical tomes; Talent Tree section; Cat's Gaze still needs moving in game.
+
+## 2026-12-21 (masteries)
+- Read the mastery tab of every champion page in the Dec 20 recording: data/account-snapshots/2026-12-21-masteries.md.
+- Othorion is already fully mastered, so he leaves the mastery queue. New order in plan/build-priority.md C1b: Joan → Ukko → Armina/Scyl → Siegfrund (0/15, Defense + Support for the Hydra tank role) → Theimios → Scarecrow 8→15 → Mina.
