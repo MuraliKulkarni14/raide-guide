@@ -26,6 +26,22 @@ Work from the top down. Food and silver go to one champion at a time, finished b
   - ACC debuffer
   - crit nuker: 100% crit rate, 100%+ crit damage, 180+ SPD
 
+## C1. Builds for the champions at the top of the queue (HellHades champion pages, updated Apr 2026)
+- **Joan the Luminant**: the only Mythical left to book (Siegfrund is maxed). She switches forms herself, so save **two presets**:
+  - **Base Form (support):** SPD, HP%, DEF%, RES; Relentless, Regeneration, Righteous, Speed or Protection.
+  - **Alternate Form (nuker):** ATK%, RES, crit rate, crit damage, SPD; Merciless, Savage/Lethal or Cruel.
+  - RES feeds both her heals and her hits, so keep it high in either preset.
+- **Wallmaster Othorion** (Cat's Gaze): SPD, ACC, ATK%, crit rate, crit damage; Slayer, Relentless, Reflex or Perception; masteries "General PvE nuke": Offense tree to **Helmsmasher**.
+- **Mighty Ukko:** SPD, ACC, HP%, DEF%; Perception, Speed, Stun, Regeneration or Bolster; HellHades' PvE masteries preset "Stun set".
+
+## C1b. Mastery order (scrolls are scarce: one champion at a time)
+1. **Othorion**: the Cat's Gaze nuker; Hydra, Demon Lord, Faction Wars, Spider Hard, floors.
+2. **Joan**: Banner Lords lead, Hydra 5★, Arena 5★.
+3. **Mighty Ukko**: Hydra Key 2 + Skinwalkers reviver.
+4. **Armina and Scyl** once they're 60 (Barbarians).
+5. **Theimios** (Hydra lead and Arena provoker).
+Masteries already done are unknown, because the mastery screen hasn't been sent yet.
+
 ## C2. Siegfrund: keep his build, add a Hydra tank preset (revised 2026-12-14)
 The user says he's **fine in dungeons and Faction Wars**, but his damage isn't outstanding, and he's not tanky enough in Hydra. So:
 - **Leave his current gear alone** for dungeons and Faction Wars. It works.

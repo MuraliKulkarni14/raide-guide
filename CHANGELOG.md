@@ -104,3 +104,6 @@
 - Siegfrund rebuild: tank (HP/DEF, Regeneration), aimed at his last-one-standing Alternate Form revive (HellHades Alternate Form Tank preset). Added to build-priority.
 - Siegfrund: the user says he's fine in dungeons and FW. No rebuild; a Hydra-only tank preset instead. His damage grows with Mythical tomes and awakening.
 - Siegfrund's books maxed (user). Mythical tomes now go to Joan.
+
+## 2026-12-21
+- build-priority: HellHades builds for Joan (two presets), Othorion and Ukko; mastery order Othorion → Joan → Ukko → Armina/Scyl → Theimios. The Dec 20 recording couldn't be read (private on Drive).
