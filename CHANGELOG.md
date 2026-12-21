@@ -116,3 +116,6 @@
 ## 2026-12-21 (masteries)
 - Read the mastery tab of every champion page in the Dec 20 recording: data/account-snapshots/2026-12-21-masteries.md.
 - Othorion is already fully mastered, so he leaves the mastery queue. New order in plan/build-priority.md C1b: Joan → Ukko → Armina/Scyl → Siegfrund (0/15, Defense + Support for the Hydra tank role) → Theimios → Scarecrow 8→15 → Mina.
+
+## 2026-12-21 (Mina vs Mikage)
+- Lady Mikage (permanent Shadowkin Mythical fusion; the user has the pieces and a 3★ soul) added to the build queue behind Mina: levels A8, Mythical tomes after Mina, masteries after Mina. Sources: AyumiLove pages (Oct 2026), HellHades pages (Apr 2026).
