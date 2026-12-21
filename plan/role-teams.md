@@ -21,7 +21,7 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 - **Ezio Auditore** (Hydra 5★, awakened 5, lvl 60): Dealer, Decrease DEF, Poison
 - **Geomancer** (Hydra 5★, awakened 1, lvl 60): Dealer, Weaken, HP Burn, Decrease ACC
 - **Siegfrund the Nephilim** (Hydra 4★, awakened 0, lvl 60): Cleanse, Revive, Block Damage, Block Debuffs
-- **Searsha the Charred** (Hydra 5★, awakened 0, lvl 9): Block Buffs, Hex, Decrease DEF, HP Burn
+- **Searsha the Charred** (Hydra 5★, awakened 0, lvl 24): Block Buffs, Hex, Decrease DEF, HP Burn
 - *Synergies:* Siegfrund the Nephilim extends Stonebound Thisbe, Theimios the Everdrinker, Ezio Auditore, Geomancer, Searsha the Charred's debuffs (+1.5 each); Theimios the Everdrinker extends Stonebound Thisbe, Ezio Auditore, Geomancer, Searsha the Charred's debuffs (+1.5 each); Searsha the Charred extends Stonebound Thisbe, Theimios the Everdrinker, Ezio Auditore, Geomancer's debuffs (+1.5 each); Ezio Auditore's Poison Sensitivity makes Theimios the Everdrinker's Poison hit harder (+4); Ezio Auditore's Poisons raise Theimios the Everdrinker's Evade and get extended by him (+3); Theimios the Everdrinker gives Ezio Auditore's Poison extra ticks (+2); Geomancer + Searsha the Charred: only one HP Burn per enemy, so the second burner is wasted (-2)
 
 ### Key 2, Hard: Wallmaster Othorion, Brewguard Jeroboam, Folan Silverhart, Lysanthir Beastbane, Quargan the Crowned, Mighty Ukko
@@ -34,15 +34,14 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 - *Synergies:* Brewguard Jeroboam cuts cooldowns, so Wallmaster Othorion, Folan Silverhart, Lysanthir Beastbane, Quargan the Crowned, Mighty Ukko's key skill comes back sooner (+2 each); Brewguard Jeroboam extends Wallmaster Othorion, Folan Silverhart, Lysanthir Beastbane, Mighty Ukko's debuffs (+1.5 each); Folan Silverhart extends Wallmaster Othorion, Lysanthir Beastbane, Mighty Ukko's debuffs (+1.5 each); Brewguard Jeroboam extends Quargan the Crowned, Mighty Ukko's buffs (+1.5 each); Quargan the Crowned extends Brewguard Jeroboam, Mighty Ukko's buffs (+1.5 each); Folan Silverhart hits harder for each debuff Wallmaster Othorion, Lysanthir Beastbane, Mighty Ukko places (+1 each)
 - *Not covered:* HP Burn (Goes through Blight's Poison Cloud; Blight's decap damages burned heads)
 
-### Key 3, Hard: Searsha the Charred, Rector Drath, The Tin Woodman, Toragi the Frog, Whisper, The Scarecrow
-- **Searsha the Charred** (Hydra 5★, awakened 0, lvl 9): Block Buffs, Hex, Decrease DEF, HP Burn
+### Key 3, Hard: Searsha the Charred, Rector Drath, The Tin Woodman, Toragi the Frog, Whisper, Joan the Luminant
+- **Searsha the Charred** (Hydra 5★, awakened 0, lvl 24): Block Buffs, Hex, Decrease DEF, HP Burn
 - **Rector Drath** (Hydra 5★, awakened 1, lvl 60): Perfect Veil, Decrease ATK, Revive
 - **The Tin Woodman** (Hydra 4★, awakened 1, lvl 60): Dealer, Increase ATK, Ally Attack
 - **Toragi the Frog** (Hydra 3★, awakened 2, lvl 60): Provoke, Decrease ATK, Shield, Poison
 - **Whisper** (Hydra 3★, awakened 3, lvl 50): Dealer, Decrease DEF, Weaken
-- **The Scarecrow** (Hydra 4★, awakened 3, lvl 44): Revive, Block Damage, Decrease ACC, Aura ACC
-- *Synergies:* The Tin Woodman's team-up attack makes Searsha the Charred, Rector Drath, Toragi the Frog, Whisper, The Scarecrow use a debuffing A1 (+3 each); The Scarecrow cuts cooldowns, so Searsha the Charred, Rector Drath, Toragi the Frog, Whisper's key skill comes back sooner (+2 each); Searsha the Charred extends Rector Drath, Toragi the Frog, Whisper's debuffs (+1.5 each); The Tin Woodman + The Scarecrow: Oz allies (Oz Unity; Tin Woodman takes 30% of their damage) (+2)
-- *Not covered:* Cleanse (Provoke from Suffering/Wrath, poisons from Blight, Fear from Torment)
+- **Joan the Luminant** (Hydra 5★, awakened 1, lvl 31): Cleanse, Revive, Block Damage, Increase ATK
+- *Synergies:* The Tin Woodman's team-up attack makes Searsha the Charred, Rector Drath, Toragi the Frog, Whisper use a debuffing A1 (+3 each); Searsha the Charred extends Rector Drath, Toragi the Frog, Whisper's debuffs (+1.5 each)
 
 ## Demon Lord (killable, Quick Battle): Fahrakin the Fat, Tuhanarak, Rhazin Scarhide, Underpriest Brogni, Frozen Banshee
 - **Fahrakin the Fat** (Demon Lord 5★, awakened 4, lvl 9): Decrease DEF, Poison, HP Burn, Increase ATK, Ally Attack
@@ -52,24 +51,24 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 - **Frozen Banshee** (Demon Lord 5★, awakened 2, lvl 60): Poison, Poison Sensitivity, TM Boost
 - *Synergies:* Rhazin Scarhide's team-up attack makes Fahrakin the Fat, Tuhanarak, Underpriest Brogni, Frozen Banshee use a debuffing A1 (+3 each); Fahrakin the Fat's team-up attack makes Tuhanarak, Underpriest Brogni, Frozen Banshee use a debuffing A1 (+3 each); Frozen Banshee's Poison Sensitivity makes Fahrakin the Fat's Poison hit harder (+4); Fahrakin the Fat + Underpriest Brogni: only one HP Burn per enemy, so the second burner is wasted (-2)
 
-## Chimera: Siegfrund the Nephilim, Brewguard Jeroboam, Ruella, Fahrakin the Fat, The Scarecrow
-- **Siegfrund the Nephilim** (Chimera 4★, awakened 0, lvl 60): Block Debuffs, Revive, Cleanse, Block Damage, Heal
-- **Brewguard Jeroboam** (Chimera 3★, awakened 0, lvl 50): Shield, Cleanse, Cooldown Reset, Heal, Buff Extend, TM Boost
-- **Ruella** (Chimera 4★, awakened 1, lvl 40): Decrease DEF, Weaken, Increase ATK, TM Boost
-- **Fahrakin the Fat** (Chimera 4★, awakened 4, lvl 9): Decrease DEF, Increase ATK, Ally Attack
-- **The Scarecrow** (Chimera 4★, awakened 3, lvl 44): Revive, Cooldown Reset, Block Damage
-- *Synergies:* Brewguard Jeroboam cuts cooldowns, so Siegfrund the Nephilim, Ruella, Fahrakin the Fat, The Scarecrow's key skill comes back sooner (+2 each); The Scarecrow cuts cooldowns, so Siegfrund the Nephilim, Brewguard Jeroboam, Ruella, Fahrakin the Fat's key skill comes back sooner (+2 each); Brewguard Jeroboam extends Siegfrund the Nephilim, Ruella, Fahrakin the Fat, The Scarecrow's buffs (+1.5 each); Fahrakin the Fat's team-up attack makes The Scarecrow use a debuffing A1 (+3 each); Siegfrund the Nephilim extends Ruella, Fahrakin the Fat's debuffs (+1.5 each); Brewguard Jeroboam extends Ruella, Fahrakin the Fat's debuffs (+1.5 each)
+## Chimera: Joan the Luminant, Quargan the Crowned, Rhazin Scarhide, The Scarecrow, Dorothy Gale
+- **Joan the Luminant** (Chimera 4★, awakened 1, lvl 31): Revive, Cleanse, Block Damage, Heal, Increase ATK, TM Boost
+- **Quargan the Crowned** (Chimera 3★, awakened 0, lvl 14): Block Debuffs, Shield, Heal, Buff Extend, Increase ATK, Increase DEF
+- **Rhazin Scarhide** (Chimera 4★, awakened 0, lvl 50): Decrease DEF, Weaken, Ally Attack
+- **The Scarecrow** (Chimera 4★, awakened 3, lvl 42): Revive, Cooldown Reset, Block Damage
+- **Dorothy Gale** (Chimera 4★, awakened 5, lvl 60): Decrease DEF, Weaken
+- *Synergies:* The Scarecrow cuts cooldowns, so Joan the Luminant, Quargan the Crowned, Rhazin Scarhide, Dorothy Gale's key skill comes back sooner (+2 each); Rhazin Scarhide's team-up attack makes The Scarecrow, Dorothy Gale use a debuffing A1 (+3 each); Quargan the Crowned extends Joan the Luminant, The Scarecrow's buffs (+1.5 each); The Scarecrow + Dorothy Gale: Oz allies (Oz Unity; Tin Woodman takes 30% of their damage) (+2)
 
 ## Faction Wars, per crypt
 
 ### Banner Lords (14 owned): Joan the Luminant, Dorothy Gale, The Tin Woodman, Lady Annabelle, Giscard the Sigiled
-- **Joan the Luminant** (Faction Wars 5★, awakened 0): Nuker, TM Reduce, Heal, Revive, Cleanse, TM Boost, Increase ATK
+- **Joan the Luminant** (Faction Wars 5★, awakened 1, lvl 31): Nuker, TM Reduce, Heal, Revive, Cleanse, TM Boost, Increase ATK
 - **Dorothy Gale** (Faction Wars 5★, awakened 5, lvl 60): Crowd Control, Decrease DEF, Weaken, Buff Strip
 - **The Tin Woodman** (Faction Wars 5★, awakened 1, lvl 60): Nuker, Increase ATK
 - **Lady Annabelle** (Faction Wars 4★, awakened 3, lvl 60): Revive, Increase SPD
 - **Giscard the Sigiled** (Faction Wars 5★, awakened 0, lvl 23): Crowd Control, Shield, Increase ATK
 - *Synergies:* The Tin Woodman's team-up attack makes Dorothy Gale, Giscard the Sigiled use a debuffing A1 (+3 each); Dorothy Gale + The Tin Woodman: Oz allies (Oz Unity; Tin Woodman takes 30% of their damage) (+2)
-- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Joan the Luminant (level not read yet); Giscard the Sigiled 23→60
+- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Joan the Luminant 31→60; Giscard the Sigiled 23→60
 
 ### Barbarians (16 owned): Scyl of the Drakes, Armina, Tuhanarak, Fahrakin the Fat, High Khatun
 - **Scyl of the Drakes** (Faction Wars 5★, awakened 2, lvl 50): Crowd Control, TM Reduce, Heal, Revive, Increase SPD
@@ -90,14 +89,14 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 - *Not covered:* Cleanse (Survival)
 - *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Madame Serris 50→60; Crimson Helm 16→60
 
-### Demonspawn (10 owned): Alure, Fellhound, Peydma, Magnarr, Souldrinker
+### Demonspawn (10 owned): Alure, Fellhound, Magnarr, Peydma, Souldrinker
 - **Alure** (Faction Wars 5★, awakened 2, lvl 40): Nuker, Crowd Control, TM Reduce, Decrease DEF
 - **Fellhound** (Faction Wars 4★, awakened 4, lvl 50): Heal
+- **Magnarr** (Faction Wars 5★, awakened 5, lvl 22): Crowd Control, Decrease DEF
 - **Peydma** (Faction Wars 5★, awakened 0, lvl 9): Buff Strip
-- **Magnarr** (Faction Wars 5★, awakened 0, lvl 9): Crowd Control, Decrease DEF
 - **Souldrinker** (Faction Wars 4★, awakened 0, lvl 40): Nuker
 - *Not covered:* Revive (Survival); Cleanse (Survival)
-- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Alure 40→60; Peydma 9→50; Magnarr 9→60; Souldrinker 40→60
+- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Alure 40→60; Magnarr 22→60; Peydma 9→50; Souldrinker 40→60
 
 ### Dwarves (11 owned): Fodbor the Bard, Underpriest Brogni, Geomancer, Morag Bronzelock, Keeyra the Watcher
 - **Fodbor the Bard** (Faction Wars 4★, awakened 0, lvl 9): Nuker, Crowd Control, Decrease DEF, Buff Strip
@@ -109,7 +108,7 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 - *Not covered:* Revive (Survival)
 - *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Fodbor the Bard 9→60
 
-### Knights Revenant (18 owned): Dawncaller Sabitha, Skeletor, Skullcrown, Arix, Whisper
+### Knights Revenant (19 owned): Dawncaller Sabitha, Skeletor, Skullcrown, Arix, Whisper
 - **Dawncaller Sabitha** (Faction Wars 5★, awakened 0, lvl 50): Heal, Revive, Increase ATK
 - **Skeletor** (Faction Wars 4★, awakened 5, lvl 50): Crowd Control, TM Reduce, Buff Strip
 - **Skullcrown** (Faction Wars 4★, awakened 0): Nuker, Weaken
@@ -119,13 +118,13 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 - *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Dawncaller Sabitha 50→60; Skeletor 50→60; Skullcrown (level not read yet); Arix 50→60
 
 ### Orcs (10 owned): Gaellut, Son of the Pact, Zargala, Tagoar, Old Hermit Jorrg, Kreela Witch-Arm
-- **Gaellut, Son of the Pact** (Faction Wars 5★, awakened 0, lvl 1): Crowd Control, TM Reduce, Heal, Decrease DEF, Cleanse, Shield
+- **Gaellut, Son of the Pact** (Faction Wars 5★, awakened 0, lvl 23): Crowd Control, TM Reduce, Heal, Decrease DEF, Cleanse, Shield
 - **Zargala** (Faction Wars 4★, awakened 0, lvl 50): Nuker, Decrease DEF, Weaken
 - **Tagoar** (Faction Wars 4★, awakened 1, lvl 50): Heal, Revive, Increase SPD, Shield
 - **Old Hermit Jorrg** (Faction Wars 5★, awakened 0): TM Boost, Increase ATK
-- **Kreela Witch-Arm** (Faction Wars 5★, awakened 0, lvl 9): Crowd Control, Shield, Increase ATK
+- **Kreela Witch-Arm** (Faction Wars 5★, awakened 0, lvl 24): Crowd Control, Shield, Increase ATK
 - *Synergies:* Kreela Witch-Arm's team-up attack makes Gaellut, Son of the Pact, Zargala, Old Hermit Jorrg use a debuffing A1 (+3 each)
-- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Gaellut, Son of the Pact 1→60; Zargala 50→60; Tagoar 50→60; Old Hermit Jorrg (level not read yet); Kreela Witch-Arm 9→60
+- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Gaellut, Son of the Pact 23→60; Zargala 50→60; Tagoar 50→60; Old Hermit Jorrg (level not read yet); Kreela Witch-Arm 24→60
 
 ### Shadowkin (14 owned): Toragi the Frog, Hotatsu, Kinagashi, Nogoryo, Fenshi
 - **Toragi the Frog** (Faction Wars 5★, awakened 2, lvl 60): Crowd Control, Shield
@@ -146,14 +145,14 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 - *Synergies:* Bowf the Rancid extends The Cowardly Lion, Yuzan the Marooned, Mighty Ukko's buffs (+1.5 each); The Cowardly Lion's Counterattack makes Mighty Ukko hit back with a debuffing A1 (+2 each)
 - *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Mighty Ukko 50→60; Fayne (level not read yet)
 
-### Undead Hordes (17 owned): Nethril, Mausoleum Mage, The Scarecrow, Anax, Vogoth
-- **Nethril** (Faction Wars 5★, awakened 0, lvl 9): Nuker, Crowd Control, TM Reduce
+### Undead Hordes (18 owned): Blood Marchioness Mina, Mausoleum Mage, The Scarecrow, Anax, Vogoth
+- **Blood Marchioness Mina** (Faction Wars 5★, awakened 0): Nuker, Crowd Control, TM Reduce, Heal, Buff Strip
 - **Mausoleum Mage** (Faction Wars 5★, awakened 0, lvl 40): Heal, Cleanse, TM Boost, Increase ATK, Block Debuffs
-- **The Scarecrow** (Faction Wars 4★, awakened 3, lvl 44): Revive
+- **The Scarecrow** (Faction Wars 4★, awakened 3, lvl 42): Revive
 - **Anax** (Faction Wars 4★, awakened 1, lvl 50): Decrease DEF, Weaken
 - **Vogoth** (Faction Wars 5★, awakened 2, lvl 50): Crowd Control, Heal
-- *Synergies:* The Scarecrow cuts cooldowns, so Anax, Vogoth's key skill comes back sooner (+2 each); Vogoth extends Nethril, Anax's debuffs (+1.5 each)
-- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Nethril 9→60; Mausoleum Mage 40→50; The Scarecrow 44→60; Vogoth 50→60
+- *Synergies:* The Scarecrow cuts cooldowns, so Anax, Vogoth's key skill comes back sooner (+2 each); Vogoth extends Blood Marchioness Mina, Anax's debuffs (+1.5 each); Blood Marchioness Mina hits harder for each debuff Anax, Vogoth places (+1 each)
+- *To level (Bibi: nuker, CC and reviver at 60, the rest 50):* Blood Marchioness Mina (level not read yet); Mausoleum Mage 40→50; The Scarecrow 42→60; Vogoth 50→60
 
 ## Best priority mode per champion (AyumiLove stars, 4★+)
 
@@ -169,6 +168,7 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 | Armina | 3 | 2 | 2 | 5 | Decrease DEF |
 | Bellower | 3 | 3 | 3 | 5 | Decrease DEF, Decrease ATK |
 | Blizaar the Howler | 3 | 4 | 3 | 5 | Cleanse |
+| Blood Marchioness Mina | 4 | 4 | 4 | 5 | Decrease ATK |
 | Bovos Sharphorn | 2 | 5 | 3 | 4 | Cleanse |
 | Brewguard Jeroboam | 5 | 3 | 3 | 5 | Provoke, Cleanse, Shield, Cooldown Reset |
 | Broadmaw | 2 | 3 | 3 | 5 |  |
@@ -325,6 +325,7 @@ required roles, plus 3 points per AyumiLove star for that mode. Treat these as a
 | Vallaryn the Equalizer | 3 | 3 | 3 | 4 | Weaken |
 | Weregren Suncursed | 2 | 1 | 2 | 4 |  |
 | Whisper | 3 | 4 | 4 | 4 | Decrease DEF, Weaken |
+| Wurlim Frostking | 3 | 3 | 4 | 4 | Decrease ATK |
 | Wyrennon the Silken | 3 | 4 | 3 | 4 | Decrease ATK, Revive |
 | Yuzan the Marooned | 2 | 2 | 3 | 4 | Cleanse, Block Debuffs |
 | Zargala | 3 | 3 | 3 | 4 | Decrease DEF, Weaken |

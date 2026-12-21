@@ -1,0 +1,534 @@
+{
+ "champions": [
+  {
+   "name": "Siegfrund the Nephilim",
+   "rarity": "Mythical",
+   "rank": 6,
+   "level": 60,
+   "awakening": 1,
+   "seen_at": "00:20"
+  },
+  {
+   "name": "Folan Silverhart",
+   "rarity": "Legendary",
+   "rank": 6,
+   "level": 60,
+   "awakening": 1,
+   "seen_at": "00:41"
+  },
+  {
+   "name": "The Cowardly Lion",
+   "rarity": "Legendary",
+   "rank": 6,
+   "level": 60,
+   "awakening": 1,
+   "seen_at": "00:56"
+  },
+  {
+   "name": "Dorothy Gale",
+   "rarity": "Legendary",
+   "rank": 6,
+   "level": 60,
+   "awakening": 1,
+   "seen_at": "01:13"
+  },
+  {
+   "name": "Ezio Auditore",
+   "rarity": "Legendary",
+   "rank": 6,
+   "level": 60,
+   "awakening": 1,
+   "seen_at": "01:25"
+  },
+  {
+   "name": "Khamir Scald-eye",
+   "rarity": "Legendary",
+   "rank": 6,
+   "level": 60,
+   "seen_at": "01:33"
+  },
+  {
+   "name": "Tuhanarak",
+   "rarity": "Legendary",
+   "rank": 6,
+   "level": 60,
+   "seen_at": "01:35"
+  },
+  {
+   "name": "Pythion",
+   "rarity": "Legendary",
+   "rank": 6,
+   "level": 60,
+   "seen_at": "01:36"
+  },
+  {
+   "name": "The Tin Woodman",
+   "rarity": "Legendary",
+   "rank": 6,
+   "level": 60,
+   "seen_at": "01:38"
+  },
+  {
+   "name": "Vestele Riverthorn",
+   "rarity": "Legendary",
+   "rank": 6,
+   "level": 60,
+   "seen_at": "01:39"
+  },
+  {
+   "name": "Wallmaster Othorion",
+   "rarity": "Legendary",
+   "rank": 6,
+   "level": 60,
+   "seen_at": "01:40"
+  },
+  {
+   "name": "Talenna Soulseer",
+   "rarity": "Legendary",
+   "rank": 6,
+   "level": 60,
+   "seen_at": "01:55"
+  },
+  {
+   "name": "Legate Teox",
+   "rarity": "Legendary",
+   "rank": 6,
+   "level": 60,
+   "seen_at": "01:59"
+  },
+  {
+   "name": "Underpriest Brogni",
+   "rarity": "Legendary",
+   "rank": 6,
+   "level": 60,
+   "seen_at": "02:03"
+  },
+  {
+   "name": "Skeuramis",
+   "rarity": "Epic",
+   "rank": 6,
+   "level": 60,
+   "empowerment": 4,
+   "seen_at": "02:06"
+  },
+  {
+   "name": "Toragi the Frog",
+   "rarity": "Epic",
+   "rank": 6,
+   "level": 60,
+   "empowerment": 1,
+   "seen_at": "02:08"
+  },
+  {
+   "name": "Lady Annabelle",
+   "rarity": "Epic",
+   "rank": 6,
+   "level": 60,
+   "seen_at": "02:11"
+  },
+  {
+   "name": "Godseeker Aniri",
+   "rarity": "Epic",
+   "rank": 6,
+   "level": 60,
+   "empowerment": 4,
+   "seen_at": "02:13"
+  },
+  {
+   "name": "Maneater",
+   "rarity": "Epic",
+   "rank": 6,
+   "level": 60,
+   "empowerment": 1,
+   "seen_at": "02:16"
+  },
+  {
+   "name": "Geomancer",
+   "rarity": "Epic",
+   "rank": 6,
+   "level": 60,
+   "empowerment": 1,
+   "seen_at": "02:18"
+  },
+  {
+   "name": "Rector Drath",
+   "rarity": "Epic",
+   "rank": 6,
+   "level": 60,
+   "empowerment": 4,
+   "seen_at": "02:20"
+  },
+  {
+   "name": "Siegehulk",
+   "rarity": "Epic",
+   "rank": 6,
+   "level": 60,
+   "empowerment": 1,
+   "seen_at": "02:23"
+  },
+  {
+   "name": "Coldheart",
+   "rarity": "Rare",
+   "rank": 6,
+   "level": 60,
+   "empowerment": 1,
+   "seen_at": "02:27"
+  },
+  {
+   "name": "Duedan the Runic",
+   "rarity": "Epic",
+   "rank": 5,
+   "level": 50,
+   "seen_at": "02:30"
+  },
+  {
+   "name": "The Scarecrow",
+   "rarity": "Legendary",
+   "rank": 6,
+   "level": 42,
+   "awakening": 1,
+   "seen_at": "02:32"
+  },
+  {
+   "name": "Joan the Luminant",
+   "rarity": "Mythical",
+   "rank": 6,
+   "level": 31,
+   "awakening": 1,
+   "seen_at": "02:35"
+  },
+  {
+   "name": "Mighty Ukko",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 50,
+   "awakening": 1,
+   "seen_at": "02:50"
+  },
+  {
+   "name": "Whisper",
+   "rarity": "Epic",
+   "rank": 5,
+   "level": 50,
+   "awakening": 1,
+   "seen_at": "02:56"
+  },
+  {
+   "name": "Skraank",
+   "rarity": "Epic",
+   "rank": 5,
+   "level": 50,
+   "seen_at": "03:00"
+  },
+  {
+   "name": "Criodan the Blue",
+   "rarity": "Epic",
+   "rank": 5,
+   "level": 50,
+   "seen_at": "03:01"
+  },
+  {
+   "name": "Stonebound Thisbe",
+   "rarity": "Epic",
+   "rank": 5,
+   "level": 50,
+   "seen_at": "03:04"
+  },
+  {
+   "name": "Theimios the Everdrinker",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 50,
+   "awakening": 1,
+   "seen_at": "03:09"
+  },
+  {
+   "name": "Wyrennon the Silken",
+   "rarity": "Epic",
+   "rank": 5,
+   "level": 50,
+   "awakening": 1,
+   "seen_at": "03:12"
+  },
+  {
+   "name": "Teodor the Savant",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 50,
+   "awakening": 1,
+   "seen_at": "03:16"
+  },
+  {
+   "name": "Jintoro",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 32,
+   "seen_at": "03:23"
+  },
+  {
+   "name": "Hephraak",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 31,
+   "seen_at": "03:25"
+  },
+  {
+   "name": "Keberon the Underflame",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 30,
+   "seen_at": "03:28"
+  },
+  {
+   "name": "Searsha the Charred",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 24,
+   "awakening": 1,
+   "seen_at": "03:32"
+  },
+  {
+   "name": "Gaellut, Son of the Pact",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 23,
+   "awakening": 1,
+   "seen_at": "03:36"
+  },
+  {
+   "name": "Lady Kimi",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 23,
+   "awakening": 1,
+   "seen_at": "03:39"
+  },
+  {
+   "name": "Magnarr",
+   "rarity": "Epic",
+   "rank": 5,
+   "level": 22,
+   "awakening": 1,
+   "seen_at": "03:41"
+  },
+  {
+   "name": "Korugar Death-Bell",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 24,
+   "awakening": 1,
+   "seen_at": "04:06"
+  },
+  {
+   "name": "Mighty Ukko",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 24,
+   "awakening": 1,
+   "seen_at": "04:08"
+  },
+  {
+   "name": "Khamir Scald-eye",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 24,
+   "awakening": 1,
+   "seen_at": "04:10"
+  },
+  {
+   "name": "Elegaius",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 24,
+   "awakening": 1,
+   "seen_at": "04:11"
+  },
+  {
+   "name": "Kreela Witch-Arm",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 24,
+   "awakening": 1,
+   "seen_at": "04:12"
+  },
+  {
+   "name": "Nethril",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 24,
+   "awakening": 1,
+   "seen_at": "04:13"
+  },
+  {
+   "name": "Valeria",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 23,
+   "awakening": 1,
+   "seen_at": "04:14"
+  },
+  {
+   "name": "Tekteon Fissureflesh",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 22,
+   "awakening": 1,
+   "seen_at": "04:18"
+  },
+  {
+   "name": "Visix the Unbowed",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 22,
+   "awakening": 1,
+   "seen_at": "04:21"
+  },
+  {
+   "name": "Wurlim Frostking",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 22,
+   "awakening": 1,
+   "seen_at": "04:24"
+  },
+  {
+   "name": "Pelagus the Wavewalker",
+   "rarity": "Legendary",
+   "rank": 5,
+   "level": 22,
+   "awakening": 1,
+   "seen_at": "04:27"
+  },
+  {
+   "name": "Blood Marchioness Mina",
+   "rarity": "Mythical",
+   "rank": 6,
+   "level": 1,
+   "awakening": 1,
+   "seen_at": "04:39"
+  }
+ ],
+ "relics": [
+  {
+   "relic": "The Cat's Gaze",
+   "holder": "Siegfrund the Nephilim"
+  },
+  {
+   "relic": "Irethi Coronet",
+   "holder": "Folan Silverhart"
+  },
+  {
+   "relic": "Gilded Dragonstone",
+   "holder": "The Cowardly Lion"
+  },
+  {
+   "relic": "Molten Deathbell",
+   "holder": "Dorothy Gale"
+  },
+  {
+   "relic": "Malefic Talon",
+   "holder": "Ezio Auditore"
+  },
+  {
+   "relic": "Journal of Necrotos",
+   "holder": "Khamir Scald-eye"
+  },
+  {
+   "relic": "Gilded Pinion",
+   "holder": "Tuhanarak"
+  },
+  {
+   "relic": "Journal of Necrotos",
+   "holder": "Pythion"
+  },
+  {
+   "relic": "Gilded Dragonstone",
+   "holder": "The Tin Woodman"
+  },
+  {
+   "relic": "Malefic Talon",
+   "holder": "Vestele Riverthorn"
+  },
+  {
+   "relic": "Malefic Talon",
+   "holder": "Wallmaster Othorion"
+  },
+  {
+   "relic": "Journal of Necrotos",
+   "holder": "Talenna Soulseer"
+  },
+  {
+   "relic": "Malefic Talon",
+   "holder": "Legate Teox"
+  },
+  {
+   "relic": "Golden Elixir",
+   "holder": "Underpriest Brogni"
+  },
+  {
+   "relic": "Golden Elixir",
+   "holder": "Skeuramis"
+  },
+  {
+   "relic": "Golden Elixir",
+   "holder": "Toragi the Frog"
+  },
+  {
+   "relic": "Gilded Dragonstone",
+   "holder": "Lady Annabelle"
+  },
+  {
+   "relic": "Journal of Necrotos",
+   "holder": "Godseeker Aniri"
+  },
+  {
+   "relic": "Golden Elixir",
+   "holder": "Geomancer"
+  },
+  {
+   "relic": "Malefic Talon",
+   "holder": "Coldheart"
+  },
+  {
+   "relic": "Golden Elixir",
+   "holder": "Duedan the Runic"
+  },
+  {
+   "relic": "Hand of Uncreation",
+   "holder": "The Scarecrow"
+  }
+ ],
+ "screens": [
+  "bastion",
+  "player profile",
+  "quests",
+  "tavern",
+  "champion roster",
+  "champion detail",
+  "relic storage"
+ ],
+ "unclear": [
+  "exact star levels of unawakened sub-50 champions not explicitly shown"
+ ],
+ "model": "gemini-3.6-flash",
+ "usage": {
+  "promptTokenCount": 93746,
+  "candidatesTokenCount": 4156,
+  "totalTokenCount": 103906,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 93456
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 290
+   }
+  ],
+  "thoughtsTokenCount": 6004,
+  "serviceTier": "standard"
+ },
+ "source_files": [
+  "1cUL-Mzu8kU8whPVeAlBZ-WSiPUHc7QBF-screen-20261220-213736.mp4"
+ ]
+}

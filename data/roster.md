@@ -2,12 +2,13 @@
 
 From the 2026-12-06 recording, plus Visix; 10 Epics the first pass missed were added on 2026-12-07 from the header read. Stats removed 2026-12-07 at the user's request (in git history). Awakening (red stars) from `data/account-snapshots/2026-12-07-collection.md`, shown as ★n.
 
-## Mythical (2)
+## Mythical (3)
 
 - Siegfrund the Nephilim (Sacred Order)
 - Joan the Luminant (Banner Lords) — new, 2026-12-11
+- Blood Marchioness Mina (Undead Hordes) — new, seen 2026-12-20
 
-## Legendary (42)
+## Legendary (43)
 
 - Arix (Knights Revenant)
 - Blizaar the Howler (Ogryn Tribes)
@@ -43,6 +44,7 @@ From the 2026-12-06 recording, plus Visix; 10 Epics the first pass missed were a
 - The Tin Woodman (Banner Lords, ★1 awakened)
 - Theimios the Everdrinker (Argonites)
 - Pelagus the Wavewalker (Argonites) — new pull, 2026-12-07
+- Wurlim Frostking (Knights Revenant) — new, seen 2026-12-20
 - Tuhanarak (Barbarians, ★1 awakened)
 - Underpriest Brogni (Dwarves)
 - Valeria (Barbarians)

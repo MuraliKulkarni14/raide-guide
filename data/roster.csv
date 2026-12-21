@@ -1,6 +1,7 @@
 Name,Rarity,Faction,Copies,Awakening
 Siegfrund the Nephilim,Mythical,Sacred Order,1,0
-Joan the Luminant,Mythical,Banner Lords,1,0
+Joan the Luminant,Mythical,Banner Lords,1,1
+Blood Marchioness Mina,Mythical,Undead Hordes,1,0
 Arix,Legendary,Knights Revenant,1,0
 Blizaar the Howler,Legendary,Ogryn Tribes,1,0
 Brewguard Jeroboam,Legendary,Ogryn Tribes,1,0
@@ -36,10 +37,10 @@ The Tin Woodman,Legendary,Banner Lords,1,1
 Theimios the Everdrinker,Legendary,Argonites,1,0
 Tuhanarak,Legendary,Barbarians,1,1
 Underpriest Brogni,Legendary,Dwarves,1,0
-Valeria,Legendary,Barbarians,1,0
+Valeria,Legendary,Barbarians,1,2
 Vallaryn the Equalizer,Legendary,Undead Hordes,1,5
 Vestele Riverthorn,Legendary,Sylvan Watchers,1,1
-Visix the Unbowed,Legendary,Dark Elves,1,
+Visix the Unbowed,Legendary,Dark Elves,1,0
 Wallmaster Othorion,Legendary,High Elves,1,1
 Yakarl the Scourge,Legendary,Barbarians,1,0
 Anax,Epic,Undead Hordes,1,1
@@ -142,7 +143,7 @@ Lady Etessa,Epic or Rare,,2,0
 Lich,Epic or Rare,,1,0
 Locwain,Epic or Rare,,2,0
 Lordly Legionary,Epic or Rare,,3,0
-Magnarr,Epic or Rare,,1,0
+Magnarr,Epic or Rare,,1,5
 Malkith Bloodflock,Epic or Rare,,1,0
 Marksman,Epic or Rare,,1,0
 Masamoto,Epic or Rare,,1,3
@@ -212,3 +213,4 @@ Alika,Epic,Barbarians,1,0
 Old Hermit Jorrg,Epic,Orcs,1,0
 Frostbringer,Epic,Sacred Order,1,0
 Pelagus the Wavewalker,Legendary,Argonites,1,0
+Wurlim Frostking,Legendary,Knights Revenant,1,0

@@ -107,3 +107,8 @@
 
 ## 2026-12-21
 - build-priority: HellHades builds for Joan (two presets), Othorion and Ukko; mastery order Othorion → Joan → Ukko → Armina/Scyl → Theimios. The Dec 20 recording couldn't be read (private on Drive).
+
+## 2026-12-21
+- Dec 20 recording synced: Mina (Mythical) and Wurlim Frostking added (roster 215); awakenings Joan 1, Magnarr 5, Valeria 2 (OCR, checked by eye; Gemini's "awakening 1 for all" rejected). Kits fetched, role-teams regenerated.
+- Meta pass since Dec 13 (research/2026-12-21-weekly.md): Talent Tree live (core pins permanent; one alliance → Telerian League), Abyss Devourer fixes in March, Chimera rewards by total trials in spring.
+- build-priority: Mina after Joan for levels and Mythical tomes; Talent Tree section; Cat's Gaze still needs moving in game.

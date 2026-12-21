@@ -11,6 +11,13 @@
   "rarity": "Mythical",
   "faction": "Banner Lords",
   "copies": 1,
+  "awakening": 1
+ },
+ {
+  "name": "Blood Marchioness Mina",
+  "rarity": "Mythical",
+  "faction": "Undead Hordes",
+  "copies": 1,
   "awakening": 0
  },
  {
@@ -263,7 +270,7 @@
   "rarity": "Legendary",
   "faction": "Barbarians",
   "copies": 1,
-  "awakening": 0
+  "awakening": 2
  },
  {
   "name": "Vallaryn the Equalizer",
@@ -284,7 +291,7 @@
   "rarity": "Legendary",
   "faction": "Dark Elves",
   "copies": 1,
-  "awakening": null
+  "awakening": 0
  },
  {
   "name": "Wallmaster Othorion",
@@ -1005,7 +1012,7 @@
   "rarity": "Epic or Rare",
   "faction": "",
   "copies": 1,
-  "awakening": 0
+  "awakening": 5
  },
  {
   "name": "Malkith Bloodflock",
@@ -1487,6 +1494,13 @@
   "name": "Pelagus the Wavewalker",
   "rarity": "Legendary",
   "faction": "Argonites",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Wurlim Frostking",
+  "rarity": "Legendary",
+  "faction": "Knights Revenant",
   "copies": 1,
   "awakening": 0
  }

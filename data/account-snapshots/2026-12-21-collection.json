@@ -1,0 +1,578 @@
+{
+ "source": "1cUL-Mzu8kU8whPVeAlBZ-WSiPUHc7QBF-screen-20261220-213736.mp4",
+ "method": "header OCR + star colours",
+ "legend": "red star = awakening, pink = ascension, gold = rank; copies sorted by level, first = main copy",
+ "champions": {
+  "Siegfrund the Nephilim": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 0,
+    "ascension": 6,
+    "stars": "PPPPPP",
+    "frames": 66,
+    "t": 20.17
+   }
+  ],
+  "Folan Silverhart": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 6,
+    "ascension": 6,
+    "stars": "RRRRRR",
+    "frames": 90,
+    "t": 41.17
+   }
+  ],
+  "The Cowardly Lion": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 5,
+    "ascension": 6,
+    "stars": "RRRRRP",
+    "frames": 76,
+    "t": 60.67
+   }
+  ],
+  "Dorothy Gale": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 5,
+    "ascension": 6,
+    "stars": "RRRRRP",
+    "frames": 24,
+    "t": 75.83
+   }
+  ],
+  "Ezio Auditore": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 5,
+    "ascension": 6,
+    "stars": "RRRRRP",
+    "frames": 12,
+    "t": 91.5
+   }
+  ],
+  "Khamir Scald-eye": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 3,
+    "ascension": 6,
+    "stars": "RRRPPP",
+    "frames": 10,
+    "t": 105.5
+   },
+   {
+    "level": 24,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 6,
+    "t": 250.0
+   }
+  ],
+  "Tuhanarak": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 5,
+    "t": 107.17
+   }
+  ],
+  "Pythion": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 10,
+    "t": 108.0
+   }
+  ],
+  "The Tin Woodman": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 8,
+    "t": 97.67
+   }
+  ],
+  "Vestele Riverthorn": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 9,
+    "t": 111.33
+   }
+  ],
+  "Wallmaster Othorion": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 17,
+    "t": 100.33
+   }
+  ],
+  "Talenna Soulseer": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 25,
+    "t": 115.0
+   }
+  ],
+  "Legate Teox": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 22,
+    "t": 119.17
+   }
+  ],
+  "Underpriest Brogni": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 0,
+    "ascension": 6,
+    "stars": "PPPPPP",
+    "frames": 17,
+    "t": 122.83
+   }
+  ],
+  "Skeuramis": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 5,
+    "ascension": 6,
+    "stars": "RRRRRP",
+    "frames": 17,
+    "t": 125.67
+   }
+  ],
+  "Toragi the Frog": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 2,
+    "ascension": 6,
+    "stars": "RRPPPP",
+    "frames": 6,
+    "t": 128.5
+   }
+  ],
+  "Lady Annabelle": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 3,
+    "ascension": 6,
+    "stars": "RRRPPP",
+    "frames": 14,
+    "t": 131.0
+   }
+  ],
+  "Godseeker Aniri": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 14,
+    "t": 133.33
+   }
+  ],
+  "Maneater": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 8,
+    "t": 136.5
+   }
+  ],
+  "Geomancer": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 14,
+    "t": 137.83
+   }
+  ],
+  "Rector Drath": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 16,
+    "t": 140.17
+   }
+  ],
+  "Siegehulk": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 13,
+    "t": 144.67
+   }
+  ],
+  "Coldheart": [
+   {
+    "level": 60,
+    "rank": 6,
+    "awakening": 4,
+    "ascension": 6,
+    "stars": "RRRRPP",
+    "frames": 10,
+    "t": 148.0
+   }
+  ],
+  "Duedan the Runic": [
+   {
+    "level": 50,
+    "rank": 6,
+    "awakening": 3,
+    "ascension": 6,
+    "stars": "RRRPPP",
+    "frames": 12,
+    "t": 149.67
+   }
+  ],
+  "The Scarecrow": [
+   {
+    "level": 42,
+    "rank": 6,
+    "awakening": 3,
+    "ascension": 6,
+    "stars": "RRRPPP",
+    "frames": 24,
+    "t": 165.67
+   }
+  ],
+  "Joan the Luminant": [
+   {
+    "level": 31,
+    "rank": 6,
+    "awakening": 1,
+    "ascension": 6,
+    "stars": "RPPPPP",
+    "frames": 63,
+    "t": 155.17
+   }
+  ],
+  "Mighty Ukko": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 5,
+    "stars": "PPPPP",
+    "frames": 18,
+    "t": 170.5
+   },
+   {
+    "level": 24,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 11,
+    "t": 248.17
+   }
+  ],
+  "Whisper": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 3,
+    "ascension": 5,
+    "stars": "RRRPP",
+    "frames": 22,
+    "t": 176.0
+   }
+  ],
+  "Skraank": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 1,
+    "ascension": 5,
+    "stars": "RPPPP",
+    "frames": 10,
+    "t": 179.67
+   }
+  ],
+  "Criodan the Blue": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 1,
+    "ascension": 5,
+    "stars": "RPPPP",
+    "frames": 13,
+    "t": 181.33
+   }
+  ],
+  "Stonebound Thisbe": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 1,
+    "ascension": 5,
+    "stars": "RPPPP",
+    "frames": 31,
+    "t": 183.5
+   }
+  ],
+  "Theimios the Everdrinker": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 2,
+    "stars": "PPYYY",
+    "frames": 21,
+    "t": 188.67
+   }
+  ],
+  "Wyrennon the Silken": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 1,
+    "ascension": 1,
+    "stars": "RYYYY",
+    "frames": 21,
+    "t": 192.17
+   }
+  ],
+  "Teodor the Savant": [
+   {
+    "level": 50,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 1,
+    "stars": "PYYYY",
+    "frames": 43,
+    "t": 195.67
+   }
+  ],
+  "Jintoro": [
+   {
+    "level": 32,
+    "rank": 5,
+    "awakening": 3,
+    "ascension": 3,
+    "stars": "RRRYY",
+    "frames": 6,
+    "t": 202.83
+   }
+  ],
+  "Hephraak": [
+   {
+    "level": 31,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 18,
+    "t": 205.0
+   }
+  ],
+  "Keberon the Underflame": [
+   {
+    "level": 30,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 3,
+    "stars": "PPPYY",
+    "frames": 26,
+    "t": 208.0
+   }
+  ],
+  "Searsha the Charred": [
+   {
+    "level": 24,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 22,
+    "t": 212.33
+   }
+  ],
+  "Gaellut, Son of the Pact": [
+   {
+    "level": 23,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 16,
+    "t": 216.0
+   }
+  ],
+  "Lady Kimi": [
+   {
+    "level": 23,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 14,
+    "t": 218.67
+   }
+  ],
+  "Magnarr": [
+   {
+    "level": 22,
+    "rank": 5,
+    "awakening": 5,
+    "ascension": 5,
+    "stars": "RRRRR",
+    "frames": 69,
+    "t": 234.17
+   }
+  ],
+  "Korugar Death-Bell": [
+   {
+    "level": 24,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 15,
+    "t": 245.67
+   }
+  ],
+  "Elegaius": [
+   {
+    "level": 24,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 4,
+    "t": 251.33
+   }
+  ],
+  "Kreela Witch-Arm": [
+   {
+    "level": 24,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 6,
+    "t": 252.33
+   }
+  ],
+  "Nethril": [
+   {
+    "level": 24,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 6,
+    "t": 253.33
+   }
+  ],
+  "Valeria": [
+   {
+    "level": 23,
+    "rank": 5,
+    "awakening": 2,
+    "ascension": 5,
+    "stars": "RRPPP",
+    "frames": 6,
+    "t": 254.33
+   }
+  ],
+  "Tekteon Fissureflesh": [
+   {
+    "level": 22,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 20,
+    "t": 257.83
+   }
+  ],
+  "Visix the Unbowed": [
+   {
+    "level": 22,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 15,
+    "t": 261.17
+   }
+  ],
+  "Pelagus the Wavewalker": [
+   {
+    "level": 22,
+    "rank": 5,
+    "awakening": 0,
+    "ascension": 0,
+    "stars": "YYYYY",
+    "frames": 25,
+    "t": 267.0
+   }
+  ]
+ },
+ "unmatched": [
+  {
+   "name": "Wurlim Frostking",
+   "level": 22,
+   "stars": "YYYYY",
+   "t": 263.67
+  },
+  {
+   "name": "Blood Marchioness Mina",
+   "level": 1,
+   "stars": "YYYYYY",
+   "t": 279.33
+  }
+ ]
+}
