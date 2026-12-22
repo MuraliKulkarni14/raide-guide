@@ -125,3 +125,6 @@
 - Queue: Mina moved to hold (no tomes or masteries). Scarecrow and Vogoth lead the Undead levels; Mikage is next for Mythical tomes after Joan.
 - Not checked: Ja3's Dec 14 arena list and ASH's Sept list (the video reader timed out).
 - HellHades ratings are readable: `https://hellhades.com/wp-json/hh-api/v3/raid/ratings/<post id>` (id is in the champion page's `wp-json/wp/v2/champions/<id>` link). Overall 1-10: Mina 9 / 9, Mikage 10 / 9 (base / alternate); clan boss 8 / 8 vs 10 / 6; Hydra 8 / 8 vs 10 / 7. AyumiLove's stars look like these numbers halved, so the two sites aren't independent evidence. The sites like Mina; the hands-on reviewers don't. Mina stays on hold.
+
+## 2026-12-22 (Siegfrund masteries)
+- Siegfrund goes first in the mastery queue with HellHades' "Wave Nuker" setup (Offense to Helmsmasher + Defense). The earlier Defense + Support advice was wrong for how he's used: it only pays off in his Alternate Form.

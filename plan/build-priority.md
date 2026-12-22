@@ -39,10 +39,13 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 
 ## C1b. Mastery order (scrolls are scarce: one champion at a time; re-read from the Dec 20 recording, data/account-snapshots/2026-12-21-masteries.md)
 Already full: **Othorion** (Helmsmasher done), Folan, Ezio, Tin Woodman, Dorothy, Coldheart, Vestele, Teox and nine more. Nothing to do there.
-1. **Joan**: 0/15. Banner Lords lead, Hydra 5★, Arena 5★. Defense + Support for Base Form, or Offense if she's mostly nuking; one tree set has to serve both forms.
-2. **Mighty Ukko**: 0/15. Hydra Key 2 + Skinwalkers reviver ("Stun set").
-3. **Armina and Scyl** once they're 60 (Barbarians). Not opened on the mastery tab on Dec 20, so check them first.
-4. **Siegfrund**: 0/15, a maxed Mythical with nothing in his trees. Defense + Support makes him the tank the user wants in Hydra, and it also helps in dungeons and Faction Wars.
+1. **Siegfrund**: 0/15 and ready now (level 60, books maxed). **Offense + Defense, HellHades "Wave Nuker"** (read 2026-12-22):
+   - Offense: Deadly Precision; Heart of Glory, Keen Strike; Single Out, Whirlwind of Death; Bring It Down, Cycle of Violence; Methodical, Kill Streak; **Helmsmasher**.
+   - Defense: Tough Skin; Blastproof; Resurgent; Delay Death; Retribution.
+   - Replaces the 2026-12-21 "Defense + Support" advice: that is HellHades' Alternate Form setup, and he only changes form when he's the last one alive.
+2. **Joan**: 0/15. Banner Lords lead, Hydra 5★, Arena 5★. Defense + Support for Base Form, or Offense if she's mostly nuking; one tree set has to serve both forms.
+3. **Mighty Ukko**: 0/15. Hydra Key 2 + Skinwalkers reviver ("Stun set").
+4. **Armina and Scyl** once they're 60 (Barbarians). Not opened on the mastery tab on Dec 20, so check them first.
 5. **Theimios**: 0/15 (Hydra lead and Arena provoker).
 6. **Scarecrow** 8→15 (fully booked, half-mastered), then **Mikage** once she's fused and 60. None for Mina for now.
 Cheap finishes when scrolls are left over: Whisper 14/15, Aniri 13/15, Drath 13/15, Lion 12/15.
