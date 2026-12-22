@@ -1,0 +1,63 @@
+watched by: Gemini
+url: https://www.youtube.com/watch?v=PHujcEwQkKQ
+
+Here is the breakdown of the review and verdict on **Blood Marchioness Mina** from the video:
+
+---
+
+### **Strengths**
+* **Exceptional Passive Damage on Turn Meter Gain:** Her passive (*Engine of Murder*) deals pure damage based on enemy MAX HP (3% per 10% turn meter filled, up to 50k per hit on bosses) without cooldown or hit limitations whenever bosses rapidly boost their own turn meters.
+* **Auto-Revive Mechanic:** Revives with 100% HP every 2 turns as long as at least one ally is alive.
+* **Boss Shredder in Specific PVE Encounters:** Outdamages top-tier damage dealers against specific boss mechanics that feature heavy turn meter filling.
+* **Crowd Control:** Has a useful stun for wave content/Faction Wars.
+
+---
+
+### **Weaknesses**
+* **Very Poor in PvP:** Underperforms significantly compared to what is expected of a Mythical champion.
+* **Low Direct Damage:** Her first form hits like an Epic champion, and her second form also lacks damage output.
+* **No Manual Metamorphosis:** You cannot manually transform her to her alternate form; she only transforms under specific conditions.
+* **Debuffs Ineffective:** Mercurial debuff mechanics fail to make a significant impact.
+* **Vulnerable to Immunities:** Entire passive damage is completely negated by bosses immune to Enemy MAX HP damage (such as Isheth).
+
+---
+
+### **Modes Tested & Results**
+
+1. **Iron Twins Fortress (Stage 15 & Cursed City Stage S5)**
+   * *Free-to-Play friendly team (Stage 15):* **1,824,872 damage** [03:02].
+   * *Daily speed farm team (Stage 15):* **1,074,383 damage** in 1:19 [03:51].
+   * *Cursed City Stage S5 Iron Twins:* **855,269 damage** [04:25].
+2. **Doom Tower – Celestial Griffin (Floor 90)**
+   * Melts the boss due to Griffin's *Fair Wind* passive constantly boosting turn meter.
+   * *Result:* **2,237,193 damage** (3x more damage than Leonardo) [05:14].
+3. **Grim Forest Bosses:**
+   * *Tauraze (Stage M99):* **1,100,527 damage** [05:59].
+   * *Maximoz (Stage M49):* **2,821,666 damage** [06:22].
+   * *Isheth (Stage M26):* **Failed / 0 passive damage** because Isheth is immune to Enemy MAX HP damage [07:06].
+4. **Proving Grounds (Stage 23 – Iron Twins + Celestial Griffin)**
+   * *Result:* **8,284,190 damage** [08:02].
+5. **Live Arena / PvP**
+   * *Result:* Low impact and ineffective compared to other Mythical champions [08:37–09:02].
+
+---
+
+### **Gear & ATK Used**
+Shown at **[07:42]**:
+* **Sets:** 4-piece **Regeneration** + 2-piece **Immortal** (built tanky to survive).
+* **ATK:** Base 1,487 + 884 (*Total ATK: 2,371* – low attack build focused on survivability).
+
+---
+
+### **Final Verdict Quote**
+> **[08:06–08:24]** *"So, what do we think about her overall? She has a very unique passive, which works amazingly against a few bosses. You can also use her in Faction Wars, that stun is really nice. But in PvP, she's far behind the expectations of a mythical."* 
+>
+> **[08:31–08:34]** *"But even with this, she is still not quite there yet."*
+
+---
+
+### **Content Not Covered**
+* **Hydra:** Not tested or covered.
+* **Clan Boss (Demon Lord):** Not tested or covered.
+* **Standard Dungeons (Dragon's Lair, Spider's Den, Fire Knight, Ice Golem):** Not tested or covered.
+* **Faction Wars:** Briefly mentioned verbally for her stun, but no gameplay or team test was shown.

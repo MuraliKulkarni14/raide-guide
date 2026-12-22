@@ -9,15 +9,16 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 3. **Joan the Luminant 31→60** (Banner Lords, 17 missing; awakened 1 on Dec 20). She's nuker, reviver and cleanser in one slot.
 4. **Zargala and Tagoar 50→60** before the Orcs open (36 missing, the biggest gap).
 5. **Skeletor, Dawncaller Sabitha, Arix 50→60** before Knights Revenant opens (15 missing).
-6. **Blood Marchioness Mina 1→60** (new Mythical; Undead crypt nuker, 22 stars missing; revives herself every 2 turns).
+6. **The Scarecrow 42→60, then Vogoth 50→60** (Undead, 22 stars missing; Scarecrow is already fully booked).
 7. **Mighty Ukko 50→60** (Skinwalkers reviver; also Hydra Key 2).
-8. **Lady Mikage 1→60, once fused** (2026-12-21: the user has every fusion piece and a 3★ soul for her). She's a permanent fusion per HellHades, so there's no deadline. Shadowkin crypt lead (26 missing). Her +80 ACC aura works in all battles, and her A3 gives 50% Increase ATK, 30% Increase C. DMG and a full-team ally attack, which is strong for clan boss and Demon Lord. Mina stays ahead of her: Mina is already owned and is the Undead nuker.
+8. **Lady Mikage 1→60, once fused** (2026-12-21: the user has every fusion piece and a 3★ soul for her). She's a permanent fusion per HellHades, so there's no deadline. Shadowkin crypt lead (26 missing). Her +80 ACC aura works in all battles, and her A3 gives 50% Increase ATK, 30% Increase C. DMG and a full-team ally attack, which is strong for clan boss and Demon Lord. KruYseN (Nov 30, 2026): "a very strong PvE champion", B in PvP.
+9. **Blood Marchioness Mina: hold** (revised 2026-12-22, research/2026-12-22-mina/). KruYseN put her in C, "needs a buff", on Nov 30: she only reaches her damage form by dying and being revived. Level her only if the Undead crypt stalls; she did melt its Stage 21 boss in Nub Raids' test (March, endgame gear).
 
 ## B. Skill tomes
 - **Legendary → Mighty Ukko until he's maxed** (10 tomes). Every upgrade counts: debuff chance on the Block Buffs/Decrease ATK skills, and −2 turns on the revive-all. He's in Hydra Key 2 and the Skinwalkers crypt, and he's the Nightmare swap.
 - Then **Theimios** (10; Provoke chance, Veil cooldown, poison chance; Hydra lead and Arena provoker).
 - Then **Brewguard Jeroboam** (11; Hydra Key 2 + Chimera), then **Skeletor** (13; Knights Revenant crowd control).
-- **Mythical → Joan the Luminant until maxed, then Blood Marchioness Mina, then Lady Mikage** (Siegfrund maxed 2026-12-14; Mina pulled by Dec 20). Both have two forms. It hasn't been checked whether a tome can land in the form the champion isn't in.
+- **Mythical → Joan the Luminant until maxed, then Lady Mikage once fused** (Siegfrund maxed 2026-12-14). None for Mina for now. Joan has two forms. It hasn't been checked whether a tome can land in the form the champion isn't in.
 - **Epic → Stonebound Thisbe.**
 
 ## C. Masteries and gear
@@ -43,7 +44,7 @@ Already full: **Othorion** (Helmsmasher done), Folan, Ezio, Tin Woodman, Dorothy
 3. **Armina and Scyl** once they're 60 (Barbarians). Not opened on the mastery tab on Dec 20, so check them first.
 4. **Siegfrund**: 0/15, a maxed Mythical with nothing in his trees. Defense + Support makes him the tank the user wants in Hydra, and it also helps in dungeons and Faction Wars.
 5. **Theimios**: 0/15 (Hydra lead and Arena provoker).
-6. **Scarecrow** 8→15 (fully booked, half-mastered), then **Mina** once she's 60, then **Mikage**.
+6. **Scarecrow** 8→15 (fully booked, half-mastered), then **Mikage** once she's fused and 60. None for Mina for now.
 Cheap finishes when scrolls are left over: Whisper 14/15, Aniri 13/15, Drath 13/15, Lion 12/15.
 
 ## C2. Siegfrund: keep his build, add a Hydra tank preset (revised 2026-12-14)

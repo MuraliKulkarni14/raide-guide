@@ -1,0 +1,55 @@
+watched by: Gemini
+url: https://www.youtube.com/watch?v=ILY6j8uqEcs
+
+Here is the breakdown of the tier list names, quotes with timestamps for each requested champion, and the count of champions ranked above Mina:
+
+---
+
+### **Tier Names Used in the Video**
+1. **SS - THE BEST**
+2. **S - VERY STRONG**
+3. **A - POWERFUL**
+4. **B - USEFUL**
+5. **C - NEEDS A BUFF**
+6. **PVE**
+
+---
+
+### **1. Blood Marchioness Mina**
+* **Tier:** **C - NEEDS A BUFF**
+* **Quotes & Timestamps:**
+  * **[34:13]**: *"Continuing that list, we have Mina."*
+  * **[34:16]**: *"And I'm going to put her on the C tier."*
+  * **[34:18] - [34:40]**: *"Well, this champion's status are really good, really good. Her mechanic, it is extremely interesting. Her first form brings you good amount of utility, her second form brings you decent amount of damage, but you don't have free usage of her second form. And not only that, her second form way of being used depends on her get killed, and it is not a automatically usage of her..."*
+  * **[35:00]**: *"...That it is a mechanic that, in my opinion, is it is a failure of design. She loses all her damage potential and her utility potential as a nuker that she is when she doesn't have the free usage of the second form that it is the most nuking form."*
+  * **[35:18]**: *"So, I think this champion, with very small tweaks, can be in between the S and the SS tier... but at the moment, she needs it. She needs it. She's not a good champion at the moment the way she is."*
+
+---
+
+### **2. Lady Mikage**
+* **Tier:** **B - USEFUL** (also highlighted as very strong for PvE)
+* **Quotes & Timestamps:**
+  * **[20:33]**: *"We're going to have Mikage."*
+  * **[20:35] - [20:47]**: *"Mikage, it's a useful champion if you consider her a PvP champion. She's not a weak champion, she's on the Useful tier. And I'm going to put her here on the Useful tier, but she's a very strong PvE champion at the same time."*
+
+---
+
+### **3. Joan the Luminant**
+* **Tier:** **A - POWERFUL**
+* **Quotes & Timestamps:**
+  * **[40:51]**: *"Continuing this list, my favorite mythical. My favorite mythical."*
+  * **[40:55] - [41:14]**: *"My desire, it was to put her on the SS tier first one placement, but I need to acknowledge that she's not there yet. I'm going to put her on the A tier at the moment, because most of the players cannot extract the full potential of this champion."*
+
+---
+
+### **4. Siegfrund the Nephilim**
+* **Tier:** **PVE** (considered B or A tier for PvP, but placed into PvE due to his god-like PvE performance)
+* **Quotes & Timestamps:**
+  * **[49:46] - [50:08]**: *"That said, Siegfrund. Previously, previously, a SS tier that dropped, that dropped. And now I'm going to put him in the B tier, in the B tier, but to be fair, I'm going to put him on the PvE tier."*
+  * **[50:54]**: *"He is a A-tier champion, a powerful champion, all right? On the PvP at the moment, but on the PvE, he's god-like."*
+
+---
+
+### **Champions Ranked Above Mina**
+* At the exact point Mina is placed into **C - NEEDS A BUFF** (~34:18), there are **13 champions** placed above her across tiers SS, S, A, and B.
+* By the end of the complete tier list (around 70:20), there are **25 champions** ranked above the C tier (6 in SS, 9 in S, 6 in A, and 4 in B).

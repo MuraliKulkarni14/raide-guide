@@ -1,0 +1,56 @@
+watched by: Gemini
+url: https://www.youtube.com/watch?v=uw4KRxWTOV4
+
+Here is the breakdown of the review and verdict on **Blood Marchioness Mina**:
+
+---
+
+### **Strengths**
+* **High Damage Potential:** Deals very strong burst damage in her Alternate Form, particularly with her A1 and A2 abilities ([04:22], [14:51], [27:16]).
+* **Strong Crowd Control & Utility:** 
+  * Base Form A2 has an AoE Stun and 50% Turn Meter reduction that cannot be resisted if her ATK is higher than the enemy’s ([01:23], [12:28]).
+  * Base Form A3 brings buff removal, Leech, and Decrease ATK ([01:45]).
+  * Alternate Form A3 places Heal Reduction and True Fear that bypasses Block Debuffs ([05:15]).
+* **Defense & Buff Bypass:** Multiple skills ignore defense (up to 100% on A2 under the right conditions), as well as Block Damage and Unkillable under Heal Reduction ([04:31], [05:27], [32:42]).
+* **Turn Meter Counter:** Her passive reduces enemy speed and deals pure damage whenever enemy turn meters are filled, effectively stripping stacks from Mercurial sets ([02:23], [23:16]–[23:25]).
+* **Self-Revives:** Automatically revives every 2 turns if at least one ally is alive, or instantly once per round if all allies die ([03:30]–[03:45]).
+
+---
+
+### **Weaknesses**
+* **Flawed Metamorph Mechanic:** She cannot manually Metamorph from her Base Form to Alternate Form; she only shifts forms when revived by a skill, effect, or Revive on Death buff ([01:58], [10:34]).
+* **Metamorph Cooldown:** Metamorph is locked behind a 4-turn cooldown, meaning reviving multiple times in succession does not trigger form changes ([02:12], [16:18], [17:26]).
+* **Bugged Extra Turn:** The Extra Turn promised upon Metamorph often fails to proc properly, allowing enemies to cut in before she acts ([14:15]–[14:22], [15:00]–[15:15]).
+* **Impractical in PvE:** Intentionally killing her off to trigger her Alternate Form for damage in modes like Hydra or Dungeons is clunky and unreliable ([10:45], [18:00]–[18:15], [19:50]).
+* **Highly Conditional Kit:** Her ability effects depend heavily on her having a higher ATK stat than opponents and targets having specific debuffs ([01:28], [27:19], [33:06]).
+* **Squishy & Weak to Block Revive:** She dies easily, and common arena champions with Block Revive (e.g., Nais) completely counter her ([07:10]–[07:24]).
+
+---
+
+### **Gear & ATK Used**
+* **Artifact Sets:** 4-piece **Stoneskin** and 4-piece **Savage** ([06:37]).
+* **Relic:** **Irethi Coronet** ([08:31]).
+* **Stats:** Total ATK of **6,600** (1,487 base + 5,113 bonus), 243 Speed, 100% Critical Rate, 298% Critical Damage, and 210 Accuracy ([07:26]–[07:35]).
+
+---
+
+### **Modes Tested & Results**
+* **Dungeons (Dragon's Lair Stage 10 Hard) [11:58 – 17:33]:** **Defeat.** She and her teammates repeatedly died to the boss; she could not maintain her Alternate Form or deal enough damage alone.
+* **Hydra (Nightmare) [17:40 – 21:49]:** **Inconclusive / Impractical.** Showcased the mechanics of trying to get her killed to Metamorph; demonstrated that trying to suicide on Head of Wrath reflection is unfeasible due to Leech, Poison Cloud, or teammates wiping heads first.
+* **Classic Arena (PvP) [22:30 – 32:45]:** 
+  * *Solo tests [22:30, 23:00]:* **Defeat** (used to demonstrate Turn Meter passives and Mercurial stack removal).
+  * *Full team vs Galathir/Fabian team [24:12 – 27:26]:* **Victory.**
+  * *Full team vs Taras/Marichka/Nais team [27:57 – 32:45]:* **Victory** (lengthy 4m 34s match; Mina dealt 625k damage).
+
+* **Modes Not Covered / Tested:**
+  * **Clan Boss:** Not covered.
+  * **Faction Wars:** Not covered.
+  * **Chimera:** Shown in the menu at [21:49], but explicitly skipped without testing ([21:53]).
+
+---
+
+### **Final Verdict**
+> **Quote [32:53 – 33:05]:**  
+> *"Overall, I don't think she's an S-tier Mythical champion. I don't think she's the worst Mythical champion, but I don't think she's far from it either."*
+
+He concludes that because of her overly conditional kit and the inability to Metamorph at will, she is frustrating to use in PvE, difficult to make work in PvP, and in need of a kit rework ([33:06]–[33:55]).

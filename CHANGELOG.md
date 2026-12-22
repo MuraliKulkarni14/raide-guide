@@ -119,3 +119,8 @@
 
 ## 2026-12-21 (Mina vs Mikage)
 - Lady Mikage (permanent Shadowkin Mythical fusion; the user has the pieces and a 3★ soul) added to the build queue behind Mina: levels A8, Mythical tomes after Mina, masteries after Mina. Sources: AyumiLove pages (Oct 2026), HellHades pages (Apr 2026).
+
+## 2026-12-22 (Mina corrected)
+- The user questioned Mina's rating and was right. KruYseN's Nov 30 tier list has her in C ("needs a buff"); Mazoku HQ (Aug 31) likes her only against bosses that fill their own Turn Meter. She can't change form at will: she has to die and be revived.
+- Queue: Mina moved to hold (no tomes or masteries). Scarecrow and Vogoth lead the Undead levels; Mikage is next for Mythical tomes after Joan.
+- Not checked: Ja3's Dec 14 arena list and ASH's Sept list (the video reader timed out).

@@ -1,0 +1,62 @@
+watched by: Gemini
+url: https://www.youtube.com/watch?v=I2m0GsiihtQ
+
+Here is the breakdown of the review and verdict on **Blood Marchioness Mina**:
+
+---
+
+### **1. Strengths**
+* **High Utility Debuffs & Buff Removal:** Places Leech, 50% Decrease ATK, 100% Heal Reduction, True Fear, and Stun; her A3 strips all buffs before attacking [01:32].
+* **Resist Bypass:** Her debuffs and buff strip cannot be resisted by targets whose ATK is lower than hers [01:35, 02:06, 06:52].
+* **Passive Punishes Turn Meter Boosts (*Engine of Murder*):** Whenever an enemy has their Turn Meter filled, inflicts pure damage (3% max HP, or 6% if under Leech) per 10% filled, ignores Stone Skin, and destroys enemy SPD by up to 100 [02:51–03:22, 04:55–05:03].
+* **Self-Revive & Extra Turn:** Revives herself with 100% HP every 2 turns if at least one ally is alive, or instantly if all allies die; upon revival, automatically triggers *Metamorph* into her Alternate Form and grants an extra turn [05:46–06:25].
+* **Alternate Form Burst & Speed:** Alternate Form A2 ignores 50%–100% DEF, ignores Block Damage and Unkillable under Heal Reduction, fully heals on a kill, and repeats on targets under Fear/True Fear [08:53–09:15]. Her passive gives her up to +100 flat bonus SPD based on enemy turn meter gain [11:06–11:35].
+* **Dominates Turn-Meter-Heavy Enemies:** Demolishes enemies with continuous turn-meter fill mechanics (such as Tatsuya waves or the Stage 21 Faction Wars boss) [39:20–40:40, 41:20–42:15].
+
+---
+
+### **2. Weaknesses**
+* **Extremely Squishy / Glass Cannon:** Very low survivability in Alternate Form; easily killed by counterattacks or focused hits [11:01, 32:20, 44:44, 46:07].
+* **High Vulnerability to Polymorph:** Because she places multiple debuffs, she frequently gets turned into a sheep without debuff protection [28:31, 31:43, 35:30, 50:39].
+* **Debuff Reflection Risk:** Using *True Fear* frequently causes it to be reflected back onto her by enemy *Wand of Submission* relics [07:03–07:47, 41:14, 52:08].
+* **Mediocre AoE Damage:** Her base AoE damage output is relatively underwhelming compared to dedicated arena nukers unless Helm Smasher procs [19:58, 23:19, 35:48–35:59].
+* **Form Shifting Restriction:** Cannot freely shift into Alternate Form at will; she must die and be revived [09:44–09:50].
+
+---
+
+### **3. Gear & ATK Used**
+* **Gear Sets:** 6-piece **Stoneskin** + **Lethal** set [11:53–12:02].
+* **Relic:** **Wand of Submission** [12:20, 31:12].
+* **Stats:**
+  * **Base Form:** 7,489 ATK, 283 SPD, 100% Crit Rate, 317% Crit DMG, 346 ACC [12:04, 12:25].
+  * **Alternate Form:** 8,923 ATK, 283 SPD, 100% Crit Rate, 317% Crit DMG [13:02].
+
+---
+
+### **4. Game Modes Tested & Results**
+* **Classic Arena:**
+  * vs. *AshYT*: **Victory** [18:18–20:30]
+  * vs. *YST_Verse*: **Victory** [21:20–22:48]
+  * vs. *KruySeN TEST*: **Victory** [22:53–24:14]
+  * vs. *PaloTES*: **Victory** [24:18–26:12]
+  * vs. *Free Willy*: **Victory** [26:47–28:07]
+  * vs. *SamaelTEST*: **Victory** [28:10–29:58]
+  * vs. *PaloTES* (Match 2): **Victory** [30:02–30:49]
+  * vs. *OldSkool*: **Victory** [30:56–34:13]
+  * vs. *OldSkool* (Rematch): **Defeat** [42:23–45:50]
+  * vs. *MtgJediTester*: **Defeat** [46:48–51:38]
+* **Faction Wars:**
+  * **Undead Horde Crypt Stage 21:** **Victory** [38:34–42:07]. Mina dealt **3,895,748 damage**, completely melting the Tainted Dueler boss by repeatedly triggering her turn-meter counter passive.
+
+---
+
+### **5. Coverage of Other Game Modes**
+* **Faction Wars:** Covered.
+* **Hydra:** **Not covered.**
+* **Clan Boss:** **Not covered.**
+* **Dungeons:** **Not covered.**
+
+---
+
+### **6. Final Verdict**
+> *"Overall thoughts, she's... she's good, she's fun, she's a really cool mythical. I think you could have a blast with this champion... My initial thoughts, she doesn't strike me as crazy OP. I don't think she's one of the top-tier ones... She seems like a very good mythical, but not totally broken."* [51:53–52:19]

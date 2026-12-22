@@ -30,7 +30,7 @@ Sorted by **when the crypt opens next**, so nothing waits a week:
 | Shadowkin | 37 | 26 | in 4d | Toragi, Hotatsu, Kinagashi, Nogoryo, Fenshi | Kinagashi 23→60, Nogoryo 14→60 |
 | Knights Revenant | 48 | 15 | in 5d | Dawncaller Sabitha, Skeletor, Skullcrown, Arix, Whisper | Sabitha, Skeletor, Arix 50→60 |
 | Dark Elves | 42 | 21 | in 5d | Madame Serris, Coldheart, Pain Keeper, Crimson Helm, Kael | Serris 50→60, Crimson Helm 16→60 |
-| Undead Hordes | 41 | 22 | in 5d | **Blood Marchioness Mina**, Mausoleum Mage, Scarecrow, Anax, Vogoth | Mina 1→60 (new Mythical nuker, self-revive), Scarecrow 42→60, Vogoth 50→60, Mausoleum Mage 40→50 |
+| Undead Hordes | 41 | 22 | in 5d | **Blood Marchioness Mina**, Mausoleum Mage, Scarecrow, Anax, Vogoth | Scarecrow 42→60, Vogoth 50→60, Mausoleum Mage 40→50. Mina 1→60 only if the crypt stalls (she needs to die to reach her damage form) |
 | Demonspawn | 28 | 35 | in 1w 3d | Alure, Fellhound, Peydma, Magnarr, Souldrinker | Alure, Souldrinker 40→60; Magnarr 9→60; Peydma 9→50. No reviver or cleanse yet |
 
 **Levelling queue, ordered by crypt opening:** Armina and Scyl (Barbarians, in 9h) and Joan (Banner Lords, in 9h) first. Then Zargala and Tagoar before the Orcs open in 2 days. Then Skeletor, Sabitha and Arix before Knights Revenant opens in 5 days.

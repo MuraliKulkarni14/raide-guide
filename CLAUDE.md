@@ -51,6 +51,7 @@ Duplicate copies of a champion are separate roster rows. **Don't plan around sec
 - **Hydra keys need two real damage dealers** (EPYRE Bibi, Nov 2026), so one can free the other when devoured. `roles.py` has a sourced `DEALERS` list; add to it only with a source.
 - **Next steps the user wants answered** (2026-12-08): who to level to 60, who to book (and which skill), masteries and gear. Masteries progress is coming from the user.
 - **Cat's Gaze goes to the best account-wide nuker**, never to a single mode's or crypt's nuker (user, 2026-12-14). Currently Wallmaster Othorion (2026-12-14). **The user's own results beat ratings:** Siegfrund was weak Hydra damage; Folan, Othorion, Tin Woodman and Lion were strong.
+- **Don't call a champion top-tier from AyumiLove stars alone** (2026-12-22: Mina averaged 4.24 there, but recent reviewers rate her C). Cross-check with a recent tier list or review, and read how she changes form.
 - **Skill tomes level a random unmaxed skill** (user, 2026-12-14): recommend which *champion* gets tomes, never which skill. The single ordered to-do list is `plan/build-priority.md`. Keep it current.
 - **Pick by role, not by name** (user's instruction, 2026-12-07): work out what a mode demands (e.g. the Hydra heads' Hex / Veil / Provoke / Decrease ATK / Block Buffs needs), find out *why* each champion in a meta team is there, and replace missing ones with owned champions covering the same roles. Use `data/kits.json` and `pipeline/roles.py`.
 
