@@ -11,6 +11,7 @@ Then it names the owned champion that covers those roles (`pipeline/runs/<date>/
 is `pipeline/roles.py`, and its full output with every alternative is in `plan/role-teams.md`.
 
 ## Relics
+- **Now: Cat's Gaze → The Tin Woodman, Irethi Coronet → Othorion (2026-12-22, relics-and-stats.md).** Superseded:
 - **Cat's Gaze → Wallmaster Othorion (2026-12-14).**
   - The rule: it goes to the best nuker for the whole account. The user's own Hydra runs say Siegfrund was a weak damage dealer, while Folan, Othorion, Tin Woodman and Cowardly Lion all hit much harder.
   - Of those four, Othorion gains the most. He has **no built-in Ignore DEF at all**, so every % the relic adds is new damage.

@@ -131,3 +131,7 @@
 
 ## 2026-12-22 (Joan masteries)
 - Joan: HellHades' Base Form setup, Defense + Support with Timely Intervention, because her planned teams already have a nuker.
+
+## 2026-12-22 (relics and stat targets)
+- New plan/relics-and-stats.md from the Dec 20 recording's relic storage and stat panels plus HellHades' relic picks.
+- Cat's Gaze now goes to The Tin Woodman: HellHades doesn't list it for Othorion, whose first pick is an Irethi Coronet, and the account has two.

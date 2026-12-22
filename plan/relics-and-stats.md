@@ -1,0 +1,42 @@
+# Relics and stat targets (2026-12-22)
+
+Sources: the Dec 20 recording (equipped relics, relic storage, stat panels, checked by eye); HellHades champion pages (relic picks and stat bands, `research/2026-12-22-hellhades-relics-and-stats.json`); HellHades relic tier list (Jan 2026).
+
+## Relic moves
+| Champion | Dec 20 | Move to | Why |
+| --- | --- | --- | --- |
+| Wallmaster Othorion | Malefic Talon (rare, empty gem) | **Irethi Coronet #2**, from a purple-haired Epic (not identified) | HellHades' first pick for him; +1% damage per debuff, up to 30% |
+| The Tin Woodman | Gilded Dragonstone | **The Cat's Gaze**, from Siegfrund | On his HellHades list; not on Othorion's. Costs him 255 DEF, gains 26% C.DMG |
+| Siegfrund | The Cat's Gaze | **Wand of Submission** (spare) | HellHades' first pick for him |
+| Mighty Ukko | none | **Wand of Submission** (second spare) | HellHades' first pick for him |
+| Theimios | not seen | **Sporeburst Rod** (2 spare) | HellHades' third pick, free |
+| Rector Drath | none | **Demonic Effigy** (spare) | Tier list names him |
+| Joan | none | **Journal of Necrotos** from Aniri | Own judgement: +15% heals and Turn Meter boosts, and she does both |
+
+Keep: Folan (Irethi Coronet), Lion (Gilded Dragonstone), Dorothy (Molten Deathbell), Scarecrow (Hand of Uncreation), Khamir and Pythion (Journal), Geomancer (Golden Elixir), Vestele (Malefic Talon), Tuhanarak (Gilded Pinion).
+
+Empty gem sockets: Teox and Coldheart (Pierce Defenses), Lion's square (Strengthening Will), Brogni and Duedan (both).
+
+Other unused relics: Aspect of Si..., Last Laugh Amulet x2, Harp of Kasbiel, Orb of Transfixion, Scroll of the Unseen, Compass of Anaxia, Exuzar's Totem x4, Steel-Eyed Cutter.
+
+## Stats on Dec 20 (the only five stat panels opened)
+| Champion | HP | ATK | DEF | SPD | C.RATE | C.DMG | RES | ACC |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Siegfrund | 27,563 | 4,347 | 1,956 | 239 | 96 | 208 | 269 | 82 |
+| Folan | 38,582 | 4,571 | 2,191 | 230 | 106 | 271 | 184 | 349 |
+| Lion | 41,801 | 2,632 | 4,345 | 204 | 89 | 255 | 270 | 299 |
+| Dorothy | 72,737 | 2,379 | 3,088 | 245 | 25 | 152 | 274 | 464 |
+| Ezio | 37,590 | 5,140 | 2,773 | 196 | 103 | 259 | 140 | 280 |
+
+## Next targets
+HH = HellHades mid-game band. Est = own estimate, not sourced.
+- Siegfrund: 100 C.RATE (Deadly Precision gives +5), 35k+ HP and 2,500+ DEF (Est), then 230 C.DMG (Est).
+- Lion: 100 C.RATE (HH), 210 SPD (HH). DEF, C.DMG and ACC are at mid-game or better.
+- Dorothy: 300 SPD (HH). ACC is fine (mid 350, late 500).
+- Folan: 410 ACC for Nightmare Hydra; C.RATE is 6 over the cap.
+- Ezio: 220 SPD (Est), then 410 ACC for Nightmare Hydra.
+- Tin Woodman: 100 C.RATE, 210 SPD, 4,000 DEF, 200 C.DMG (HH).
+- Scarecrow: 300 SPD, 235 ACC, 270 RES, 60k HP (HH).
+- Othorion: 100 C.RATE, 200 C.DMG, 210 SPD, 300 ACC (Est, from Lion's band).
+- Joan (support): 230 SPD, 50k HP, 300 RES (Est).
+- Ukko, Theimios: 230 SPD, 300 ACC, 50k HP (Est).

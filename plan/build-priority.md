@@ -4,7 +4,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 **Skill tomes level a random unmaxed skill** (user, 2026-12-14), so this list picks *champions* for tomes, not skills. A champion is worth tomes when most of their upgrades matter.
 
 ## A. Before the crypts that open next (Faction Wars, 730/945)
-1. **Cat's Gaze → Wallmaster Othorion.** *The Dec 20 relic screen still shows it on Siegfrund, so move it.* He's the best account-wide nuker with no built-in Ignore DEF; your Hydra runs put him ahead of Siegfrund (see team-plan Relics).
+1. **Relic moves** (plan/relics-and-stats.md): Cat's Gaze → Tin Woodman, second Irethi Coronet → Othorion, the two spare Wands of Submission → Siegfrund and Ukko.
 2. **Armina 50→60, Scyl of the Drakes 50→60** (Barbarians: nuker + crowd-control reviver).
 3. **Joan the Luminant 31→60** (Banner Lords, 17 missing; awakened 1 on Dec 20). She's nuker, reviver and cleanser in one slot.
 4. **Zargala and Tagoar 50→60** before the Orcs open (36 missing, the biggest gap).
@@ -34,7 +34,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
   - **Base Form (support):** SPD, HP%, DEF%, RES; Relentless, Regeneration, Righteous, Speed or Protection.
   - **Alternate Form (nuker):** ATK%, RES, crit rate, crit damage, SPD; Merciless, Savage/Lethal or Cruel.
   - RES feeds both her heals and her hits, so keep it high in either preset.
-- **Wallmaster Othorion** (Cat's Gaze): SPD, ACC, ATK%, crit rate, crit damage; Slayer, Relentless, Reflex or Perception; masteries "General PvE nuke": Offense tree to **Helmsmasher**.
+- **Wallmaster Othorion** (Irethi Coronet): SPD, ACC, ATK%, crit rate, crit damage; Slayer, Relentless, Reflex or Perception; masteries "General PvE nuke": Offense tree to **Helmsmasher**.
 - **Mighty Ukko:** SPD, ACC, HP%, DEF%; Perception, Speed, Stun, Regeneration or Bolster; HellHades' PvE masteries preset "Stun set".
 
 ## C1b. Mastery order (scrolls are scarce: one champion at a time; re-read from the Dec 20 recording, data/account-snapshots/2026-12-21-masteries.md)
