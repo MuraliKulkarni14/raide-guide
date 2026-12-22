@@ -43,7 +43,10 @@ Already full: **Othorion** (Helmsmasher done), Folan, Ezio, Tin Woodman, Dorothy
    - Offense: Deadly Precision; Heart of Glory, Keen Strike; Single Out, Whirlwind of Death; Bring It Down, Cycle of Violence; Methodical, Kill Streak; **Helmsmasher**.
    - Defense: Tough Skin; Blastproof; Resurgent; Delay Death; Retribution.
    - Replaces the 2026-12-21 "Defense + Support" advice: that is HellHades' Alternate Form setup, and he only changes form when he's the last one alive.
-2. **Joan**: 0/15. Banner Lords lead, Hydra 5★, Arena 5★. Defense + Support for Base Form, or Offense if she's mostly nuking; one tree set has to serve both forms.
+2. **Joan**: 0/15. Banner Lords lead, Hydra 5★, Arena 5★. **Defense + Support, HellHades "Base Form"** (page updated Apr 2026, read 2026-12-22). Her planned teams already have a nuker (Tin Woodman in Banner Lords and Hydra Key 3), so she's the reviver and cleanser.
+   - Support: Steadfast; Lay On Hands; Rapid Response; Cycle of Magic, Lore of Steel; Spirit Haste; **Timely Intervention**.
+   - Defense: Defiant; Rejuvenation, Improved Parry; Resurgent, Wisdom of Battle; Delay Death; Cycle of Revenge, Retribution.
+   - Only if she becomes the main nuker: Offense to Helmsmasher + Defense (HellHades "Alternate Form").
 3. **Mighty Ukko**: 0/15. Hydra Key 2 + Skinwalkers reviver ("Stun set").
 4. **Armina and Scyl** once they're 60 (Barbarians). Not opened on the mastery tab on Dec 20, so check them first.
 5. **Theimios**: 0/15 (Hydra lead and Arena provoker).

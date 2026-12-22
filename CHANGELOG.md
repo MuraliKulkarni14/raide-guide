@@ -128,3 +128,6 @@
 
 ## 2026-12-22 (Siegfrund masteries)
 - Siegfrund goes first in the mastery queue with HellHades' "Wave Nuker" setup (Offense to Helmsmasher + Defense). The earlier Defense + Support advice was wrong for how he's used: it only pays off in his Alternate Form.
+
+## 2026-12-22 (Joan masteries)
+- Joan: HellHades' Base Form setup, Defense + Support with Timely Intervention, because her planned teams already have a nuker.
