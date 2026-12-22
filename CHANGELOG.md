@@ -124,3 +124,4 @@
 - The user questioned Mina's rating and was right. KruYseN's Nov 30 tier list has her in C ("needs a buff"); Mazoku HQ (Aug 31) likes her only against bosses that fill their own Turn Meter. She can't change form at will: she has to die and be revived.
 - Queue: Mina moved to hold (no tomes or masteries). Scarecrow and Vogoth lead the Undead levels; Mikage is next for Mythical tomes after Joan.
 - Not checked: Ja3's Dec 14 arena list and ASH's Sept list (the video reader timed out).
+- HellHades ratings are readable: `https://hellhades.com/wp-json/hh-api/v3/raid/ratings/<post id>` (id is in the champion page's `wp-json/wp/v2/champions/<id>` link). Overall 1-10: Mina 9 / 9, Mikage 10 / 9 (base / alternate); clan boss 8 / 8 vs 10 / 6; Hydra 8 / 8 vs 10 / 7. AyumiLove's stars look like these numbers halved, so the two sites aren't independent evidence. The sites like Mina; the hands-on reviewers don't. Mina stays on hold.
