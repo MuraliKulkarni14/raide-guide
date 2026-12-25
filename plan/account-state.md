@@ -7,11 +7,12 @@ As of 2026-12-06. Update this file when things change.
 - Wand of Submission x3, two unused (reflects hard CC; arena relic). Full list: relics-and-stats.md
 
 ## Currencies and tokens
-- Fusion tokens: 3 (Tier 1 swap costs 3; swapping also forfeits that fusion's token). Recommendation 2026-12-08 (revised): for Nightmare Hydra, **Packmaster Shy'ek now (2), save for Krokhad (3)**; Gnut if tokens are rare. **No swap in December (user, 2026-12-09); tokens held at 3.** Background: next is Jaxios Zale (from Dec 14, Arena-only per EPYRE Cob), so complete it if affordable and swap for Gnut (or Shy'ek). Details in team-plan.md.
+- **2026-12-25: tokens held at 3; Packmaster Shy'ek (2) next, because Kro'khad is now owned. Jaxios fusion out of reach (14 of 16 Rares possible).** 12.39M silver, 3,647 gems, 310 energy, 154/170 champion slots.
+- Older note: Fusion tokens: 3 (Tier 1 swap costs 3; swapping also forfeits that fusion's token). Recommendation 2026-12-08 (revised): for Nightmare Hydra, **Packmaster Shy'ek now (2), save for Krokhad (3)**; Gnut if tokens are rare. **No swap in December (user, 2026-12-09); tokens held at 3.** Background: next is Jaxios Zale (from Dec 14, Arena-only per EPYRE Cob), so complete it if affordable and swap for Gnut (or Shy'ek). Details in team-plan.md.
 
 ## Goals
 - Nightmare Hydra
-- Fuse Mithrala Lifebane — waiting for a Champion Chase before fusing
+- ~~Fuse Mithrala Lifebane~~: done, seen in the 2026-12-25 recording (level 22, nothing equipped)
 - Embrys the Anomaly (Chimera reward) — close
 - 1-key killable Demon Lord UNM for Quick Battle
 - Hard mode dungeons; finish Normal Faction Wars (then Hard)
@@ -25,6 +26,7 @@ As of 2026-12-06. Update this file when things change.
   - Tomes: Mythical 5, Epic 1, Legendary 0, Rare 0.
   - New pull: **Pelagus the Wavewalker** (Legendary, Argonites).
   - Skill levels for 63 champions are in `data/account-snapshots/2026-12-08-skills.md`.
+- 2026-12-25 recording: **new Mithrala Lifebane, Kro'khad the Throatripper, Gracchos Turn-drake and Tatsu** (all Legendary). Joan 31→42, Scarecrow 42→47. Siegfrund 5/15 masteries, Joan 1/15. The Dec 22 relic moves aren't done yet. Stats: relics-and-stats.md.
 - 2026-12-20 recording: **new Blood Marchioness Mina (Mythical, Undead Hordes) and Wurlim Frostking (Legendary, Knights Revenant)**. Joan 31 and awakened 1, Magnarr awakened 5, Valeria awakened 2. About ten Legendaries now in the low 20s. Cat's Gaze still on Siegfrund in game. Account level 75, 4.28M silver, 3,657 gems. Details: research/2026-12-21-weekly.md.
 - 2026-12-20 masteries (read 2026-12-21): 17 champions full, including Othorion, Folan, Ezio, Tin Woodman and Dorothy. Siegfrund, Joan, Ukko, Theimios and Thisbe have none. Scarecrow 8/15, Lion 12/15. Full table: data/account-snapshots/2026-12-21-masteries.md.
 - 2026-12-13: Faction Wars Normal **730/945** (part 15/21). Crypts still short: Barbarians 55, Dwarves 51, Knights Revenant 48, Banner Lords 46, Dark Elves 42, Undead 41, Skinwalkers 40, Shadowkin 37, Demonspawn 28, Orcs 27.

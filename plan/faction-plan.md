@@ -26,12 +26,12 @@ Sorted by **when the crypt opens next**, so nothing waits a week:
 | Skinwalkers | 40 | 23 | **open now** (9h 37m left) | Cowardly Lion, Yuzan, Mighty Ukko, Fayne, Bowf | Ukko 50→60 + A3 books; Fayne level not read |
 | Barbarians | 55 | 8 | in 9h 37m | Scyl, Armina, Tuhanarak, Fahrakin, High Khatun | Scyl, Armina 50→60; Fahrakin 9→50 |
 | Banner Lords | 46 | 17 | in 9h 37m | **Joan the Luminant**, Dorothy, Tin Woodman, Lady Annabelle, Giscard | Joan 31→60, Giscard 23→60 |
-| Orcs | 27 | 36 | in 2d | Gaellut, Zargala, Tagoar, Old Hermit Jorrg, Kreela | Gaellut 1→60, Kreela 9→60, Zargala and Tagoar 50→60 |
+| Orcs | 27 | 36 | in 2d | **Kro'khad** (new), Gaellut, Zargala, Tagoar, Old Hermit Jorrg | Kro'khad 22→60, Tagoar 50→60, Gaellut 23→60 |
 | Shadowkin | 37 | 26 | in 4d | Toragi, Hotatsu, Kinagashi, Nogoryo, Fenshi | Kinagashi 23→60, Nogoryo 14→60 |
 | Knights Revenant | 48 | 15 | in 5d | Dawncaller Sabitha, Skeletor, Skullcrown, Arix, Whisper | Sabitha, Skeletor, Arix 50→60 |
-| Dark Elves | 42 | 21 | in 5d | Madame Serris, Coldheart, Pain Keeper, Crimson Helm, Kael | Serris 50→60, Crimson Helm 16→60 |
+| Dark Elves | 42 | 21 | in 5d | **Mithrala** (new), Coldheart, Madame Serris, Pain Keeper, Kael | Mithrala 22→60, Serris 50→60 |
 | Undead Hordes | 41 | 22 | in 5d | **Blood Marchioness Mina**, Mausoleum Mage, Scarecrow, Anax, Vogoth | Scarecrow 42→60, Vogoth 50→60, Mausoleum Mage 40→50. Mina 1→60 only if the crypt stalls (she needs to die to reach her damage form) |
-| Demonspawn | 28 | 35 | in 1w 3d | Alure, Fellhound, Peydma, Magnarr, Souldrinker | Alure, Souldrinker 40→60; Magnarr 9→60; Peydma 9→50. No reviver or cleanse yet |
+| Demonspawn | 28 | 35 | in 1w 3d | Alure, **Gracchos** (new), Peydma, Magnarr, Souldrinker | Alure, Souldrinker 40→60; Magnarr 9→60; Peydma 9→50. No reviver or cleanse yet |
 
 **Levelling queue, ordered by crypt opening:** Armina and Scyl (Barbarians, in 9h) and Joan (Banner Lords, in 9h) first. Then Zargala and Tagoar before the Orcs open in 2 days. Then Skeletor, Sabitha and Arix before Knights Revenant opens in 5 days.
 Rule of thumb: the cheapest stars first (Sacred Order, Barbarians, Dwarves), then the big level-up crypts. Orcs and Demonspawn are the long tail; a pull or fusion from those factions shortens it most.

@@ -40,3 +40,14 @@ HH = HellHades mid-game band. Est = own estimate, not sourced.
 - Othorion: 100 C.RATE, 200 C.DMG, 210 SPD, 300 ACC (Est, from Lion's band).
 - Joan (support): 230 SPD, 50k HP, 300 RES (Est).
 - Ukko, Theimios: 230 SPD, 300 ACC, 50k HP (Est).
+
+## Dec 25 readings (data/account-snapshots/incoming recording, tab 1)
+| Champion | HP | ATK | DEF | SPD | C.RATE | C.DMG | RES | ACC |
+|---|---|---|---|---|---|---|---|---|
+| Othorion | 35,587 | 3,914 | 1,896 | 197 | 124 | 223 | 111 | 197 |
+| Tin Woodman | 48,448 | 1,654 | 3,665 | 232 | 101 | 186 | 179 | 157 |
+| Scarecrow (47) | 62,985 | 2,295 | 2,892 | 253 | 15 | 54 | 365 | 356 |
+
+- Othorion has 24 points of crit rate over the 100% cap. Trade it for ACC: 197 is under even Normal Hydra (~215), and Hard wants ~265.
+- Tin Woodman is at the crit cap; crit damage and ACC are next.
+- **Relic moves still open:** Cat's Gaze is still on Siegfrund, Othorion wears Malefic Talon, Tin Woodman wears Gilded Dragonstone.

@@ -189,7 +189,25 @@ From DanMind's Hydra video (3 weeks old):
 - **Gear presets:** save a Hydra preset and move your best gear onto the Nightmare six only for the run, then swap back (DanMind).
 - **Great Hall:** Bibi says Ignore DEF and Crit Damage first, plus a few levels of Speed. DanMind's NM video says Speed, RES and ACC before Crit Damage. **For Nightmare, ACC and RES come first.**
 
-### Fusion tokens (3) — swap timing, 2026-12-09
+### Fusion tokens (3) — verdict 2026-12-25 (supersedes the notes below)
+**The user now owns Kro'khad**, so **Packmaster Shy'ek (2 tokens) is the right swap**. HellHades' tests put Kro'khad at about 337M Hydra damage alone and up to 715M with Shy'ek (July 2025). The "Fusion Token Buyers Guide 2027" video ranks Shy'ek #8 for accounts that own Kro'khad; Gnut (3) stays its #1.
+
+**But the Jaxios fusion can't be finished from the events left.** 16 Pack Brigands needed, 7 in hand, 7 still obtainable = **14**. Verak the Torn (worth 4) came from Summon Rush II, which ended Dec 24, and no Verak is in the Dec 25 Epic list. HellHades calendar (UTC):
+
+| Still open on Dec 25, 23:35 | Pack Brigands | Ends |
+|---|---|---|
+| Champion Training Event | 2 | Dec 28, 09:00 |
+| Spider Tournament | 1 | Dec 28, 11:00 |
+| Champion Chase (2,500 points) | 1 | Dec 28, 08:00 |
+| Gear Enhancement III | 1 | Dec 28, 09:00 |
+| Classic Arena Takedown II (opens Dec 26, 09:00) | 1 | Dec 29, 09:00 |
+| Gear Hunters II (opens Dec 26, 08:00) | 1 | Dec 29, 08:00 |
+
+- The only ways past 14: Plarium adds an event, or 2 Pack Brigands drop from shards. Skratch Plays says they can drop; no second source found.
+- **Don't press Change Champion on this fusion, and don't spend silver on the Brigands.** Tokens come back from an unfinished swap; silver, energy and shards don't.
+- Next: swap for Shy'ek at the start of the next Classic or Hybrid fusion. Fragment fusions don't allow it. None is announced yet.
+
+### Earlier notes — swap timing, 2026-12-09
 **How the swap works** (Cece's token video, notes in `research/2026-12-08-videos/fusion-token-mechanics-cece.md`): you earn 1 token for each Classic or Hybrid fusion you finish *without* swapping. During a live Classic or Hybrid fusion (not Fragment fusions) the Fusion tab shows a **Change Champion** button: spend 1/2/3 tokens and that event's reward becomes the champion you picked. You still have to finish the fusion, you get no token for it, and you can't switch back. If you swap and then don't finish, the tokens come back when the event closes, but the energy, gems and shards you spent don't. Champions you already own are greyed out, so Ukko, Pythion and Brogni aren't options for you. So the Shy'ek + Krokhad pair needs two swapped fusions and 5 tokens.
 
 **The next fusion is Jaxios Zale** (Christmas, Void Legendary, Knights Revenant, classic fusion, starts **Dec 14**; Summon Rush ~Dec 18, Champion Chase ~Dec 25; EPYRE Cob estimates 15–20 Sacred shards to finish safely). His kit is Freeze, buff theft and a Void SPD aura: built for Arena. EPYRE Cob ("CHRISTMAS FUSION REVEALED! ...Is Jaxios Unskippable??", 1 day old) rates him 6–7/10, "not a must-fuse", and not for Hydra, Clan Boss or dungeons. Notes: `research/2026-12-08-videos/jaxios-epyre-cob.md`.

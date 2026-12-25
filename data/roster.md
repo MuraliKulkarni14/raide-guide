@@ -8,8 +8,12 @@ From the 2026-12-06 recording, plus Visix; 10 Epics the first pass missed were a
 - Joan the Luminant (Banner Lords) — new, 2026-12-11
 - Blood Marchioness Mina (Undead Hordes) — new, seen 2026-12-20
 
-## Legendary (43)
+## Legendary (47)
 
+- Mithrala Lifebane (Dark Elves) — new, seen 2026-12-25
+- Kro'khad the Throatripper (Orcs) — new, seen 2026-12-25
+- Gracchos Turn-drake (Demonspawn) — new, seen 2026-12-25
+- Tatsu (Shadowkin) — new, seen 2026-12-25
 - Arix (Knights Revenant)
 - Blizaar the Howler (Ogryn Tribes)
 - Brewguard Jeroboam (Ogryn Tribes)

@@ -1503,5 +1503,33 @@
   "faction": "Knights Revenant",
   "copies": 1,
   "awakening": 0
+ },
+ {
+  "name": "Mithrala Lifebane",
+  "rarity": "Legendary",
+  "faction": "Dark Elves",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Kro'khad the Throatripper",
+  "rarity": "Legendary",
+  "faction": "Orcs",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Gracchos Turn-drake",
+  "rarity": "Legendary",
+  "faction": "Demonspawn",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Tatsu",
+  "rarity": "Legendary",
+  "faction": "Shadowkin",
+  "copies": 1,
+  "awakening": 0
  }
 ]

@@ -135,3 +135,8 @@
 ## 2026-12-22 (relics and stat targets)
 - New plan/relics-and-stats.md from the Dec 20 recording's relic storage and stat panels plus HellHades' relic picks.
 - Cat's Gaze now goes to The Tin Woodman: HellHades doesn't list it for Othorion, whose first pick is an Irethi Coronet, and the account has two.
+
+## 2026-12-25 (Dec 25 recording, Jaxios fusion verdict)
+- Roster 219: Mithrala Lifebane, Kro'khad the Throatripper, Gracchos Turn-drake, Tatsu. Kits fetched.
+- Jaxios fusion can't be finished from the events left (14 of 16 Rares); tokens held for Packmaster Shy'ek, now that Kro'khad is owned.
+- Build queue: Mithrala, Joan, Kro'khad first. Dec 25 stats for Othorion, Tin Woodman and Scarecrow.
