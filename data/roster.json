@@ -270,7 +270,7 @@
   "rarity": "Legendary",
   "faction": "Barbarians",
   "copies": 1,
-  "awakening": 2
+  "awakening": 4
  },
  {
   "name": "Vallaryn the Equalizer",
@@ -907,7 +907,7 @@
   "rarity": "Epic or Rare",
   "faction": "",
   "copies": 1,
-  "awakening": null
+  "awakening": 0
  },
  {
   "name": "Grunch Killjoy",
