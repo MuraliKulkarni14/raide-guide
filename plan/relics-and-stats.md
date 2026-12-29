@@ -13,7 +13,7 @@ Sources: the Dec 20 recording (equipped relics, relic storage, stat panels, chec
 | Rector Drath | none | **Demonic Effigy** (spare) | Tier list names him |
 | Joan | none | **Volcardiac Heart** (Mythical, new 2026-12-29) | HellHades' first pick for her; up to +96 RES feeds her heals and hits. Gems: Buff Depletion, Damage Mitigation, Bolstered Defense, Invigorated. Aniri keeps her Journal. Next in line: Mithrala, then Brogni (also their first pick), Ukko (second pick) |
 
-Keep: Folan (Irethi Coronet), Lion (Gilded Dragonstone), Dorothy (Molten Deathbell), Scarecrow (Hand of Uncreation), Khamir and Pythion (Journal), Geomancer (Golden Elixir), Vestele (Malefic Talon), Tuhanarak (Gilded Pinion).
+Keep: Folan (Irethi Coronet), Lion (Gilded Dragonstone), Scarecrow (Hand of Uncreation), Khamir and Pythion (Journal), Geomancer (Golden Elixir), Vestele (Malefic Talon), Tuhanarak (Gilded Pinion).
 
 Empty gem sockets: Teox and Coldheart (Pierce Defenses), Lion's square (Strengthening Will), Brogni and Duedan (both).
 
@@ -55,4 +55,6 @@ HH = HellHades mid-game band. Est = own estimate, not sourced.
 ## Mithrala, 2026-12-29 (user screenshot, 6★ level 1, all gear on)
 HP 41,725 · ATK 1,262 · DEF 2,020 · SPD 267 · C.RATE 45 · C.DMG 96 · RES 243 · ACC 420. HP and DEF still rise with levels.
 - ACC 420 already meets the ~410 for Nightmare Hydra. SPD 267 is over the ~228 needed to follow Khamir in arena. Next substats: HP and RES.
-- Relic: **Harp of Kasbiel** (unused spare; HP, RES, SPD, and Turn Meter when a skill deals no damage, which is her A3). On AyumiLove's list for her. A second Volcardiac Heart would replace it.
+- Relic: **Molten Deathbell** (rare, +9; user screenshot 2026-12-29), HellHades' second pick for her. It looks like the one Dorothy wore on Dec 25 (same rank, level, stats and gem). Keep it here: Mithrala's Petrification can trigger on enemy turns, Dorothy's Stun only on her own.
+- **Dorothy takes the spare Harp of Kasbiel** if her slot is now empty: Windstorm deals no damage, so it fills her Turn Meter. She drops to about 413 ACC, still enough for Nightmare Hydra; her arena speed isn't hurt.
+- The stats above were taken before the relic screenshot, and power was 1,670 higher. Recheck ACC (410+).
