@@ -68,3 +68,6 @@ Gear seen on the Dec 20 recording: six armour pieces from five sets (two Daze, t
 **Pythion regeared (user screenshot 2026-12-29, silver ran out):** 7 Protection pieces (six armour + ring) and a Stoneskin banner; amulet slot empty. HP 59,776 · DEF 3,039 · SPD 235 · RES 217 · ACC 40, power 39,854 (was 30,565). Speed is met.
 - Levels: weapon +10; helmet, shield, gloves, chest +12; boots +16; ring and banner +0.
 - Silver order: fill the amulet, banner, chest, gloves, ring, helmet and shield, weapon last. A Protection amulet is the 8th piece (+8% SPD); a Protection banner would be the 9th (75% buff protection).
+
+**Pythion, parked here by the user (second screenshot 2026-12-29):** 8 Protection pieces (six armour, ring, banner) plus a non-Protection amulet. HP 61,307 · DEF 3,230 · SPD 245 · RES 244 · ACC 51, power 45,184. Ready for arena defence.
+- Later, with silver: banner, ring and amulet are still +0, then chest and gloves +12 → +16. A Lizardmen Protection amulet is the 9th piece.
