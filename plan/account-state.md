@@ -4,6 +4,7 @@ As of 2026-12-06. Update this file when things change.
 
 ## Relics owned
 - The Cat's Gaze (legendary event relic, ignore DEF): **move to The Tin Woodman** (2026-12-22, see relics-and-stats.md). Superseded reasoning for Othorion (2026-12-14): The user saw Siegfrund deal weak Hydra damage; Othorion has no built-in Ignore DEF.
+- **Volcardiac Heart** (Mythical, got it 2026-12-29): Joan. 10% Magma Shield for 2 turns at battle start, and again when she loses 25% HP in one hit
 - Wand of Submission x3, two unused (reflects hard CC; arena relic). Full list: relics-and-stats.md
 
 ## Currencies and tokens

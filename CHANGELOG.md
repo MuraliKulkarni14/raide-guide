@@ -140,3 +140,6 @@
 - Roster 219: Mithrala Lifebane, Kro'khad the Throatripper, Gracchos Turn-drake, Tatsu. Kits fetched.
 - Jaxios fusion can't be finished from the events left (14 of 16 Rares); tokens held for Packmaster Shy'ek, now that Kro'khad is owned.
 - Build queue: Mithrala, Joan, Kro'khad first. Dec 25 stats for Othorion, Tin Woodman and Scarecrow.
+
+## 2026-12-29
+- New relic Volcardiac Heart assigned to Joan (replaces the Journal of Necrotos move).

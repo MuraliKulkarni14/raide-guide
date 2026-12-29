@@ -11,7 +11,7 @@ Sources: the Dec 20 recording (equipped relics, relic storage, stat panels, chec
 | Mighty Ukko | none | **Wand of Submission** (second spare) | HellHades' first pick for him |
 | Theimios | not seen | **Sporeburst Rod** (2 spare) | HellHades' third pick, free |
 | Rector Drath | none | **Demonic Effigy** (spare) | Tier list names him |
-| Joan | none | **Journal of Necrotos** from Aniri | Own judgement: +15% heals and Turn Meter boosts, and she does both |
+| Joan | none | **Volcardiac Heart** (Mythical, new 2026-12-29) | HellHades' first pick for her; up to +96 RES feeds her heals and hits. Gems: Buff Depletion, Damage Mitigation, Bolstered Defense, Invigorated. Aniri keeps her Journal. Next in line: Mithrala, then Brogni (also their first pick), Ukko (second pick) |
 
 Keep: Folan (Irethi Coronet), Lion (Gilded Dragonstone), Dorothy (Molten Deathbell), Scarecrow (Hand of Uncreation), Khamir and Pythion (Journal), Geomancer (Golden Elixir), Vestele (Malefic Talon), Tuhanarak (Gilded Pinion).
 
