@@ -58,3 +58,9 @@ HP 41,725 · ATK 1,262 · DEF 2,020 · SPD 267 · C.RATE 45 · C.DMG 96 · RES 2
 - Relic: **Molten Deathbell** (rare, +9; user screenshot 2026-12-29), HellHades' second pick for her. It looks like the one Dorothy wore on Dec 25 (same rank, level, stats and gem). Keep it here: Mithrala's Petrification can trigger on enemy turns, Dorothy's Stun only on her own.
 - **Dorothy takes the spare Harp of Kasbiel** if her slot is now empty: Windstorm deals no damage, so it fills her Turn Meter. She drops to about 413 ACC, still enough for Nightmare Hydra; her arena speed isn't hurt.
 - The stats above were taken before the relic screenshot, and power was 1,670 higher. Recheck ACC (410+).
+
+## Pythion regear, 2026-12-29
+Gear seen on the Dec 20 recording: six armour pieces from five sets (two Daze, the rest singles), so no set bonus; amulet at +0, ring +12, banner +16. HP 78,408 · DEF 3,024 · SPD 240 · RES 109 · ACC 147. Main stats not visible.
+- Targets: SPD 230–240 (about 230 needed to follow Khamir), RES 300+, HP 70k+, DEF 3,000. ACC is unused. RES and HP targets are our estimate, not a site's.
+- Sets: Protection first (1–9 pieces; 1: +20 RES, 2: +15% HP, 3: +12% SPD, 4: 25% chance to protect his buffs), else Righteous (2: +10% SPD, +40 RES) and Speed (2: +12% SPD) pairs. Stoneskin at 4+ if spare.
+- Mains: boots SPD, chest RES, gloves HP%, ring HP, amulet HP or DEF, banner RES. Substats SPD, RES, HP%, DEF%.
