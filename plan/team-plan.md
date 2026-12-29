@@ -281,3 +281,8 @@ Other options (unchanged): Mad Hatter (2) + Greathoof Loriaca (1). Titus needs W
 - Video teams + role substitutes: `pipeline/runs/2026-12-07/feasibility.md`, `pipeline/runs/2026-12-07/substitutes.md`
 - Cat's Gaze holders: https://hellhades.com/raid-shadow-legends-relic-tier-list/
 - Rhazin rework: https://hellhades.com/rhazin-scarhide-champion-spotlight/
+
+## Dragon Turn Attack, Epics only (event starts about 2026-12-30)
+- **Team:** Whisper (lead, +29% ATK in Dungeons), Geomancer, Siegehulk, Fenax, Rector Drath. All five fully booked. Untested. If nobody dies, swap Drath for Archmage Hellmut (+30% C.RATE, C.DMG, SPD to all; needs speed gear).
+- **Order:** Geomancer (HP Burn + Weaken) → Siegehulk (Decrease DEF) → Whisper → Fenax. On Dec 20 Siegehulk had 182 SPD and Whisper 211, so Siegehulk needs about 215–220.
+- **Points per run** (Calverus' Turn Attack calculator, min–max by turns): Normal 17–20 15–53 for 16 energy; 21–24 19–66 for 18; 25 23–80 for 20; Hard 1–4 25–88 for 20; Hard 5–9 26–93; Hard 10 30–106.
