@@ -155,6 +155,18 @@ Built from kit text, HellHades arena ratings (0-10) and the Dec 20/25 stat panel
 - **Swap vs Stone Skin:** Vestele for Talenna (her A2 ignores Stone Skin and Block Damage). She has 212 and needs 230.
 - **Swap vs Block Damage / Unkillable:** Folan for Talenna (230, needs 231).
 
+### Gold IV reality check (user screenshot 2026-12-29: 2,938 points, Gold V at 3,200)
+Three of the four visible full teams run **Embrys the Anomaly** (Force). Portraits matched against AyumiLove images.
+- **Default vs Embrys: Folan in Talenna's place** (Khamir, Dorothy, Siegfrund, Folan). Folan is Spirit, strong against Force; Siegfrund is Magic, weak against Force, so Folan kills Embrys. Folan needs 231 SPD, has 230.
+- **Never use Talenna into Orynyx Mindcrawler:** raising cooldowns gives him an Instant Turn.
+- Don't leave Embrys alive after buffing: The Unmaking turns buffs into debuffs.
+
+| Opponent | Team | Call |
+|---|---|---|
+| Ericvv68 (+7) | Sun Wukong, Mithrala, Helicath, Embrys | Best of the three; Folan ignores Helicath's Block Damage |
+| Dekapitator115 (+6) | Arbiter, Orynyx, Embrys, Vestele | Skip unless out of targets: built to go first |
+| Holliebo (+9) | Embrys, Leonardo, Odin, Hilvi | Skip: 586K, stuns, freezes, strips |
+
 ### Defence now: Khamir (lead), Siegfrund, The Cowardly Lion, Pythion
 - Lion: +60% DEF, AoE True Fear. 204 SPD now, needs 229 to follow Khamir. Pythion (240): cleanse, Block Debuffs, revive all, 78k HP. Khamir revives all too. Siegfrund survives one fatal hit and turns into a reviver when he's last alive.
 - Same gear works for attack and defence.
