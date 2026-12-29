@@ -56,7 +56,7 @@ Already full: **Othorion** (Helmsmasher done), Folan, Ezio, Tin Woodman, Dorothy
 6. **Scarecrow** 8→15 (fully booked, half-mastered), then **Mikage** once she's fused and 60. None for Mina for now.
 Cheap finishes when scrolls are left over: Whisper 14/15, Aniri 13/15, Drath 13/15, Lion 12/15.
 
-**Mithrala goes ahead of everyone but Siegfrund once she's 60.** Defense + Support, HellHades "Hex Setup" (read 2026-12-29):
+**Mithrala: done** (user, 2026-12-29: redone from HellHades "General Build", Offense + Support). Now Defense + Support, HellHades "Hex Setup". Next scrolls go to Siegfrund, then Joan:
 - Support: Pinpoint Accuracy; Shieldbearer, Charged Focus; Swarm Smiter, Arcane Celerity; Lore of Steel, Evil Eye; Master Hexer; Eagle-Eye.
 - Defense: Tough Skin; Blastproof; Resurgent; Delay Death; Retribution, Deterrence.
 
