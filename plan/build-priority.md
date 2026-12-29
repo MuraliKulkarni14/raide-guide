@@ -60,6 +60,8 @@ Cheap finishes when scrolls are left over: Whisper 14/15, Aniri 13/15, Drath 13/
 - Support: Pinpoint Accuracy; Shieldbearer, Charged Focus; Swarm Smiter, Arcane Celerity; Lore of Steel, Evil Eye; Master Hexer; Eagle-Eye.
 - Defense: Tough Skin; Blastproof; Resurgent; Delay Death; Retribution, Deterrence.
 
+**Pythion: keep as is, save the free reset** (discussed 2026-12-29). His tree on the Dec 20 recording is exactly HellHades' second PvP setup (Defense 7, Support 8, Timely Intervention). Other option: Unshakeable (+50 RES) in place of Spirit Haste and Timely Intervention; only worth it once his gear RES is high. On Dec 20 he had 109 RES and 147 unused ACC, so swap ACC gear for RES first, keeping about 240 SPD.
+
 ## C2. Siegfrund: keep his build, add a Hydra tank preset (revised 2026-12-14)
 The user says he's **fine in dungeons and Faction Wars**, but his damage isn't outstanding, and he's not tanky enough in Hydra. So:
 - **Leave his current gear alone** for dungeons and Faction Wars. It works.
