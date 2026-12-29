@@ -64,3 +64,7 @@ Gear seen on the Dec 20 recording: six armour pieces from five sets (two Daze, t
 - Targets: SPD 230–240 (about 230 needed to follow Khamir), RES 300+, HP 70k+, DEF 3,000. ACC is unused. RES and HP targets are our estimate, not a site's.
 - Sets: Protection first (1–9 pieces; 1: +20 RES, 2: +15% HP, 3: +12% SPD, 4: 25% chance to protect his buffs), else Righteous (2: +10% SPD, +40 RES) and Speed (2: +12% SPD) pairs. Stoneskin at 4+ if spare.
 - Mains: boots SPD, chest RES, gloves HP%, ring HP, amulet HP or DEF, banner RES. Substats SPD, RES, HP%, DEF%.
+
+**Pythion regeared (user screenshot 2026-12-29, silver ran out):** 7 Protection pieces (six armour + ring) and a Stoneskin banner; amulet slot empty. HP 59,776 · DEF 3,039 · SPD 235 · RES 217 · ACC 40, power 39,854 (was 30,565). Speed is met.
+- Levels: weapon +10; helmet, shield, gloves, chest +12; boots +16; ring and banner +0.
+- Silver order: fill the amulet, banner, chest, gloves, ring, helmet and shield, weapon last. A Protection amulet is the 8th piece (+8% SPD); a Protection banner would be the 9th (75% buff protection).
