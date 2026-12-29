@@ -140,11 +140,30 @@ Order: Barbarians and Dark Elves first (open now, and +15 stars ends reward part
 
 ---
 
-## Arena (lower priority)
-- **Offence A:** Dorothy Gale (lead), Tuhanarak, Folan Silverhart, Vestele Riverthorn.
-- **Offence B:** Siegfrund the Nephilim (lead), Mighty Ukko, The Cowardly Lion, Visix the Unbowed. Visix's Provoke bypasses Mercurial's Total Guard.
-- **Defence:** Tuhanarak, Underpriest Brogni (RES build), Visix the Unbowed, Mighty Ukko.
-- Theimios is a recent Provoke + poison arena piece (EPYRE Cob, 7d), but he is in the Nightmare Hydra key. Arena doesn't lock champions, so use him in both.
+## Arena (2026-12-29, replaces the Dec 7 teams)
+Built from kit text, HellHades arena ratings (0-10) and the Dec 20/25 stat panels. Untested in the user's bracket. Speeds are panel values and exclude Area Bonuses and enemy effects.
+
+### Attack, go first: Khamir (lead), Talenna, Dorothy, Siegfrund
+| Order | Champion | Panel SPD | With Khamir's 20% aura | Turn Meter after Khamir | Job |
+|---|---|---|---|---|---|
+| 1 | Khamir (9) | 311 | 333 | - | +25% Turn Meter, +50% ATK, +30% SPD |
+| 2 | Talenna (9) | 278 | 300 | 115% | Enemy cooldowns +2, enemy buffs -2 turns |
+| 3 | Dorothy (9) | 245 | 267 | 105% | Decrease DEF 60%, or steal all buffs + Stun |
+| 4 | Siegfrund (10) | 239 | 261 | 103% | Seraphic Wave, then Rage (ignores 50% DEF) |
+
+- All three followers pass 100% on Khamir's turn, so only an enemy faster than about 333 real SPD cuts in. Any follower needs about 228-231 panel SPD.
+- **Swap vs Stone Skin:** Vestele for Talenna (her A2 ignores Stone Skin and Block Damage). She has 212 and needs 230.
+- **Swap vs Block Damage / Unkillable:** Folan for Talenna (230, needs 231).
+
+### Defence now: Khamir (lead), Siegfrund, The Cowardly Lion, Pythion
+- Lion: +60% DEF, AoE True Fear. 204 SPD now, needs 229 to follow Khamir. Pythion (240): cleanse, Block Debuffs, revive all, 78k HP. Khamir revives all too. Siegfrund survives one fatal hit and turns into a reviver when he's last alive.
+- Same gear works for attack and defence.
+
+### Defence later (go second): Mithrala, Joan, Siegfrund, Mighty Ukko
+- Needs Mithrala, Joan and Ukko at 60. Mithrala's Hex petrifies attackers, Joan revives and carries Volcardiac Heart, Ukko steals buffs and carries a Wand of Submission.
+- Replaces the old Visix defence: she is level 22.
+
+---
 
 ## Dungeons (lower priority)
 | Dungeon | Team |

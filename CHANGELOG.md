@@ -143,3 +143,4 @@
 
 ## 2026-12-29
 - New relic Volcardiac Heart assigned to Joan (replaces the Journal of Necrotos move).
+- Arena attack and defence rebuilt around Khamir's 311 SPD. Cat's Gaze is on Tin Woodman and a Wand of Submission is on Ukko (user).
