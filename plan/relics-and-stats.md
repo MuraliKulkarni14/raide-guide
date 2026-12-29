@@ -51,3 +51,8 @@ HH = HellHades mid-game band. Est = own estimate, not sourced.
 - Othorion has 24 points of crit rate over the 100% cap. Trade it for ACC: 197 is under even Normal Hydra (~215), and Hard wants ~265.
 - Tin Woodman is at the crit cap; crit damage and ACC are next.
 - **Relic moves still open:** Cat's Gaze is still on Siegfrund, Othorion wears Malefic Talon, Tin Woodman wears Gilded Dragonstone.
+
+## Mithrala, 2026-12-29 (user screenshot, 6★ level 1, all gear on)
+HP 41,725 · ATK 1,262 · DEF 2,020 · SPD 267 · C.RATE 45 · C.DMG 96 · RES 243 · ACC 420. HP and DEF still rise with levels.
+- ACC 420 already meets the ~410 for Nightmare Hydra. SPD 267 is over the ~228 needed to follow Khamir in arena. Next substats: HP and RES.
+- Relic: **Harp of Kasbiel** (unused spare; HP, RES, SPD, and Turn Meter when a skill deals no damage, which is her A3). On AyumiLove's list for her. A second Volcardiac Heart would replace it.

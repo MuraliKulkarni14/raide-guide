@@ -171,6 +171,8 @@ Three of the four visible full teams run **Embrys the Anomaly** (Force). Portrai
 - Lion: +60% DEF, AoE True Fear. 204 SPD now, needs 229 to follow Khamir. Pythion (240): cleanse, Block Debuffs, revive all, 78k HP. Khamir revives all too. Siegfrund survives one fatal hit and turns into a reviver when he's last alive.
 - Same gear works for attack and defence.
 
+- **Mithrala replaces The Cowardly Lion here as soon as she's 60**: 267 SPD keeps her in Khamir's order, and Lion misses it.
+
 ### Defence later (go second): Mithrala, Joan, Siegfrund, Mighty Ukko
 - Needs Mithrala, Joan and Ukko at 60. Mithrala's Hex petrifies attackers, Joan revives and carries Volcardiac Heart, Ukko steals buffs and carries a Wand of Submission.
 - Replaces the old Visix defence: she is level 22.

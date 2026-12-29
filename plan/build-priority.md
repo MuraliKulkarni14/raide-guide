@@ -6,7 +6,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 ## A. Before the crypts that open next (Faction Wars, 730/945)
 1. **Relic moves** (plan/relics-and-stats.md): Cat's Gaze → Tin Woodman, second Irethi Coronet → Othorion, the two spare Wands of Submission → Siegfrund and Ukko.
    Not done yet on Dec 25: Cat's Gaze is still on Siegfrund, Othorion still wears Malefic Talon, Tin Woodman still wears Gilded Dragonstone.
-2. **Mithrala Lifebane 22→60** (new, seen Dec 25; bare: no gear, relic or masteries). HellHades 10/10 overall, with 10s in Hydra, Demon Lord and Arena; AyumiLove rank S. AoE Hex, +50% ATK, +60% DEF, full cleanse, Shield, Strengthen, +80 ACC aura in all battles. Leads Dark Elves (21 missing). Build SPD, ACC, HP%.
+2. **Mithrala Lifebane: XP to 60** (user screenshot 2026-12-29: 6★, fully ascended, geared, level 1/60). HellHades 10/10 overall, with 10s in Hydra, Demon Lord and Arena; AyumiLove rank S. AoE Hex, +50% ATK, +60% DEF, full cleanse, Shield, Strengthen, +80 ACC aura in all battles. Leads Dark Elves (21 missing). Build SPD, ACC, HP%.
 3. **Joan the Luminant 42→60** (already 6★, so she needs XP only; Banner Lords, 17 missing).
 4. **Kro'khad the Throatripper 22→60** (new, seen Dec 25). The nuker the Orcs lacked (36 missing, the biggest gap): HellHades 9 overall, Hydra 10, FW damage 10. Then **Tagoar 50→60**. Zargala stays at 50.
 4b. **Armina 50→60, Scyl of the Drakes 50→60** (Barbarians, 8 missing).
@@ -55,6 +55,10 @@ Already full: **Othorion** (Helmsmasher done), Folan, Ezio, Tin Woodman, Dorothy
 5. **Theimios**: 0/15 (Hydra lead and Arena provoker).
 6. **Scarecrow** 8→15 (fully booked, half-mastered), then **Mikage** once she's fused and 60. None for Mina for now.
 Cheap finishes when scrolls are left over: Whisper 14/15, Aniri 13/15, Drath 13/15, Lion 12/15.
+
+**Mithrala goes ahead of everyone but Siegfrund once she's 60.** Defense + Support, HellHades "Hex Setup" (read 2026-12-29):
+- Support: Pinpoint Accuracy; Shieldbearer, Charged Focus; Swarm Smiter, Arcane Celerity; Lore of Steel, Evil Eye; Master Hexer; Eagle-Eye.
+- Defense: Tough Skin; Blastproof; Resurgent; Delay Death; Retribution, Deterrence.
 
 ## C2. Siegfrund: keep his build, add a Hydra tank preset (revised 2026-12-14)
 The user says he's **fine in dungeons and Faction Wars**, but his damage isn't outstanding, and he's not tanky enough in Hydra. So:
