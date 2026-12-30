@@ -37,6 +37,17 @@ What the heads demand (HellHades head guides):
 
 Since 2026-12-07 these five head counters are **mandatory** in every key, and synergy is scored too (see "How synergy is scored" below).
 
+### Brutal key, Rotation 1 (from 2026-12-30; untested)
+Heads (AyumiLove rotation table; inferred from Rotation 6 before it, check in game): Decay (Force), Torment (Magic), Suffering (Spirit), Mischief (Spirit); substitutes Blight (Magic), Wrath (Force).
+**Tuhanarak (lead, +70 ACC), Stonebound Thisbe, Wallmaster Othorion, Folan Silverhart, Skeuramis, Rector Drath.**
+- Hex + Block Buffs: Thisbe; Folan spreads both. Backup Block Buffs: Othorion, Tuhanarak.
+- Decay's Provoke: Skeuramis (307 ACC, 466 RES on Dec 20). It isn't an attack, so his bad affinity doesn't matter.
+- Torment: Drath's Perfect Veil, only on allies at full HP. He revives too. Cleanse: Tuhanarak every turn.
+- Damage: Othorion (strong into both Spirit heads), Folan (strong into Decay and Wrath).
+- Brutal RES is 175–255, so aim for about 280 ACC in battle. With the aura on Dec 20 stats: Thisbe 257, Othorion 267.
+- Weak spot: Thisbe (level 50, 160 SPD). **Mithrala replaces her and leads (+80 ACC) at 60.** Dealer swap: The Cowardly Lion for Skeuramis.
+- Best Brutal chest needs over 29.4M per AyumiLove.
+
 ### Key 1 — Nightmare (revised 2026-12-08)
 **Theimios the Everdrinker (lead), Stonebound Thisbe, Siegfrund the Nephilim, Geomancer, Dorothy Gale, Underpriest Brogni.**
 
