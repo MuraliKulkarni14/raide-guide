@@ -48,6 +48,12 @@ Heads (AyumiLove rotation table; inferred from Rotation 6 before it, check in ga
 - Weak spot: Thisbe (level 50, 160 SPD). **Mithrala replaces her and leads (+80 ACC) at 60.** Dealer swap: The Cowardly Lion for Skeuramis.
 - Best Brutal chest needs over 29.4M per AyumiLove.
 
+### Second key, Rotation 1 (2026-12-30; untested)
+**The Scarecrow (lead, +60 ACC), Joan the Luminant, Stonebound Thisbe, Dorothy Gale, The Tin Woodman, The Cowardly Lion.** No overlap with the Brutal key.
+- Hex + Block Buffs: Thisbe (187 ACC on Dec 20, 247 with the aura, plus Scarecrow's Increase ACC). Decrease DEF: Dorothy. Damage: Tin Woodman, Lion. Revive: Joan, Scarecrow. Cleanse, Increase ATK/RES: Joan.
+- Oz four: Tin Woodman takes 30% of their damage, and Dorothy's Furious Tornado has no cooldown.
+- Gaps: no Provoke for Decay, no Veil for Torment (Lion's fear reset helps only him). Try Hard first.
+
 ### Key 1 — Nightmare (revised 2026-12-08)
 **Theimios the Everdrinker (lead), Stonebound Thisbe, Siegfrund the Nephilim, Geomancer, Dorothy Gale, Underpriest Brogni.**
 
