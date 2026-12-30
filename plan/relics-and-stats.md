@@ -71,3 +71,11 @@ Gear seen on the Dec 20 recording: six armour pieces from five sets (two Daze, t
 
 **Pythion, parked here by the user (second screenshot 2026-12-29):** 8 Protection pieces (six armour, ring, banner) plus a non-Protection amulet. HP 61,307 · DEF 3,230 · SPD 245 · RES 244 · ACC 51, power 45,184. Ready for arena defence.
 - Later, with silver: banner, ring and amulet are still +0, then chest and gloves +12 → +16. A Lizardmen Protection amulet is the 9th piece.
+
+## Rector Drath build (2026-12-30)
+Dec 20 recording: HP 50,556, DEF 2,451, SPD 197, RES 207, ACC 120; mixed five-star gear, no relic, fully booked, masteries 13/15 (Defense + Support, HellHades' "Heal/Revive" tree), blessing Survival Instinct.
+- Stats (HellHades): SPD, RES, HP%, DEF%. Sets: Speed, Guardian, Curing, Reflex, Perception (AyumiLove also: Relentless, Regeneration, Immortal). Boots SPD, gloves HP%, chest HP% or RES, banner RES or HP.
+- Targets (Est): 230 SPD first, then 60k HP, 3,000 DEF, 300 RES. No ACC: her only debuff is Decrease ATK on A1 (50% chance booked); heal, Perfect Veil and revive don't use it.
+- Perfect Veil lands only on allies at full HP after her heal (45% of her MAX HP booked), so HP is her second stat.
+- Relic: Demonic Effigy (spare) for now. HellHades lists Wand of Submission, Journal of Necrotos, Perched Shadow.
+- Masteries: two left, ending in Timely Intervention.
