@@ -44,7 +44,8 @@ Heads (AyumiLove rotation table; inferred from Rotation 6 before it, check in ga
 - Decay's Provoke: Skeuramis (307 ACC, 466 RES on Dec 20). It isn't an attack, so his bad affinity doesn't matter.
 - Torment: Drath's Perfect Veil, only on allies at full HP. He revives too. Cleanse: Tuhanarak every turn.
 - Damage: Othorion (strong into both Spirit heads), Folan (strong into Decay and Wrath).
-- Brutal RES is 175–255, so aim for about 280 ACC in battle. With the aura on Dec 20 stats: Thisbe 257, Othorion 267.
+- **ACC for Brutal: 330 in battle while Suffering is out** (corrected 2026-12-30; earlier said 280). HellHades' rule: head RES + 25, + 50 with Suffering out. Decay 310, Torment 270, Mischief 250, Suffering 330; substitutes Blight 290, Wrath 300. With Mithrala's +80 on Dec 20 stats: Folan 429, Skeuramis 387, Tuhanarak 377, Othorion 277, so **Othorion opens with Forever Marked (+50% ACC, extra turn), then Falcon Shot**. In the second key Scarecrow's Smart Thinking goes before Thisbe.
+- **RES to stop Mischief's steal on Brutal: about 450** (his ACC 345 + 105, the margin in HellHades' Normal example: 250 ACC, 355 RES). Only the ally with the most buffs is hit, so one "Mischief target" is enough: **Skeuramis** (466 RES on Dec 20; gives himself Counterattack and Continuous Heal). Decrease ACC 50% on Mischief also lowers the need.
 - Weak spot: Thisbe (level 50, 160 SPD). **Mithrala replaces her and leads (+80 ACC) at 60.** Dealer swap: The Cowardly Lion for Skeuramis.
 - Best Brutal chest needs over 29.4M per AyumiLove.
 
