@@ -79,3 +79,4 @@ Dec 20 recording: HP 50,556, DEF 2,451, SPD 197, RES 207, ACC 120; mixed five-st
 - Perfect Veil lands only on allies at full HP after her heal (45% of her MAX HP booked), so HP is her second stat.
 - Relic: Demonic Effigy (spare) for now. HellHades lists Wand of Submission, Journal of Necrotos, Perched Shadow.
 - Masteries: two left, ending in Timely Intervention.
+- Sets (AyumiLove artifact guide, read 2026-12-30): **Reflex (4) + Speed (2) if she still reaches about 220 SPD**; otherwise Speed / Righteous pairs (Righteous: SPD +10%, RES +40), then Immortal (HP +15%, 3% heal a turn). Reflex: 40% chance to cut a random skill's cooldown by 1 turn. Skip Perception, its ACC is wasted on her.
