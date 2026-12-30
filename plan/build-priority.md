@@ -6,7 +6,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 ## A. Before the crypts that open next (Faction Wars, 730/945)
 1. **Relic moves** (plan/relics-and-stats.md): Cat's Gaze → Tin Woodman, second Irethi Coronet → Othorion, the two spare Wands of Submission → Siegfrund and Ukko.
    Not done yet on Dec 25: Cat's Gaze is still on Siegfrund, Othorion still wears Malefic Talon, Tin Woodman still wears Gilded Dragonstone.
-2. **Mithrala Lifebane: XP to 60** (user screenshot 2026-12-29: 6★, fully ascended, geared, level 1/60). HellHades 10/10 overall, with 10s in Hydra, Demon Lord and Arena; AyumiLove rank S. AoE Hex, +50% ATK, +60% DEF, full cleanse, Shield, Strengthen, +80 ACC aura in all battles. Leads Dark Elves (21 missing). Build SPD, ACC, HP%.
+2. ~~Mithrala Lifebane to 60~~ **done (user, 2026-12-30)**. Next is Joan. Mithrala still gets the next 8 Legendary tomes. HellHades 10/10 overall, with 10s in Hydra, Demon Lord and Arena; AyumiLove rank S. AoE Hex, +50% ATK, +60% DEF, full cleanse, Shield, Strengthen, +80 ACC aura in all battles. Leads Dark Elves (21 missing). Build SPD, ACC, HP%.
 3. **Joan the Luminant 42→60** (already 6★, so she needs XP only; Banner Lords, 17 missing).
 4. **Kro'khad the Throatripper 22→60** (new, seen Dec 25). The nuker the Orcs lacked (36 missing, the biggest gap): HellHades 9 overall, Hydra 10, FW damage 10. Then **Tagoar 50→60**. Zargala stays at 50.
 4b. **Armina 50→60, Scyl of the Drakes 50→60** (Barbarians, 8 missing).

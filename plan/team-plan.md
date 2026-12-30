@@ -39,7 +39,7 @@ Since 2026-12-07 these five head counters are **mandatory** in every key, and sy
 
 ### Brutal key, Rotation 1 (from 2026-12-30; untested)
 Heads (AyumiLove rotation table; inferred from Rotation 6 before it, check in game): Decay (Force), Torment (Magic), Suffering (Spirit), Mischief (Spirit); substitutes Blight (Magic), Wrath (Force).
-**Tuhanarak (lead, +70 ACC), Stonebound Thisbe, Wallmaster Othorion, Folan Silverhart, Skeuramis, Rector Drath.**
+**Mithrala Lifebane (lead, +80 ACC; level 60 on 2026-12-30), Tuhanarak, Wallmaster Othorion, Folan Silverhart, Skeuramis, Rector Drath.** Thisbe is the swap for Tuhanarak if Hex drops off. The Thisbe version below is superseded.
 - Hex + Block Buffs: Thisbe; Folan spreads both. Backup Block Buffs: Othorion, Tuhanarak.
 - Decay's Provoke: Skeuramis (307 ACC, 466 RES on Dec 20). It isn't an attack, so his bad affinity doesn't matter.
 - Torment: Drath's Perfect Veil, only on allies at full HP. He revives too. Cleanse: Tuhanarak every turn.
@@ -178,7 +178,7 @@ Three of the four visible full teams run **Embrys the Anomaly** (Force). Portrai
 | Dekapitator115 (+6) | Arbiter, Orynyx, Embrys, Vestele | Skip unless out of targets: built to go first |
 | Holliebo (+9) | Embrys, Leonardo, Odin, Hilvi | Skip: 586K, stuns, freezes, strips |
 
-### Defence now: Khamir (lead), Siegfrund, The Cowardly Lion, Pythion
+### Defence now (2026-12-30): Khamir (lead), Mithrala, Siegfrund, Pythion. Before Mithrala was 60: The Cowardly Lion in her place
 - Lion: +60% DEF, AoE True Fear. 204 SPD now, needs 229 to follow Khamir. Pythion (240): cleanse, Block Debuffs, revive all, 78k HP. Khamir revives all too. Siegfrund survives one fatal hit and turns into a reviver when he's last alive.
 - Same gear works for attack and defence.
 
