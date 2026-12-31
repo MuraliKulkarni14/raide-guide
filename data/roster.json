@@ -1531,5 +1531,19 @@
   "faction": "Shadowkin",
   "copies": 1,
   "awakening": 0
+ },
+ {
+  "name": "Michinaki",
+  "rarity": "Legendary",
+  "faction": "Shadowkin",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Teela Goremane",
+  "rarity": "Legendary",
+  "faction": "Orcs",
+  "copies": 1,
+  "awakening": 0
  }
 ]

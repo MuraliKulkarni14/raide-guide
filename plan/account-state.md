@@ -7,6 +7,9 @@ As of 2026-12-06. Update this file when things change.
 - **Volcardiac Heart** (Mythical, got it 2026-12-29): Joan. 10% Magma Shield for 2 turns at battle start, and again when she loses 25% HP in one hit
 - Wand of Submission x3: Siegfrund wears one (user, 2026-12-29); Mighty Ukko wears one (user, 2026-12-29); the third is on Valeria (Dec 25 recording). Before that, two unused (reflects hard CC; arena relic). Full list: relics-and-stats.md
 
+## New champions
+- 2026-12-31 (user screenshot, Extra Legendary event): **Michinaki** (Legendary, Shadowkin) and **Teela Goremane** (Legendary, Orcs), both level 1. Teela is in the Reserve Vault: AoE HP Burn, Hex, Leech, Continuous Heal, +50 RES aura; Orc crypt and later third-key Hydra. 3 Sacred Shards left.
+
 ## Currencies and tokens
 - **2026-12-25: tokens held at 3; Packmaster Shy'ek (2) next, because Kro'khad is now owned. Jaxios fusion out of reach (14 of 16 Rares possible).** 12.39M silver, 3,647 gems, 310 energy, 154/170 champion slots.
 - Older note: Fusion tokens: 3 (Tier 1 swap costs 3; swapping also forfeits that fusion's token). Recommendation 2026-12-08 (revised): for Nightmare Hydra, **Packmaster Shy'ek now (2), save for Krokhad (3)**; Gnut if tokens are rare. **No swap in December (user, 2026-12-09); tokens held at 3.** Background: next is Jaxios Zale (from Dec 14, Arena-only per EPYRE Cob), so complete it if affordable and swap for Gnut (or Shy'ek). Details in team-plan.md.

@@ -8,6 +8,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
    Not done yet on Dec 25: Cat's Gaze is still on Siegfrund, Othorion still wears Malefic Talon, Tin Woodman still wears Gilded Dragonstone.
 2. ~~Mithrala Lifebane to 60~~ **done (user, 2026-12-30)**. Mithrala still gets the next 8 Legendary tomes. HellHades 10/10 overall, with 10s in Hydra, Demon Lord and Arena; AyumiLove rank S. AoE Hex, +50% ATK, +60% DEF, full cleanse, Shield, Strengthen, +80 ACC aura in all battles. Leads Dark Elves (21 missing). Build SPD, ACC, HP%.
 3. ~~Joan the Luminant to 60~~ **done (user, 2026-12-30)**. Next is Kro'khad. Joan still needs masteries (1/15 on Dec 25), gear and the Mythical tomes.
+3b. **Michinaki 1→60, next** (pulled 2026-12-31). Second Hydra key (Hex, 60% Decrease DEF, Decrease ATK) and the Shadowkin crypt's missing Decrease DEF. Build ACC, SPD, DEF%, crit; Perception or Speed.
 4. **Kro'khad the Throatripper 22→60** (new, seen Dec 25). The nuker the Orcs lacked (36 missing, the biggest gap): HellHades 9 overall, Hydra 10, FW damage 10. Then **Tagoar 50→60**. Zargala stays at 50.
 4b. **Armina 50→60, Scyl of the Drakes 50→60** (Barbarians, 8 missing).
 5. **Skeletor, Dawncaller Sabitha, Arix 50→60** before Knights Revenant opens (15 missing).
@@ -18,6 +19,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 
 ## B. Skill tomes
 - **Legendary → Mithrala first** (new 2026-12-25; 8 tomes, AyumiLove says all 8 are worth it, both big skills drop to 3 turns). Then the order below.
+- **Then Michinaki** (10; both AoE debuffs to 100%, Hex cooldown 5→3; HellHades: A2 and A3 first).
 - **Then Mighty Ukko until he's maxed** (10 tomes). Every upgrade counts: debuff chance on the Block Buffs/Decrease ATK skills, and −2 turns on the revive-all. He's in Hydra Key 2 and the Skinwalkers crypt, and he's the Nightmare swap.
 - Then **Theimios** (10; Provoke chance, Veil cooldown, poison chance; Hydra lead and Arena provoker).
 - Then **Brewguard Jeroboam** (11; Hydra Key 2 + Chimera), then **Skeletor** (13; Knights Revenant crowd control).
@@ -83,7 +85,7 @@ The user says he's **fine in dungeons and Faction Wars**, but his damage isn't o
 - Hydra Nightmare is cleared. The weekly keys stay as they are, so no new Hydra-only builds.
 - Lysanthir, Searsha, Rhazin, Pelagus tomes: each sits in one team or none.
 
-## Summon event (asked 2026-12-31)
+## Summon event (asked 2026-12-31; done: Michinaki + Teela Goremane, 3 Sacred Shards left, hold them)
 Target: **Michinaki** > Vulkanos Fumor > Celeste the Winterstar. None is owned.
 - **Michinaki** (Shadowkin, Magic): AoE Hex + buff strip, 60% Decrease DEF, 50% Decrease ATK on Hexed enemies, HP Burn, joins ally attacks on Hexed targets. Fills the Shadowkin crypt's missing Decrease DEF (26 stars missing) and upgrades level-50 Thisbe as the second Hydra key's Hex.
 - **Vulkanos** (Demonspawn, Force; AyumiLove: Prism Shard only): SS rank, Arena/Hydra 5 stars, but needs up to 3 Demonspawn allies for his unity, and a crit build. Demonspawn crypt is missing 35 stars.

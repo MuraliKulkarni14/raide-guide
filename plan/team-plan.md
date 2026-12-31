@@ -53,6 +53,7 @@ Heads (AyumiLove rotation table; inferred from Rotation 6 before it, check in ga
 **The Scarecrow (lead, +60 ACC), Joan the Luminant, Stonebound Thisbe, Dorothy Gale, The Tin Woodman, The Cowardly Lion.** No overlap with the Brutal key.
 - Hex + Block Buffs: Thisbe (187 ACC on Dec 20, 247 with the aura, plus Scarecrow's Increase ACC). Decrease DEF: Dorothy. Damage: Tin Woodman, Lion. Revive: Joan, Scarecrow. Cleanse, Increase ATK/RES: Joan.
 - Oz four: Tin Woodman takes 30% of their damage, and Dorothy's Furious Tornado has no cooldown.
+- **Michinaki takes Thisbe's place at 60** (pulled 2026-12-31): stronger Hex, 60% Decrease DEF, buff strip, joins attacks. Cost: no Block Buffs, so Thisbe returns if Suffering or Blight causes trouble.
 - Gaps: no Provoke for Decay, no Veil for Torment (Lion's fear reset helps only him). Try Hard first.
 
 ### Key 1 — Nightmare (revised 2026-12-08)
