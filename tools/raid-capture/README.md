@@ -1,18 +1,18 @@
 # Raid capture (Windows)
 
-Saves a picture of the Raid window each time the screen changes and settles, then zips them.
-It never clicks, types or reads the game's memory. It installs nothing and uploads nothing.
+Starts capturing by itself when Raid opens, saves a picture of each new menu screen, and zips the pictures when Raid closes.
+It never clicks, types or reads the game's memory. It installs nothing. Unzip the folder first, then:
 
-1. Unzip the folder anywhere and double-click **Start Raid Capture.bat**.
-2. In the game press **F9** (Fn+F9 on some laptops). Pause about two seconds on each screen. Press F9 again to finish.
-   **F8** takes one picture.
-3. Put the zip it shows you into the Google Drive folder **Raid Recording** and say "new capture".
+- **Borrowed PC:** double-click **Start Raid Capture.bat** before playing. Minimise it and play as usual.
+- **Own PC:** double-click **Start With Windows (own PC only).bat** once. "Stop Starting With Windows.bat" undoes it.
 
-Pictures are taken only while Raid is the active window. Pop-ups on top of the game are captured too.
-To remove it, delete the folder.
+In the game, F9 pauses or resumes and F8 takes one picture (Fn+F9 / Fn+F8 on some laptops).
+Zips land in the `captures` folder. If Google Drive for desktop is installed and "My Drive\Raid Recording" exists, they are
+copied there too, and Drive uploads them. Otherwise upload the zip to that Drive folder by hand.
 
-Quick tour (after changes): the champions that changed, on the gear, relic and mastery tabs; Faction Wars map; shards; arena.
-Full tour (about monthly): the whole collection.
+It only sees screens you open, so pause about two seconds on the ones that matter. Pictures are taken only while Raid is the
+active window; pop-ups on top of the game are captured too. Limits: 600 pictures per game session, zipped every 200.
+To remove it, close its window and delete the folder.
 
-Reading it: `python3 pipeline/account_sync.py ZIP`. Tested 2026-12-31: the picture picker on 1,059 frames of an old
-recording (235 kept). Not yet run on Windows.
+Tested 2026-12-31 on four clips of old recordings (800 samples, 83 pictures kept). Not yet run on Windows, and skipping
+battles is not tested: no battle footage was available.
