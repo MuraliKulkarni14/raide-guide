@@ -1,5 +1,6 @@
 """Change report: read a raid-capture zip, compare it with what we already know, and say what changed.
-Also takes a HellHades export (.json, see tools/hellhades-export): exact data, no Gemini call.
+Also takes a HellHades "Live" share link or a saved .json of one: exact data, no Gemini call. If the account
+hasn't been extracted again since the last --apply, it says so and stops.
 
 Usage:
   python3 pipeline/change_report.py ZIP_OR_IMAGE_OR_DRIVE_LINK [...]          # report only, nothing saved
@@ -22,7 +23,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from account_sync import API, SNAP, from_drive, norm, unzip, upload
 from common import ROOT, http_json
-from hh_import import is_export, readings
+from hh_import import is_export, readings, share_key, shared
 from watch import model_candidates
 
 STATE = ROOT / "data" / "account-latest.json"
@@ -227,26 +228,26 @@ def compare(state, seen, today, roster, index):
             check.append(f"{name} (picture {pic}): masteries read {c.pop('masteries')}, was {old['masteries']}. "
                          "Reset or miscount; kept the old number")
         if n not in known:
-            new.append(f"**{name}**, level {c.get('level', '?')} (picture {pic})")
+            new.append(f"**{name}**, level {c.get('level', '?')}" + ("" if exact else f" (picture {pic})"))
         ups, firsts, keep = [], [], dict(c)
         for k, v in c.items():
             if k not in old:
                 firsts.append(f"{k} {fmt(v)}")
                 continue
             a = old[k]
-            if k in ("level", "rank", "awakening", "skill levels") and v < a:
+            if k in ("level", "rank", "awakening") and v < a and not exact:
                 check.append(f"{name} (picture {pic}): {k} reads {v}, was {a}. Second copy or misread; kept {a}")
                 keep = {}
                 ups = firsts = []
                 break
             if (norm(str(a)) != norm(str(v))) if isinstance(v, str) else moved(k, a, v):
-                sign = "" if isinstance(v, str) or k in ("level", "rank", "awakening", "skill levels") else f" ({v - a:+,})"
+                sign = "" if isinstance(v, str) or k in ("level", "rank", "awakening") else f" ({v - a:+,})"
                 ups.append(f"{k} {fmt(a)} → {fmt(v)}{sign}")
         if ups:
-            changes.append(f"**{name}** (since {old.get('seen', 'earlier')}, picture {pic}): " + "; ".join(ups))
+            changes.append(f"**{name}** (since {old.get('seen', 'earlier')}{'' if exact else f', picture {pic}'}): " + "; ".join(ups))
         elif keep and n in known:
             same.append(name)
-        if firsts and n in known:
+        if firsts and n in known and (not exact or c["level"] >= 50):
             first.append(f"{name}: " + ", ".join(firsts))
         if keep:
             state["champions"][name] = {**old, **keep, "seen": today}
@@ -280,7 +281,8 @@ def compare(state, seen, today, roster, index):
             "First readings (nothing to compare with)": first, "Seen, unchanged": [", ".join(same)] if same else []}, groups
 
 
-def save_roster(state, rows, groups, index):
+def save_roster(state, rows, groups, info):
+    info = {norm(k): v for k, v in info.items()}
     by = {norm(r["Name"]): r for r in rows}
     for n in groups:
         name = next((k for k in state["champions"] if norm(k) == n), None)
@@ -290,6 +292,8 @@ def save_roster(state, rows, groups, index):
         if not r:
             r = {"Name": name, "Rarity": "", "Faction": "", "Copies": "1", "Awakening": ""}
             rows.append(r)
+        if n in info:
+            r["Rarity"], r["Faction"], r["Copies"] = info[n]["rarity"], info[n]["faction"], str(info[n]["copies"])
         if "awakening" in state["champions"][name]:
             r["Awakening"] = str(state["champions"][name]["awakening"])
     with open(ROOT / "data" / "roster.csv", "w", newline="") as f:
@@ -317,18 +321,23 @@ def main():
     if a.readings:
         seen = json.load(open(a.readings))
     else:
-        local = [from_drive(f) if f.startswith("http") else f for f in a.files]
+        keys = [k for k in map(share_key, a.files) if k]
+        local = [from_drive(f) if f.startswith("http") else f for f in a.files if not share_key(f)]
         exports = [f for f in local if f.lower().endswith(".json")]
         pictures = [p for f in local if f not in exports for p in unzip(f)]
-        if not local:
+        if not local and not keys:
             ap.error("give a zip, pictures, a HellHades export, or --from")
         seen = {**(read(pictures) if pictures else EMPTY), "pictures": pictures}
-        for f in exports:
-            data = json.loads(open(f, encoding="utf-8-sig").read())
+        for data in [shared(k) for k in keys] + [json.loads(open(f, encoding="utf-8-sig").read()) for f in exports]:
             if not is_export(data):
-                ap.error(f"{f} isn't a HellHades export")
+                ap.error("that isn't a HellHades account")
+            stamp = f"hellhades {data.get('createdOn')}"
+            if stamp in json.loads(STATE.read_text()).get("processed", []):
+                print(f"change_report: nothing new, still the extraction of {data.get('createdOn')}")
+                return
+            seen["extracted"] = stamp
             for k, v in readings(data, names).items():
-                seen[k] = seen[k] + v
+                seen[k] = v if k == "roster" else seen[k] + v
         (work / "last-readings.json").write_text(json.dumps(seen, indent=1, ensure_ascii=False))
     state = json.loads(STATE.read_text())
     index = json.loads((ROOT / "data" / "kits" / "_index.json").read_text())
@@ -342,9 +351,10 @@ def main():
             md += [f"## {head}"] + [f"- {x}" for x in lines] + [""]
     text = "\n".join(md)
     if a.apply:
+        a.drive_id += [seen["extracted"]] if seen.get("extracted") else []
         state["processed"] = state.get("processed", []) + [i for i in a.drive_id if i not in state.get("processed", [])]
         STATE.write_text(json.dumps(state, indent=1, ensure_ascii=False) + "\n")
-        save_roster(state, rows, groups, index)
+        save_roster(state, rows, groups, seen.get("roster", {}))
         out = SNAP / "changes"
         out.mkdir(exist_ok=True)
         path = out / f"{today}-{len(list(out.glob(today + '-*.md'))) + 1}.md"

@@ -3,6 +3,14 @@
 Work from the top down. Food and silver go to one champion at a time, finished before the next.
 **Skill tomes level a random unmaxed skill** (user, 2026-12-14), so this list picks *champions* for tomes, not skills. A champion is worth tomes when most of their upgrades matter.
 
+## Live account, 2026-12-31 (exact, from the HellHades extraction; overrides older readings below)
+- **XP is solved, silver and food aren't.** 5 Max brews (each = a whole 6★ 1→60, 500k silver) and 633 Magic, 342 Force, 490 Spirit, 504 Void brews (7k silver each). Michinaki, Kro'khad, Tagoar, Armina and Scyl are all Magic and need about 631 brews together. Silver is 278k. Each 5★→6★ also takes five 5★ foods; there are 2 five-star chickens.
+- **Order: Mighty Ukko first** (Force, level 50, fully booked: 5 foods, 35k silver, one Max brew at 500k), **then Michinaki, Kro'khad, Tagoar, Armina, Scyl**.
+- **Tomes left:** Michinaki 11, Theimios 10, Jeroboam 11, Scyl 11, Skeletor 13; Ukko 0, Thisbe 0. Joan 5 and Siegfrund 3, all in the Alternate Form (the user counted Siegfrund as maxed: check that form in game).
+- **Masteries:** Joan 9/15, Siegfrund 8/15, Mithrala 7/15 (Hex Setup part-way, not finished), Scarecrow 11/15, Lion 13/15; Ukko, Armina, Scyl, Theimios 0.
+- **Relics:** Tin Woodman has Cat's Gaze and Ukko a Wand of Submission. Othorion still wears Malefic Talon; the second Irethi Coronet is on Whisper.
+- Faction Wars: HellHades counts 769 stars. The per-crypt numbers below are from Dec 13.
+
 ## A. Before the crypts that open next (Faction Wars, 730/945)
 1. **Relic moves** (plan/relics-and-stats.md): Cat's Gaze → Tin Woodman, second Irethi Coronet → Othorion, the two spare Wands of Submission → Siegfrund and Ukko.
    Not done yet on Dec 25: Cat's Gaze is still on Siegfrund, Othorion still wears Malefic Talon, Tin Woodman still wears Gilded Dragonstone.
@@ -20,11 +28,11 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 ## B. Skill tomes
 - ~~Legendary → Mithrala~~ maxed (user, 2026-12-31).
 - **Legendary → Michinaki first** (10; both AoE debuffs to 100%, Hex cooldown 5→3; HellHades: A2 and A3 first).
-- **Then Mighty Ukko until he's maxed** (10 tomes). Every upgrade counts: debuff chance on the Block Buffs/Decrease ATK skills, and −2 turns on the revive-all. He's in Hydra Key 2 and the Skinwalkers crypt, and he's the Nightmare swap.
+- ~~Mighty Ukko~~ already maxed (exact data, 2026-12-31). Every upgrade counts: debuff chance on the Block Buffs/Decrease ATK skills, and −2 turns on the revive-all. He's in Hydra Key 2 and the Skinwalkers crypt, and he's the Nightmare swap.
 - Then **Theimios** (10; Provoke chance, Veil cooldown, poison chance; Hydra lead and Arena provoker).
 - Then **Brewguard Jeroboam** (11; Hydra Key 2 + Chimera), then **Skeletor** (13; Knights Revenant crowd control).
 - **Mythical → Joan the Luminant until maxed, then Lady Mikage once fused** (Siegfrund maxed 2026-12-14). None for Mina for now. Joan has two forms. It hasn't been checked whether a tome can land in the form the champion isn't in.
-- **Epic → Stonebound Thisbe.**
+- ~~Epic → Stonebound Thisbe~~ already maxed (exact data, 2026-12-31). Next: **Armina** (9), then Tagoar (3).
 
 ## C. Masteries and gear
 - Masteries read on 2026-12-21 (C1b). Rule of thumb: nukers get the Offense tree (Warmaster or Helmsmasher), supports and revivers get Defense + Support.

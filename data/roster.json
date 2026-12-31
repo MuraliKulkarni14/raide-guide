@@ -346,7 +346,7 @@
   "name": "Criodan the Blue",
   "rarity": "Epic",
   "faction": "Sylvan Watchers",
-  "copies": 1,
+  "copies": 3,
   "awakening": 1
  },
  {
@@ -360,7 +360,7 @@
   "name": "Dhukk the Pierced",
   "rarity": "Epic",
   "faction": "Orcs",
-  "copies": 2,
+  "copies": 5,
   "awakening": 0
  },
  {
@@ -381,7 +381,7 @@
   "name": "Fenax",
   "rarity": "Epic",
   "faction": "Sacred Order",
-  "copies": 1,
+  "copies": 2,
   "awakening": 1
  },
  {
@@ -423,14 +423,14 @@
   "name": "High Khatun",
   "rarity": "Epic",
   "faction": "Barbarians",
-  "copies": 1,
+  "copies": 2,
   "awakening": 1
  },
  {
   "name": "Hilda Arnorndottr",
   "rarity": "Epic",
   "faction": "Dwarves",
-  "copies": 2,
+  "copies": 3,
   "awakening": 0
  },
  {
@@ -472,7 +472,7 @@
   "name": "Madame Serris",
   "rarity": "Epic",
   "faction": "Dark Elves",
-  "copies": 1,
+  "copies": 2,
   "awakening": 1
  },
  {
@@ -486,7 +486,7 @@
   "name": "Morag Bronzelock",
   "rarity": "Epic",
   "faction": "Dwarves",
-  "copies": 2,
+  "copies": 4,
   "awakening": 1
  },
  {
@@ -514,8 +514,8 @@
   "name": "Seeker",
   "rarity": "Epic",
   "faction": "Undead Hordes",
-  "copies": 3,
-  "awakening": 0
+  "copies": 4,
+  "awakening": 3
  },
  {
   "name": "Siegehulk",
@@ -549,14 +549,14 @@
   "name": "Tagoar",
   "rarity": "Epic",
   "faction": "Orcs",
-  "copies": 1,
+  "copies": 2,
   "awakening": 1
  },
  {
   "name": "Tayrel",
   "rarity": "Epic",
   "faction": "High Elves",
-  "copies": 1,
+  "copies": 2,
   "awakening": 0
  },
  {
@@ -598,7 +598,7 @@
   "name": "Wyrennon the Silken",
   "rarity": "Epic",
   "faction": "Sylvan Watchers",
-  "copies": 2,
+  "copies": 3,
   "awakening": 1
  },
  {
@@ -617,29 +617,29 @@
  },
  {
   "name": "Adriel",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 2,
+  "rarity": "Epic",
+  "faction": "Sacred Order",
+  "copies": 3,
   "awakening": 0
  },
  {
   "name": "Aeila Lifebraid",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Sylvan Watchers",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Aeshma",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Knights Revenant",
   "copies": 2,
   "awakening": 0
  },
  {
   "name": "Aina",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Barbarians",
   "copies": 1,
   "awakening": 0
  },
@@ -652,183 +652,183 @@
  },
  {
   "name": "Alure",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Demonspawn",
   "copies": 1,
   "awakening": 2
  },
  {
   "name": "Ambassador Lethelin",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "High Elves",
   "copies": 2,
   "awakening": 0
  },
  {
   "name": "Anchorite",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Sacred Order",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Antigone Man-slayer",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Argonites",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Arndulf",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Banner Lords",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Atur",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 2,
+  "rarity": "Epic",
+  "faction": "Barbarians",
+  "copies": 3,
   "awakening": 0
  },
  {
   "name": "Baroth the Bloodsoaked",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
+  "rarity": "Epic",
+  "faction": "Barbarians",
+  "copies": 2,
   "awakening": 0
  },
  {
   "name": "Basilisk",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Lizardmen",
   "copies": 3,
   "awakening": 0
  },
  {
   "name": "Bovos Sharphorn",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
+  "rarity": "Epic",
+  "faction": "Skinwalkers",
+  "copies": 3,
   "awakening": 0
  },
  {
   "name": "Broadmaw",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Lizardmen",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Broodlord",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Lizardmen",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Burangiri",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Shadowkin",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Bushi",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Sacred Order",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Captain Temila",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Dark Elves",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Catacomb Councilor",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Undead Hordes",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Ceez",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Ogryn Tribes",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Chonoru",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Conellia",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Shadowkin",
   "copies": 2,
   "awakening": 0
  },
  {
+  "name": "Conellia",
+  "rarity": "Epic",
+  "faction": "Dwarves",
+  "copies": 5,
+  "awakening": 0
+ },
+ {
   "name": "Crimson Helm",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Dark Elves",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Crypt Witch",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Knights Revenant",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Dark Athel",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Undead Hordes",
   "copies": 1,
-  "awakening": null
+  "awakening": 2
  },
  {
   "name": "Dark Elhain",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Undead Hordes",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Deathless",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
+  "rarity": "Epic",
+  "faction": "Knights Revenant",
+  "copies": 3,
   "awakening": 0
  },
  {
   "name": "Deephook Nagis",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Argonites",
   "copies": 2,
   "awakening": 0
  },
  {
   "name": "Djamarsa",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Barbarians",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Drake",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Lizardmen",
   "copies": 1,
   "awakening": 0
  },
@@ -841,176 +841,176 @@
  },
  {
   "name": "Endalia",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "High Elves",
   "copies": 3,
   "awakening": 0
  },
  {
   "name": "Excruciator",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Demonspawn",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Fahrakin the Fat",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 4
+  "rarity": "Epic",
+  "faction": "Barbarians",
+  "copies": 3,
+  "awakening": 0
  },
  {
   "name": "Fodbor the Bard",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
+  "rarity": "Epic",
+  "faction": "Dwarves",
+  "copies": 2,
   "awakening": 0
  },
  {
   "name": "Fylja",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Dwarves",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Fyr-gun Isbeil",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Dwarves",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Galapo the Recluse",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 2,
+  "rarity": "Epic",
+  "faction": "Lizardmen",
+  "copies": 4,
   "awakening": 0
  },
  {
   "name": "Giscard the Sigiled",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Banner Lords",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Gnarox Blackhorn",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 3,
+  "rarity": "Epic",
+  "faction": "Skinwalkers",
+  "copies": 6,
   "awakening": 0
  },
  {
   "name": "Gorlos Hellmaw",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Demonspawn",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Grunch Killjoy",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Ogryn Tribes",
   "copies": 2,
   "awakening": 0
  },
  {
   "name": "Hexia",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
+  "rarity": "Epic",
+  "faction": "Undead Hordes",
+  "copies": 2,
   "awakening": 0
  },
  {
   "name": "Hoforees the Tusked",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Skinwalkers",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Jarang",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 3,
+  "rarity": "Epic",
+  "faction": "Lizardmen",
+  "copies": 4,
   "awakening": 0
  },
  {
   "name": "Jizoh",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Lizardmen",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Kaiden",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
+  "rarity": "Epic",
+  "faction": "Dark Elves",
+  "copies": 2,
   "awakening": 0
  },
  {
   "name": "Kellan the Shrike",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Sylvan Watchers",
   "copies": 1,
-  "awakening": null
+  "awakening": 0
  },
  {
   "name": "Kinagashi",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Shadowkin",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Kunoichi",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Shadowkin",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Lady Eresh",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Knights Revenant",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Lady Etessa",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Sacred Order",
   "copies": 2,
   "awakening": 0
  },
  {
   "name": "Lich",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
+  "rarity": "Epic",
+  "faction": "Undead Hordes",
+  "copies": 2,
   "awakening": 0
  },
  {
   "name": "Locwain",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Sylvan Watchers",
   "copies": 2,
   "awakening": 0
  },
  {
   "name": "Lordly Legionary",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Banner Lords",
   "copies": 3,
   "awakening": 0
  },
  {
   "name": "Magnarr",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Demonspawn",
   "copies": 1,
   "awakening": 5
  },
@@ -1023,359 +1023,359 @@
  },
  {
   "name": "Marksman",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "High Elves",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Masamoto",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Shadowkin",
   "copies": 1,
   "awakening": 3
  },
  {
   "name": "Masked Fearmonger",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
+  "rarity": "Epic",
+  "faction": "Banner Lords",
+  "copies": 2,
   "awakening": 0
  },
  {
   "name": "Mausoleum Mage",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Undead Hordes",
   "copies": 1,
-  "awakening": 0
+  "awakening": 3
  },
  {
   "name": "Melga Steelgirdle",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Dwarves",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Merouka",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
+  "rarity": "Epic",
+  "faction": "Orcs",
+  "copies": 3,
   "awakening": 0
  },
  {
   "name": "Miscreated Monster",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Knights Revenant",
   "copies": 1,
-  "awakening": 0
+  "awakening": 3
  },
  {
   "name": "Missionary",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Sacred Order",
   "copies": 2,
   "awakening": 0
  },
  {
   "name": "Mistress of Hymns",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
+  "rarity": "Epic",
+  "faction": "Sacred Order",
+  "copies": 3,
   "awakening": 3
  },
  {
   "name": "Mistrider Daithi",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
+  "rarity": "Epic",
+  "faction": "Sylvan Watchers",
+  "copies": 2,
   "awakening": 0
  },
  {
   "name": "Neldor Rimeblade",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "High Elves",
   "copies": 2,
   "awakening": 2
  },
  {
   "name": "Nogoryo",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Shadowkin",
   "copies": 2,
   "awakening": 0
  },
  {
   "name": "Pann the Bowhorn",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
+  "rarity": "Epic",
+  "faction": "Sylvan Watchers",
+  "copies": 2,
   "awakening": 0
  },
  {
   "name": "Peydma",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Demonspawn",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Phranox",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 2,
+  "rarity": "Epic",
+  "faction": "Knights Revenant",
+  "copies": 3,
   "awakening": 1
  },
  {
   "name": "Pitiless One",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 2,
-  "awakening": 0
- },
- {
-  "name": "Primus Atalact",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Quargan the Crowned",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Rearguard Sergeant",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 1
- },
- {
-  "name": "Relickeeper",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Ripper",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Rowan",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Ruella",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 1
- },
- {
-  "name": "Sachi",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Sanguinia",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 2,
-  "awakening": 0
- },
- {
-  "name": "Scabrius",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Seneschal",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Sepulcher Sentinel",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Shatterbones",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 2,
-  "awakening": 0
- },
- {
-  "name": "Sikara",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Sir Artimage",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Skullcrusher",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 2,
-  "awakening": 0
- },
- {
-  "name": "Souldrinker",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Steelskull",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 2,
-  "awakening": 0
- },
- {
-  "name": "Tainix Hateflower",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Teshada",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Knights Revenant",
   "copies": 3,
   "awakening": 0
  },
  {
-  "name": "Thenasil",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Tidemaster Dexikos",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Tomoe",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 2,
-  "awakening": 0
- },
- {
-  "name": "Trumborr",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Umetogi",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 0
- },
- {
-  "name": "Unblinking",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
-  "awakening": 1
- },
- {
-  "name": "Venomage",
-  "rarity": "Epic or Rare",
+  "name": "Primus Atalact",
+  "rarity": "Epic",
   "faction": "Lizardmen",
   "copies": 1,
   "awakening": 0
  },
  {
+  "name": "Quargan the Crowned",
+  "rarity": "Epic",
+  "faction": "Lizardmen",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Rearguard Sergeant",
+  "rarity": "Epic",
+  "faction": "Dwarves",
+  "copies": 1,
+  "awakening": 1
+ },
+ {
+  "name": "Relickeeper",
+  "rarity": "Epic",
+  "faction": "Sacred Order",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Ripper",
+  "rarity": "Epic",
+  "faction": "Skinwalkers",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Rowan",
+  "rarity": "Epic",
+  "faction": "Banner Lords",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Ruella",
+  "rarity": "Epic",
+  "faction": "Sylvan Watchers",
+  "copies": 1,
+  "awakening": 1
+ },
+ {
+  "name": "Sachi",
+  "rarity": "Epic",
+  "faction": "Shadowkin",
+  "copies": 2,
+  "awakening": 0
+ },
+ {
+  "name": "Sanguinia",
+  "rarity": "Epic",
+  "faction": "Sacred Order",
+  "copies": 3,
+  "awakening": 0
+ },
+ {
+  "name": "Scabrius",
+  "rarity": "Epic",
+  "faction": "Skinwalkers",
+  "copies": 3,
+  "awakening": 0
+ },
+ {
+  "name": "Seneschal",
+  "rarity": "Epic",
+  "faction": "Banner Lords",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Sepulcher Sentinel",
+  "rarity": "Epic",
+  "faction": "Knights Revenant",
+  "copies": 2,
+  "awakening": 0
+ },
+ {
+  "name": "Shatterbones",
+  "rarity": "Epic",
+  "faction": "Ogryn Tribes",
+  "copies": 2,
+  "awakening": 0
+ },
+ {
+  "name": "Sikara",
+  "rarity": "Epic",
+  "faction": "Barbarians",
+  "copies": 2,
+  "awakening": 0
+ },
+ {
+  "name": "Sir Artimage",
+  "rarity": "Epic",
+  "faction": "Banner Lords",
+  "copies": 2,
+  "awakening": 0
+ },
+ {
+  "name": "Skullcrusher",
+  "rarity": "Epic",
+  "faction": "Ogryn Tribes",
+  "copies": 3,
+  "awakening": 0
+ },
+ {
+  "name": "Souldrinker",
+  "rarity": "Epic",
+  "faction": "Demonspawn",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Steelskull",
+  "rarity": "Epic",
+  "faction": "Skinwalkers",
+  "copies": 2,
+  "awakening": 0
+ },
+ {
+  "name": "Tainix Hateflower",
+  "rarity": "Epic",
+  "faction": "Demonspawn",
+  "copies": 3,
+  "awakening": 0
+ },
+ {
+  "name": "Teshada",
+  "rarity": "Epic",
+  "faction": "Barbarians",
+  "copies": 4,
+  "awakening": 0
+ },
+ {
+  "name": "Thenasil",
+  "rarity": "Epic",
+  "faction": "High Elves",
+  "copies": 2,
+  "awakening": 0
+ },
+ {
+  "name": "Tidemaster Dexikos",
+  "rarity": "Epic",
+  "faction": "Argonites",
+  "copies": 4,
+  "awakening": 0
+ },
+ {
+  "name": "Tomoe",
+  "rarity": "Epic",
+  "faction": "Shadowkin",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Trumborr",
+  "rarity": "Epic",
+  "faction": "Orcs",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Umetogi",
+  "rarity": "Epic",
+  "faction": "Shadowkin",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Unblinking",
+  "rarity": "Epic",
+  "faction": "High Elves",
+  "copies": 1,
+  "awakening": 1
+ },
+ {
+  "name": "Venomage",
+  "rarity": "Epic",
+  "faction": "Lizardmen",
+  "copies": 3,
+  "awakening": 0
+ },
+ {
   "name": "Vildrax",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Demonspawn",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Woad-Painted",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Barbarians",
   "copies": 1,
   "awakening": 0
  },
  {
   "name": "Xanthe Seaflower",
-  "rarity": "Epic or Rare",
-  "faction": "",
+  "rarity": "Epic",
+  "faction": "Argonites",
   "copies": 2,
   "awakening": 0
  },
  {
   "name": "Yelagirna",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 2,
+  "rarity": "Epic",
+  "faction": "Orcs",
+  "copies": 3,
   "awakening": 0
  },
  {
   "name": "Zelotah",
-  "rarity": "Epic or Rare",
-  "faction": "",
-  "copies": 1,
+  "rarity": "Epic",
+  "faction": "Undead Hordes",
+  "copies": 3,
   "awakening": 0
  },
  {
   "name": "Acolyte of the Slither",
   "rarity": "Rare",
   "faction": "Argonites",
-  "copies": 1,
+  "copies": 3,
   "awakening": 2
  },
  {
   "name": "Bellower",
   "rarity": "Rare",
   "faction": "Ogryn Tribes",
-  "copies": 1,
+  "copies": 7,
   "awakening": 3
  },
  {
   "name": "Bladerider",
   "rarity": "Rare",
   "faction": "Argonites",
-  "copies": 1,
+  "copies": 2,
   "awakening": 5
  },
  {
@@ -1383,13 +1383,13 @@
   "rarity": "Rare",
   "faction": "Dark Elves",
   "copies": 1,
-  "awakening": 4
+  "awakening": 5
  },
  {
   "name": "Fellhound",
   "rarity": "Rare",
   "faction": "Demonspawn",
-  "copies": 1,
+  "copies": 2,
   "awakening": 4
  },
  {
@@ -1403,21 +1403,21 @@
   "name": "Kael",
   "rarity": "Rare",
   "faction": "Dark Elves",
-  "copies": 1,
+  "copies": 2,
   "awakening": 3
  },
  {
   "name": "Pain Keeper",
   "rarity": "Rare",
   "faction": "Dark Elves",
-  "copies": 1,
+  "copies": 2,
   "awakening": 3
  },
  {
   "name": "Treeshield Knott",
   "rarity": "Rare",
   "faction": "Sylvan Watchers",
-  "copies": 1,
+  "copies": 2,
   "awakening": 5
  },
  {
@@ -1438,7 +1438,7 @@
   "name": "Carlinia",
   "rarity": "Epic",
   "faction": "Sacred Order",
-  "copies": 1,
+  "copies": 2,
   "awakening": 0
  },
  {
@@ -1550,6 +1550,146 @@
   "name": "Modo of the Peal",
   "rarity": "Legendary",
   "faction": "Ogryn Tribes",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Lodric Falconheart",
+  "rarity": "Epic",
+  "faction": "Sacred Order",
+  "copies": 2,
+  "awakening": 0
+ },
+ {
+  "name": "Vergis",
+  "rarity": "Epic",
+  "faction": "High Elves",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Rock Breaker",
+  "rarity": "Epic",
+  "faction": "Dwarves",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Galkut",
+  "rarity": "Epic",
+  "faction": "Ogryn Tribes",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Jinglehunter",
+  "rarity": "Epic",
+  "faction": "High Elves",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Tarshon",
+  "rarity": "Epic",
+  "faction": "Demonspawn",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Gorgorab",
+  "rarity": "Epic",
+  "faction": "Undead Hordes",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Ghrush the Mangler",
+  "rarity": "Epic",
+  "faction": "Ogryn Tribes",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Gory",
+  "rarity": "Epic",
+  "faction": "Shadowkin",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Luria",
+  "rarity": "Epic",
+  "faction": "Dark Elves",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Warden",
+  "rarity": "Epic",
+  "faction": "Dark Elves",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Pestilus",
+  "rarity": "Epic",
+  "faction": "Knights Revenant",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Fang Cleric",
+  "rarity": "Epic",
+  "faction": "Dark Elves",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Luthiea",
+  "rarity": "Epic",
+  "faction": "High Elves",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Ursine Icecrusher",
+  "rarity": "Epic",
+  "faction": "Skinwalkers",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Vrask",
+  "rarity": "Epic",
+  "faction": "Orcs",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Maeve",
+  "rarity": "Epic",
+  "faction": "Barbarians",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Delaaja",
+  "rarity": "Epic",
+  "faction": "Lizardmen",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Deacon Armstrong",
+  "rarity": "Epic",
+  "faction": "Sacred Order",
+  "copies": 1,
+  "awakening": 0
+ },
+ {
+  "name": "Urticata",
+  "rarity": "Epic",
+  "faction": "Demonspawn",
   "copies": 1,
   "awakening": 0
  }
