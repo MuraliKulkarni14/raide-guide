@@ -1,0 +1,608 @@
+{
+ "note": "Latest known account state. Written by pipeline/change_report.py; seeded 2026-12-31 from the Dec 20 and 25 recordings, the Dec 13 Faction Wars map and the user's messages.",
+ "champions": {
+  "Siegfrund the Nephilim": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 0,
+   "seen": "2026-12-25",
+   "masteries": 5
+  },
+  "Joan the Luminant": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 1,
+   "seen": "2026-12-30",
+   "masteries": 1
+  },
+  "Blood Marchioness Mina": {
+   "level": 22,
+   "rank": 6,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Folan Silverhart": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 6,
+   "seen": "2026-12-25",
+   "masteries": 15
+  },
+  "The Cowardly Lion": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 5,
+   "seen": "2026-12-25",
+   "masteries": 12
+  },
+  "Dorothy Gale": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 5,
+   "seen": "2026-12-25",
+   "masteries": 15
+  },
+  "Ezio Auditore": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 5,
+   "seen": "2026-12-25",
+   "masteries": 15
+  },
+  "Khamir Scald-eye": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 3,
+   "seen": "2026-12-25",
+   "masteries": 15
+  },
+  "Tuhanarak": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 1,
+   "seen": "2026-12-25",
+   "masteries": 15
+  },
+  "Pythion": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 1,
+   "seen": "2026-12-25",
+   "masteries": 15,
+   "hp": 61307,
+   "spd": 245,
+   "res": 244,
+   "acc": 51,
+   "power": 45184,
+   "def": 3230
+  },
+  "The Tin Woodman": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 1,
+   "seen": "2026-12-25",
+   "masteries": 15,
+   "relic": "The Cat's Gaze",
+   "hp": 48448,
+   "atk": 1654,
+   "def": 3665,
+   "spd": 232,
+   "c_rate": 101,
+   "c_dmg": 186,
+   "res": 179,
+   "acc": 157
+  },
+  "Vestele Riverthorn": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 1,
+   "seen": "2026-12-25",
+   "masteries": 15
+  },
+  "Wallmaster Othorion": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 1,
+   "seen": "2026-12-25",
+   "masteries": 15,
+   "hp": 35587,
+   "atk": 3914,
+   "def": 1896,
+   "spd": 197,
+   "c_rate": 124,
+   "c_dmg": 223,
+   "res": 111,
+   "acc": 197
+  },
+  "Talenna Soulseer": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 1,
+   "seen": "2026-12-25",
+   "masteries": 15
+  },
+  "Legate Teox": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 1,
+   "seen": "2026-12-25",
+   "masteries": 15
+  },
+  "Underpriest Brogni": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 0,
+   "seen": "2026-12-25",
+   "masteries": 7
+  },
+  "The Scarecrow": {
+   "level": 47,
+   "rank": 6,
+   "awakening": 3,
+   "seen": "2026-12-25",
+   "masteries": 8,
+   "hp": 62985,
+   "atk": 2295,
+   "def": 2892,
+   "spd": 253,
+   "c_rate": 15,
+   "c_dmg": 54,
+   "res": 365,
+   "acc": 356
+  },
+  "Vallaryn the Equalizer": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 5,
+   "seen": "2026-12-25"
+  },
+  "Skeletor": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 5,
+   "seen": "2026-12-25"
+  },
+  "Scyl of the Drakes": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 2,
+   "seen": "2026-12-25"
+  },
+  "Mighty Ukko": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Theimios the Everdrinker": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Lysanthir Beastbane": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Teodor the Savant": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Yakarl the Scourge": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Brewguard Jeroboam": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Tatsu": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Rhazin Scarhide": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Arix": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Keeyra the Watcher": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Jintoro": {
+   "level": 38,
+   "rank": 5,
+   "awakening": 3,
+   "seen": "2026-12-25"
+  },
+  "Keberon the Underflame": {
+   "level": 36,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Hephraak": {
+   "level": 33,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Matriarch Zarguna": {
+   "level": 28,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Searsha the Charred": {
+   "level": 24,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Korugar Death-Bell": {
+   "level": 24,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Elegaius": {
+   "level": 24,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Kreela Witch-Arm": {
+   "level": 24,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Nethril": {
+   "level": 24,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Valeria": {
+   "level": 23,
+   "rank": 5,
+   "awakening": 4,
+   "seen": "2026-12-25"
+  },
+  "Gaellut, Son of the Pact": {
+   "level": 23,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Lady Kimi": {
+   "level": 23,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Tekteon Fissureflesh": {
+   "level": 22,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Mithrala Lifebane": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 0,
+   "seen": "2026-12-31",
+   "masteries": 15,
+   "relic": "Molten Deathbell",
+   "hp": 41725,
+   "atk": 1262,
+   "def": 2020,
+   "spd": 267,
+   "c_rate": 45,
+   "c_dmg": 96,
+   "res": 243,
+   "acc": 420
+  },
+  "Visix the Unbowed": {
+   "level": 22,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Wurlim Frostking": {
+   "level": 22,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Kro'khad the Throatripper": {
+   "level": 22,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Pelagus the Wavewalker": {
+   "level": 22,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Gracchos Turn-drake": {
+   "level": 22,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Skeuramis": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 5,
+   "seen": "2026-12-25",
+   "masteries": 15
+  },
+  "Toragi the Frog": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 2,
+   "seen": "2026-12-25",
+   "masteries": 15
+  },
+  "Lady Annabelle": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 3,
+   "seen": "2026-12-25",
+   "masteries": 15
+  },
+  "Godseeker Aniri": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 1,
+   "seen": "2026-12-25",
+   "masteries": 13
+  },
+  "Geomancer": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 1,
+   "seen": "2026-12-25",
+   "masteries": 15
+  },
+  "Rector Drath": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 1,
+   "seen": "2026-12-25",
+   "masteries": 13,
+   "hp": 50556,
+   "atk": 1955,
+   "def": 2451,
+   "spd": 197,
+   "c_rate": 32,
+   "c_dmg": 65,
+   "res": 207,
+   "acc": 120
+  },
+  "Siegehulk": {
+   "level": 60,
+   "rank": 6,
+   "awakening": 1,
+   "seen": "2026-12-25",
+   "masteries": 9
+  },
+  "Duedan the Runic": {
+   "level": 50,
+   "rank": 6,
+   "awakening": 3,
+   "seen": "2026-12-25"
+  },
+  "Lionsguard Galatea": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 5,
+   "seen": "2026-12-25"
+  },
+  "Whisper": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 3,
+   "seen": "2026-12-25",
+   "masteries": 14
+  },
+  "Inquisitor Shamael": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 3,
+   "seen": "2026-12-25"
+  },
+  "Vogoth": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 2,
+   "seen": "2026-12-25"
+  },
+  "Ursala the Mourner": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 1,
+   "seen": "2026-12-25"
+  },
+  "Skraank": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 1,
+   "seen": "2026-12-25",
+   "masteries": 12
+  },
+  "Madame Serris": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 1,
+   "seen": "2026-12-25"
+  },
+  "Criodan the Blue": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 1,
+   "seen": "2026-12-25"
+  },
+  "Stonebound Thisbe": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 1,
+   "seen": "2026-12-25"
+  },
+  "Morag Bronzelock": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 1,
+   "seen": "2026-12-25"
+  },
+  "Fenax": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 1,
+   "seen": "2026-12-25"
+  },
+  "Venomage": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Mordecai": {
+   "level": 48,
+   "rank": 5,
+   "awakening": 1,
+   "seen": "2026-12-25"
+  },
+  "Archmage Hellmut": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Zargala": {
+   "level": 50,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Hilda Arnorndottr": {
+   "level": 39,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Gorlos Hellmaw": {
+   "level": 30,
+   "rank": 5,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Magnarr": {
+   "level": 23,
+   "rank": 5,
+   "awakening": 5,
+   "seen": "2026-12-25"
+  },
+  "Fahrakin the Fat": {
+   "level": 36,
+   "rank": 4,
+   "awakening": 4,
+   "seen": "2026-12-25"
+  },
+  "Skullcrown": {
+   "level": 9,
+   "rank": 4,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Mistrider Daithi": {
+   "level": 9,
+   "rank": 4,
+   "awakening": 0,
+   "seen": "2026-12-25"
+  },
+  "Michinaki": {
+   "level": 1,
+   "rank": 5,
+   "awakening": 0,
+   "masteries": 0,
+   "seen": "2026-12-31"
+  },
+  "Teela Goremane": {
+   "level": 1,
+   "rank": 5,
+   "awakening": 0,
+   "masteries": 0,
+   "seen": "2026-12-31"
+  },
+  "Modo of the Peal": {
+   "level": 1,
+   "rank": 5,
+   "awakening": 0,
+   "masteries": 0,
+   "seen": "2026-12-31"
+  }
+ },
+ "faction_wars": {
+  "Lizardmen": 63,
+  "High Elves": 63,
+  "Ogryn Tribes": 63,
+  "Sylvan Watchers": 63,
+  "Sacred Order": 63,
+  "Dwarves": 51,
+  "Skinwalkers": 40,
+  "Barbarians": 55,
+  "Banner Lords": 46,
+  "Orcs": 27,
+  "Shadowkin": 37,
+  "Knights Revenant": 48,
+  "Dark Elves": 42,
+  "Undead Hordes": 41,
+  "Demonspawn": 28
+ },
+ "progress": {
+  "sacred shards": {
+   "value": 0,
+   "seen": "2026-12-31"
+  },
+  "gems": {
+   "value": 3647,
+   "seen": "2026-12-25"
+  },
+  "silver": {
+   "value": 12390000,
+   "seen": "2026-12-25"
+  },
+  "fusion tokens": {
+   "value": 3,
+   "seen": "2026-12-25"
+  },
+  "classic arena points": {
+   "value": 2938,
+   "seen": "2026-12-30"
+  }
+ },
+ "processed": []
+}

@@ -41,5 +41,9 @@ Run 1–3 with `bash pipeline/run.sh` (date defaults to today, UTC).
 
 ## Account captures
 Zips from `tools/raid-capture` land in the Drive folder "Raid Recording" (id 1hnurYv1uKEBnyRLTXGhLW2oaQFMqHM6A).
-Run `python3 pipeline/account_sync.py --dry-run ZIP_OR_DRIVE_LINK`, check the diff, then run it without `--dry-run`.
+Two kinds of file: `raid-account-*.json` (HellHades export, `tools/hellhades-export`; exact, preferred) and
+picture zips. Both go through `python3 pipeline/change_report.py FILE_OR_DRIVE_LINK`, which compares with
+`data/account-latest.json` and prints the changes without saving. Look at the picture for any new champion or
+awakening change read from a screenshot, then rerun with `--apply --drive-id ID` (add `--from
+data/account-snapshots/incoming/last-readings.json` to skip a second read). New roster rows need rarity and faction.
 The roster source is `data/roster.csv`; `roster.json` is rebuilt from it, so edit both.
