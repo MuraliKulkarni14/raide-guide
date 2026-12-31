@@ -82,3 +82,10 @@ The user says he's **fine in dungeons and Faction Wars**, but his damage isn't o
 - Chimera trial grinding for Embrys: rewards move to *total* trials cleared in spring (MtgJedi, Dec 17).
 - Hydra Nightmare is cleared. The weekly keys stay as they are, so no new Hydra-only builds.
 - Lysanthir, Searsha, Rhazin, Pelagus tomes: each sits in one team or none.
+
+## Progressive chance event (asked 2026-12-31)
+Target: **Michinaki** > Vulkanos Fumor > Celeste the Winterstar. None is owned.
+- **Michinaki** (Shadowkin, Magic): AoE Hex + buff strip, 60% Decrease DEF, 50% Decrease ATK on Hexed enemies, HP Burn, joins ally attacks on Hexed targets. Fills the Shadowkin crypt's missing Decrease DEF (26 stars missing) and upgrades level-50 Thisbe as the second Hydra key's Hex.
+- **Vulkanos** (Demonspawn, Force; AyumiLove: Prism Shard only): SS rank, Arena/Hydra 5 stars, but needs up to 3 Demonspawn allies for his unity, and a crit build. Demonspawn crypt is missing 35 stars.
+- **Celeste** (Sacred Order, Spirit): A rank "Situational". Sacred Order's Normal crypt is done.
+- The multiplier doesn't raise the chance of a Legendary, only which one it is (HellHades). Pull with shards in hand only.
