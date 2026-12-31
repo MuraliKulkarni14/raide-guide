@@ -9,6 +9,13 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 - **Tomes left:** Michinaki 11, Theimios 10, Jeroboam 11, Scyl 11, Skeletor 13; Ukko 0, Thisbe 0. Joan 5 and Siegfrund 3, all in the Alternate Form (the user counted Siegfrund as maxed: check that form in game).
 - **Masteries:** Joan 9/15, Siegfrund 8/15, Mithrala 7/15 (Hex Setup part-way, not finished), Scarecrow 11/15, Lion 13/15; Ukko, Armina, Scyl, Theimios 0.
 - **Relics:** Tin Woodman has Cat's Gaze and Ukko a Wand of Submission. Othorion still wears Malefic Talon; the second Irethi Coronet is on Whisper.
+- **Cheap wins found in the data:**
+  - Relic gems: every socket on all 175 relics reads empty, with about 180 gems owned. Check one relic in game first (could be an export gap).
+  - Great Hall: 860 Gold medals unspent, C. DMG at 0 in every affinity, Void at 0 for everything. First three levels cost 125 Gold-equivalent per stat: C. DMG in Force, Spirit and Magic, ACC in Void, RES in Force and Spirit (750 in all).
+  - No relic: Maneater, Siegehulk, Frozen Banshee, Pain Keeper, Kael. Spare: Gilded Dragonstone x7, Golden Elixir x3, Demonic Effigy x2, Sporeburst Rod x2, Thunderbolt Spear.
+  - Unlevelled gear in use: Pythion ring +0, amulet +0, banner +8; Drath weapon, gloves, boots and ring +0.
+  - Othorion has about 119% crit rate before set bonuses: trade the excess for SPD.
+  - Unused perfect souls: Shamael 6★ (now 3), Fenax 4★ (now 1), Modo 2★, Mina 3★.
 - Faction Wars: HellHades counts 769 stars. The per-crypt numbers below are from Dec 13.
 
 ## A. Before the crypts that open next (Faction Wars, 730/945)
@@ -31,7 +38,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 - ~~Mighty Ukko~~ already maxed (exact data, 2026-12-31). Every upgrade counts: debuff chance on the Block Buffs/Decrease ATK skills, and −2 turns on the revive-all. He's in Hydra Key 2 and the Skinwalkers crypt, and he's the Nightmare swap.
 - Then **Theimios** (10; Provoke chance, Veil cooldown, poison chance; Hydra lead and Arena provoker).
 - Then **Brewguard Jeroboam** (11; Hydra Key 2 + Chimera), then **Skeletor** (13; Knights Revenant crowd control).
-- **Mythical → Joan the Luminant until maxed, then Lady Mikage once fused** (Siegfrund maxed 2026-12-14). None for Mina for now. Joan has two forms. It hasn't been checked whether a tome can land in the form the champion isn't in.
+- **Mythical → Joan the Luminant until maxed, then Lady Mikage once fused** (Siegfrund maxed 2026-12-14). None for Mina for now. Joan has two forms. The user picks which form a tome goes to (2026-12-31): Alternate Form for both Joan and Siegfrund, their Base Forms are maxed.
 - ~~Epic → Stonebound Thisbe~~ already maxed (exact data, 2026-12-31). Next: **Armina** (9), then Tagoar (3).
 
 ## C. Masteries and gear
