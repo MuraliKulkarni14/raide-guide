@@ -3,10 +3,11 @@ into the repo (roster, awakening, relics, progress). Free tier only, like the re
 
 Usage:
   python3 pipeline/account_sync.py FILE [FILE ...]          # videos (mp4/mov/webm) or images (png/jpg)
+  python3 pipeline/account_sync.py raid-2027-01-01.zip      # pictures from tools/raid-capture
   python3 pipeline/account_sync.py --dry-run FILE ...       # extract + show the diff, change nothing
 
 Where files come from: anything the user attaches in the Claude app lands in the session; the weekly
-run can also pull new files from the Google Drive folder "Raid Sync" (see pipeline/RUNBOOK.md).
+run can also pull new files from the Google Drive folder "Raid Recording" (see pipeline/RUNBOOK.md).
 
 Writes: data/account-snapshots/<date>-<n>.json (raw extraction), data/account-snapshots/<date>-diff.md,
 and, unless --dry-run, updates data/roster.csv/.json (new champions, Awakening) and plan/account-state.md.
@@ -21,6 +22,8 @@ import re
 import sys
 import time
 import urllib.request
+import zipfile
+from concurrent.futures import ThreadPoolExecutor
 
 from common import CONFIG, ROOT, google_key, http_json
 
@@ -84,6 +87,45 @@ def from_drive(link):
                 f.write(chunk)
     print(f"account_sync: downloaded {dest.name} ({dest.stat().st_size // 1_000_000} MB)")
     return str(dest)
+
+
+def unzip(path):
+    """Pictures inside a raid-capture zip, in order. Only plain .jpg/.png names are taken out."""
+    path = pathlib.Path(path)
+    if not zipfile.is_zipfile(path):
+        return [str(path)]
+    dest = SNAP / "incoming" / path.stem
+    dest.mkdir(parents=True, exist_ok=True)
+    out = []
+    with zipfile.ZipFile(path) as z:
+        for i in sorted(z.infolist(), key=lambda i: i.filename):
+            name = pathlib.PurePosixPath(i.filename.replace("\\", "/")).name
+            if re.fullmatch(r"[\w-]+\.(jpe?g|png)", name, re.I) and i.file_size < 20_000_000:
+                (dest / name).write_bytes(z.read(i))
+                out.append(str(dest / name))
+    if not out:
+        raise RuntimeError(f"{path.name}: no pictures inside")
+    return out
+
+
+def extract_all(files):
+    """Many pictures go in batches of 50, to stay under the free tier's tokens per minute."""
+    total = {}
+    batches = [files[i:i + 50] for i in range(0, len(files), 50)]
+    for n, batch in enumerate(batches):
+        if n:
+            time.sleep(61)
+        with ThreadPoolExecutor(4) as pool:
+            part = extract(list(pool.map(upload, batch)))
+        print(f"account_sync: read batch {n + 1} of {len(batches)}", flush=True)
+        for k, v in part.items():
+            if isinstance(v, list):
+                total[k] = total.get(k, []) + [x for x in v if x not in total.get(k, [])]
+            elif k == "usage":
+                total.setdefault("usage", []).append(v)
+            else:
+                total[k] = v
+    return total
 
 
 def upload(path):
@@ -189,9 +231,9 @@ def main(args):
     today = dt.date.today().isoformat()
     SNAP.mkdir(parents=True, exist_ok=True)
     files = [from_drive(f) if "drive.google.com" in f or "drive.usercontent" in f else f for f in files]
-    uploaded = [upload(p) for p in files]
-    print(f"account_sync: uploaded {len(uploaded)} file(s) to Gemini")
-    snap = extract(uploaded)
+    pictures = [p for f in files for p in unzip(f)]
+    print(f"account_sync: {len(pictures)} file(s) to read")
+    snap = extract_all(pictures)
     snap["source_files"] = [pathlib.Path(p).name for p in files]
     n = len(list(SNAP.glob(f"{today}-*.json"))) + 1
     (SNAP / f"{today}-{n}.json").write_text(json.dumps(snap, indent=1, ensure_ascii=False) + "\n")

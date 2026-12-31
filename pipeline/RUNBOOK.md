@@ -38,3 +38,8 @@ Run 1–3 with `bash pipeline/run.sh` (date defaults to today, UTC).
 `python3 pipeline/account_sync.py [--dry-run] <file or Drive link> ...` uploads the recording or screenshots to the Gemini File API (free tier; Google deletes them after 48 h). It reads champions (rank, level, awakening, empowerment), relics, Faction Wars stars and other progress. It writes `data/account-snapshots/<date>-<n>.json` and a `-diff.md`, then updates `data/roster.csv`/`.json` (new champions, Awakening).
 - **Drive links:** the file must be shared as "Anyone with the link → Viewer". A private file makes Drive return a sign-in page, and the script stops with that message. Downloads land in `data/account-snapshots/incoming/`, which git ignores.
 - After a sync: review the diff (new names may be misreadings), run `pipeline/kits.py` for new champions, then `pipeline/roles.py`. Commit the snapshot and diff, but never the video.
+
+## Account captures
+Zips from `tools/raid-capture` land in the Drive folder "Raid Recording" (id 1hnurYv1uKEBnyRLTXGhLW2oaQFMqHM6A).
+Run `python3 pipeline/account_sync.py --dry-run ZIP_OR_DRIVE_LINK`, check the diff, then run it without `--dry-run`.
+The roster source is `data/roster.csv`; `roster.json` is rebuilt from it, so edit both.
