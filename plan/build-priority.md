@@ -85,7 +85,7 @@ The user says he's **fine in dungeons and Faction Wars**, but his damage isn't o
 - Hydra Nightmare is cleared. The weekly keys stay as they are, so no new Hydra-only builds.
 - Lysanthir, Searsha, Rhazin, Pelagus tomes: each sits in one team or none.
 
-## Summon event (asked 2026-12-31; done: Michinaki + Teela Goremane, 3 Sacred Shards left, hold them)
+## Summon event (asked 2026-12-31; done: Michinaki + Teela Goremane, then Modo of the Peal from the last Sacreds; 0 left)
 Target: **Michinaki** > Vulkanos Fumor > Celeste the Winterstar. None is owned.
 - **Michinaki** (Shadowkin, Magic): AoE Hex + buff strip, 60% Decrease DEF, 50% Decrease ATK on Hexed enemies, HP Burn, joins ally attacks on Hexed targets. Fills the Shadowkin crypt's missing Decrease DEF (26 stars missing) and upgrades level-50 Thisbe as the second Hydra key's Hex.
 - **Vulkanos** (Demonspawn, Force; AyumiLove: Prism Shard only): SS rank, Arena/Hydra 5 stars, but needs up to 3 Demonspawn allies for his unity, and a crit build. Demonspawn crypt is missing 35 stars.

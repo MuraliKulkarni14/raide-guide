@@ -8,7 +8,8 @@ As of 2026-12-06. Update this file when things change.
 - Wand of Submission x3: Siegfrund wears one (user, 2026-12-29); Mighty Ukko wears one (user, 2026-12-29); the third is on Valeria (Dec 25 recording). Before that, two unused (reflects hard CC; arena relic). Full list: relics-and-stats.md
 
 ## New champions
-- 2026-12-31 (user screenshot, Extra Legendary event): **Michinaki** (Legendary, Shadowkin) and **Teela Goremane** (Legendary, Orcs), both level 1. Teela is in the Reserve Vault: AoE HP Burn, Hex, Leech, Continuous Heal, +50 RES aura; Orc crypt and later third-key Hydra. 3 Sacred Shards left.
+- 2026-12-31 (user screenshot, Extra Legendary event): **Michinaki** (Legendary, Shadowkin) and **Teela Goremane** (Legendary, Orcs), both level 1. Teela is in the Reserve Vault: AoE HP Burn, Hex, Leech, Continuous Heal, +50 RES aura; Orc crypt and later third-key Hydra.
+- 2026-12-31 (user screenshot): **Modo of the Peal** (Legendary, Ogryn Tribes, Force), level 1, in the Reserve Vault. Parked: arena nuker/stunner that wants Esme the Dancer (not owned). Use: Stone Skin arena teams, Ogryn Tribes on Hard later. Sacred Shards: 0.
 
 ## Currencies and tokens
 - **2026-12-25: tokens held at 3; Packmaster Shy'ek (2) next, because Kro'khad is now owned. Jaxios fusion out of reach (14 of 16 Rares possible).** 12.39M silver, 3,647 gems, 310 energy, 154/170 champion slots.
