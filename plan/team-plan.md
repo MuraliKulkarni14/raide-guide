@@ -56,6 +56,12 @@ Heads (AyumiLove rotation table; inferred from Rotation 6 before it, check in ga
 - **Michinaki takes Thisbe's place at 60** (pulled 2026-12-31): stronger Hex, 60% Decrease DEF, buff strip, joins attacks. Cost: no Block Buffs, so Thisbe returns if Suffering or Blight causes trouble.
 - Gaps: no Provoke for Decay, no Veil for Torment (Lion's fear reset helps only him). Try Hard first.
 
+### Third key (planned 2026-12-31; untested)
+**Theimios (lead, +60 ACC), Stonebound Thisbe, Mighty Ukko, Inquisitor Shamael, Geomancer, Siegfrund the Nephilim.** No overlap with the other two keys once Michinaki has Thisbe's place in the second.
+- Hex + Block Buffs: Thisbe; backup Block Buffs and Decrease ATK: Ukko. Veil and Provoke: Theimios (15% per hit until booked). Torment: Shamael also strips Fear and True Fear.
+- Damage: Shamael (ignores more DEF with each buff on him), Geomancer. Revive: Ukko, Siegfrund.
+- Needs 60: Thisbe, Ukko, Shamael, Theimios.
+
 ### Key 1 — Nightmare (revised 2026-12-08)
 **Theimios the Everdrinker (lead), Stonebound Thisbe, Siegfrund the Nephilim, Geomancer, Dorothy Gale, Underpriest Brogni.**
 

@@ -5,7 +5,11 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 
 ## Live account, 2026-12-31 (exact, from the HellHades extraction; overrides older readings below)
 - **XP is solved, silver and food aren't.** 5 Max brews (each = a whole 6★ 1→60, 500k silver) and 633 Magic, 342 Force, 490 Spirit, 504 Void brews (7k silver each). Michinaki, Kro'khad, Tagoar, Armina and Scyl are all Magic and need about 631 brews together. Silver is 278k. Each 5★→6★ also takes five 5★ foods; there are 2 five-star chickens.
-- **Order: Mighty Ukko first** (Force, level 50, fully booked: 5 foods, 35k silver, one Max brew at 500k), **then Michinaki, Kro'khad, Tagoar, Armina, Scyl**.
+- **Goal (user, 2026-12-31): three Hydra teams ready. 6★ order: Stonebound Thisbe → Mighty Ukko → Inquisitor Shamael → Michinaki → Whisper**, one Max brew each (five foods, about 535k silver apiece; Michinaki also needs 1→50 first). Magic brews then take Kro'khad, Tagoar, Armina and Scyl.
+  - Thisbe: booked; the only Hex + Block Buffs in the second key and its weak spot. Moves to the third key when Michinaki is ready.
+  - Ukko: booked; first Legendary to 6★ (Block Buffs, Decrease ATK, team revive).
+  - Shamael: booked; HellHades "premier Hydra champion": A2 ignores 25% DEF plus 25% per buff on him, and his passive removes Fear and True Fear (Torment). Perfect 6★ soul in stock (awakened 3 now).
+  - Legendary tomes: Michinaki (11; HellHades book value 10/10, A2 and A3), then Theimios (10).
 - **Tomes left:** Michinaki 11, Theimios 10, Jeroboam 11, Scyl 11, Skeletor 13; Ukko 0, Thisbe 0. Joan 5 and Siegfrund 3, all in the Alternate Form (the user counted Siegfrund as maxed: check that form in game).
 - **Masteries:** Joan 9/15, Siegfrund 8/15, Mithrala 7/15 (Hex Setup part-way, not finished), Scarecrow 11/15, Lion 13/15; Ukko, Armina, Scyl, Theimios 0.
 - **Relics:** Tin Woodman has Cat's Gaze and Ukko a Wand of Submission. Othorion still wears Malefic Talon; the second Irethi Coronet is on Whisper.
@@ -15,7 +19,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
   - No relic: Maneater, Siegehulk, Frozen Banshee, Pain Keeper, Kael. Spare: Gilded Dragonstone x7, Golden Elixir x3, Demonic Effigy x2, Sporeburst Rod x2, Thunderbolt Spear.
   - Unlevelled gear in use: Pythion ring +0, amulet +0, banner +8; Drath weapon, gloves, boots and ring +0.
   - Othorion has about 119% crit rate before set bonuses: trade the excess for SPD.
-  - Unused perfect souls: Shamael 6★ (now 3), Fenax 4★ (now 1), Modo 2★, Mina 3★.
+  - Unused perfect souls: Fenax 4★ (now 1), Modo 2★, Mina 3★.
 - Faction Wars: HellHades counts 769 stars. The per-crypt numbers below are from Dec 13.
 
 ## A. Before the crypts that open next (Faction Wars, 730/945)
