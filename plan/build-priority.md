@@ -6,7 +6,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 ## A. Before the crypts that open next (Faction Wars, 730/945)
 1. **Relic moves** (plan/relics-and-stats.md): Cat's Gaze → Tin Woodman, second Irethi Coronet → Othorion, the two spare Wands of Submission → Siegfrund and Ukko.
    Not done yet on Dec 25: Cat's Gaze is still on Siegfrund, Othorion still wears Malefic Talon, Tin Woodman still wears Gilded Dragonstone.
-2. ~~Mithrala Lifebane to 60~~ **done (user, 2026-12-30)**. Mithrala still gets the next 8 Legendary tomes. HellHades 10/10 overall, with 10s in Hydra, Demon Lord and Arena; AyumiLove rank S. AoE Hex, +50% ATK, +60% DEF, full cleanse, Shield, Strengthen, +80 ACC aura in all battles. Leads Dark Elves (21 missing). Build SPD, ACC, HP%.
+2. ~~Mithrala Lifebane to 60~~ **done (user, 2026-12-30)**. Fully booked (user, 2026-12-31); only awakening is left: Brimstone (Hydra first; AyumiLove also lists Cruelty, Temporal Chains, Polymorph at 6★). HellHades 10/10 overall, with 10s in Hydra, Demon Lord and Arena; AyumiLove rank S. AoE Hex, +50% ATK, +60% DEF, full cleanse, Shield, Strengthen, +80 ACC aura in all battles. Leads Dark Elves (21 missing). Build SPD, ACC, HP%.
 3. ~~Joan the Luminant to 60~~ **done (user, 2026-12-30)**. Next is Kro'khad. Joan still needs masteries (1/15 on Dec 25), gear and the Mythical tomes.
 3b. **Michinaki 1→60, next** (pulled 2026-12-31). Second Hydra key (Hex, 60% Decrease DEF, Decrease ATK) and the Shadowkin crypt's missing Decrease DEF. Build ACC, SPD, DEF%, crit; Perception or Speed.
 4. **Kro'khad the Throatripper 22→60** (new, seen Dec 25). The nuker the Orcs lacked (36 missing, the biggest gap): HellHades 9 overall, Hydra 10, FW damage 10. Then **Tagoar 50→60**. Zargala stays at 50.
@@ -18,8 +18,8 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 9. **Blood Marchioness Mina: hold** (revised 2026-12-22, research/2026-12-22-mina/). KruYseN put her in C, "needs a buff", on Nov 30: she only reaches her damage form by dying and being revived. Level her only if the Undead crypt stalls; she did melt its Stage 21 boss in Nub Raids' test (March, endgame gear).
 
 ## B. Skill tomes
-- **Legendary → Mithrala first** (new 2026-12-25; 8 tomes, AyumiLove says all 8 are worth it, both big skills drop to 3 turns). Then the order below.
-- **Then Michinaki** (10; both AoE debuffs to 100%, Hex cooldown 5→3; HellHades: A2 and A3 first).
+- ~~Legendary → Mithrala~~ maxed (user, 2026-12-31).
+- **Legendary → Michinaki first** (10; both AoE debuffs to 100%, Hex cooldown 5→3; HellHades: A2 and A3 first).
 - **Then Mighty Ukko until he's maxed** (10 tomes). Every upgrade counts: debuff chance on the Block Buffs/Decrease ATK skills, and −2 turns on the revive-all. He's in Hydra Key 2 and the Skinwalkers crypt, and he's the Nightmare swap.
 - Then **Theimios** (10; Provoke chance, Veil cooldown, poison chance; Hydra lead and Arena provoker).
 - Then **Brewguard Jeroboam** (11; Hydra Key 2 + Chimera), then **Skeletor** (13; Knights Revenant crowd control).

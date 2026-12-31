@@ -31,6 +31,7 @@ As of 2026-12-06. Update this file when things change.
   - Tomes: Mythical 5, Epic 1, Legendary 0, Rare 0.
   - New pull: **Pelagus the Wavewalker** (Legendary, Argonites).
   - Skill levels for 63 champions are in `data/account-snapshots/2026-12-08-skills.md`.
+- 2026-12-31: Mithrala is fully booked; awakening 0 is all that's left.
 - 2026-12-30: Mithrala and Joan are level 60.
 - 2026-12-29: Mithrala is 6★, fully ascended and geared, level 1/60. Masteries redone from General PvE to the Hex Setup.
 - 2026-12-29: Classic Arena Gold IV, 2,938 points (Gold V at 3,200); 3,353 gems.
