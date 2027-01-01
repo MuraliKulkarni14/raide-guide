@@ -7,7 +7,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 - **XP is solved, silver and food aren't.** 5 Max brews (each = a whole 6★ 1→60, 500k silver) and 633 Magic, 342 Force, 490 Spirit, 504 Void brews (7k silver each). Michinaki, Kro'khad, Tagoar, Armina and Scyl are all Magic and need about 631 brews together. Silver is 278k. Each 5★→6★ also takes five 5★ foods; there are 2 five-star chickens.
 - **Goal (user, 2026-12-31): three Hydra teams ready. 6★ order: Stonebound Thisbe → Mighty Ukko → Inquisitor Shamael → Michinaki → Whisper**, one Max brew each (five foods, about 535k silver apiece; Michinaki also needs 1→50 first). Magic brews then take Kro'khad and Tagoar. Armina and Scyl are off the queue: the Barbarian crypt is done without them at 60.
   - Thisbe: booked; the only Hex + Block Buffs in the second key and its weak spot. Moves to the third key when Michinaki is ready.
-  - Ukko: booked; first Legendary to 6★ (Block Buffs, Decrease ATK, team revive).
+  - Ukko: **6★, level 35 (2027-01-01)**; finish with Force brews, keep the Max brew for a level-1 6★. Booked; first Legendary to 6★ (Block Buffs, Decrease ATK, team revive).
   - Shamael: booked; HellHades "premier Hydra champion": A2 ignores 25% DEF plus 25% per buff on him, and his passive removes Fear and True Fear (Torment). Perfect 6★ soul in stock (awakened 3 now).
   - Legendary tomes: Michinaki (11; HellHades book value 10/10, A2 and A3), then Theimios (10).
 - **Tomes left:** Michinaki 11, Theimios 10, Jeroboam 11, Scyl 11, Skeletor 13; Ukko 0, Thisbe 0. Joan 5 and Siegfrund 3, all in the Alternate Form (the user counted Siegfrund as maxed: check that form in game).
