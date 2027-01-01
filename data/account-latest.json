@@ -235,7 +235,16 @@
    "seen": "2027-01-01",
    "masteries": 0,
    "books left": 0,
-   "relic": "Wand of Submission"
+   "relic": "Wand of Submission",
+   "hp": 41172,
+   "atk": 1550,
+   "def": 2059,
+   "spd": 281,
+   "c_rate": 21,
+   "c_dmg": 75,
+   "res": 54,
+   "acc": 269,
+   "power": 21691
   },
   "Theimios the Everdrinker": {
    "level": 50,
