@@ -5,7 +5,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 
 ## Live account, 2026-12-31 (exact, from the HellHades extraction; overrides older readings below)
 - **XP is solved, silver and food aren't.** 5 Max brews (each = a whole 6★ 1→60, 500k silver) and 633 Magic, 342 Force, 490 Spirit, 504 Void brews (7k silver each). Michinaki, Kro'khad, Tagoar, Armina and Scyl are all Magic and need about 631 brews together. Silver is 278k. Each 5★→6★ also takes five 5★ foods; there are 2 five-star chickens.
-- **Goal (user, 2026-12-31): three Hydra teams ready. 6★ order: Stonebound Thisbe → Mighty Ukko → Inquisitor Shamael → Michinaki → Whisper**, one Max brew each (five foods, about 535k silver apiece; Michinaki also needs 1→50 first). Magic brews then take Kro'khad, Tagoar, Armina and Scyl.
+- **Goal (user, 2026-12-31): three Hydra teams ready. 6★ order: Stonebound Thisbe → Mighty Ukko → Inquisitor Shamael → Michinaki → Whisper**, one Max brew each (five foods, about 535k silver apiece; Michinaki also needs 1→50 first). Magic brews then take Kro'khad and Tagoar. Armina and Scyl are off the queue: the Barbarian crypt is done without them at 60.
   - Thisbe: booked; the only Hex + Block Buffs in the second key and its weak spot. Moves to the third key when Michinaki is ready.
   - Ukko: booked; first Legendary to 6★ (Block Buffs, Decrease ATK, team revive).
   - Shamael: booked; HellHades "premier Hydra champion": A2 ignores 25% DEF plus 25% per buff on him, and his passive removes Fear and True Fear (Torment). Perfect 6★ soul in stock (awakened 3 now).
@@ -20,7 +20,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
   - Unlevelled gear in use: Pythion ring +0, amulet +0, banner +8; Drath weapon, gloves, boots and ring +0.
   - Othorion has about 119% crit rate before set bonuses: trade the excess for SPD.
   - Unused perfect souls: Fenax 4★ (now 1), Modo 2★, Mina 3★.
-- Faction Wars: HellHades counts 769 stars. The per-crypt numbers below are from Dec 13.
+- **Faction Wars 774/945 (map, 2027-01-01).** Barbarians done. Missing: Banner Lords 6, Dwarves 10, Dark Elves 15, Shadowkin 23, Orcs 32, Demonspawn 33; Skinwalkers, Knights Revenant and Undead 52 together (off screen). Next rewards at 780 and 785. The per-crypt numbers below are from Dec 13.
 
 ## A. Before the crypts that open next (Faction Wars, 730/945)
 1. **Relic moves** (plan/relics-and-stats.md): Cat's Gaze → Tin Woodman, second Irethi Coronet → Othorion, the two spare Wands of Submission → Siegfrund and Ukko.
@@ -29,7 +29,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 3. ~~Joan the Luminant to 60~~ **done (user, 2026-12-30)**. Next is Kro'khad. Joan still needs masteries (1/15 on Dec 25), gear and the Mythical tomes.
 3b. **Michinaki 1→60, next** (pulled 2026-12-31). Second Hydra key (Hex, 60% Decrease DEF, Decrease ATK) and the Shadowkin crypt's missing Decrease DEF. Build ACC, SPD, DEF%, crit; Perception or Speed.
 4. **Kro'khad the Throatripper 22→60** (new, seen Dec 25). The nuker the Orcs lacked (36 missing, the biggest gap): HellHades 9 overall, Hydra 10, FW damage 10. Then **Tagoar 50→60**. Zargala stays at 50.
-4b. **Armina 50→60, Scyl of the Drakes 50→60** (Barbarians, 8 missing).
+4b. ~~Armina and Scyl 50→60~~ not needed: Barbarian crypt 63/63 (2027-01-01).
 5. **Skeletor, Dawncaller Sabitha, Arix 50→60** before Knights Revenant opens (15 missing).
 6. **The Scarecrow 47→60 (already 6★, XP only), then Vogoth 50→60** (Undead, 22 stars missing; Scarecrow is already fully booked).
 7. **Mighty Ukko 50→60** (Skinwalkers reviver; also Hydra Key 2).
@@ -43,7 +43,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 - Then **Theimios** (10; Provoke chance, Veil cooldown, poison chance; Hydra lead and Arena provoker).
 - Then **Brewguard Jeroboam** (11; Hydra Key 2 + Chimera), then **Skeletor** (13; Knights Revenant crowd control).
 - **Mythical → Joan the Luminant until maxed, then Lady Mikage once fused** (Siegfrund maxed 2026-12-14). None for Mina for now. Joan has two forms. The user picks which form a tome goes to (2026-12-31): Alternate Form for both Joan and Siegfrund, their Base Forms are maxed.
-- ~~Epic → Stonebound Thisbe~~ already maxed (exact data, 2026-12-31). Next: **Armina** (9), then Tagoar (3).
+- ~~Epic → Stonebound Thisbe~~ already maxed (exact data, 2026-12-31). Next: **Tagoar** (3).
 
 ## C. Masteries and gear
 - Masteries read on 2026-12-21 (C1b). Rule of thumb: nukers get the Offense tree (Warmaster or Helmsmasher), supports and revivers get Defense + Support.
@@ -72,7 +72,7 @@ Already full: **Othorion** (Helmsmasher done), Folan, Ezio, Tin Woodman, Dorothy
    - Defense: Defiant; Rejuvenation, Improved Parry; Resurgent, Wisdom of Battle; Delay Death; Cycle of Revenge, Retribution.
    - Only if she becomes the main nuker: Offense to Helmsmasher + Defense (HellHades "Alternate Form").
 3. **Mighty Ukko**: 0/15. Hydra Key 2 + Skinwalkers reviver ("Stun set").
-4. **Armina and Scyl** once they're 60 (Barbarians). Not opened on the mastery tab on Dec 20, so check them first.
+4. ~~Armina and Scyl~~ Barbarian crypt done (2027-01-01).
 5. **Theimios**: 0/15 (Hydra lead and Arena provoker).
 6. **Scarecrow** 8→15 (fully booked, half-mastered), then **Mikage** once she's fused and 60. None for Mina for now.
 Cheap finishes when scrolls are left over: Whisper 14/15, Aniri 13/15, Drath 13/15, Lion 12/15.
