@@ -59,7 +59,7 @@ Work from the top down. Food and silver go to one champion at a time, finished b
   - **Alternate Form (nuker):** ATK%, RES, crit rate, crit damage, SPD; Merciless, Savage/Lethal or Cruel.
   - RES feeds both her heals and her hits, so keep it high in either preset.
 - **Wallmaster Othorion** (Irethi Coronet): SPD, ACC, ATK%, crit rate, crit damage; Slayer, Relentless, Reflex or Perception; masteries "General PvE nuke": Offense tree to **Helmsmasher**.
-- **Mighty Ukko:** SPD, ACC, HP%, DEF%; Perception, Speed, Stun, Regeneration or Bolster; HellHades' PvE masteries preset "Stun set".
+- **Mighty Ukko:** SPD, ACC, HP%, DEF%; Perception, Speed, Stun, Regeneration or Bolster; masteries: HellHades' "General PVE" preset for Hydra. Support: Pinpoint Accuracy; Charged Focus; Swarm Smiter; Cycle of Magic, Lore of Steel; Sniper, Master Hexer. Offense: Deadly Precision; Heart of Glory, Keen Strike; Single Out, Life Drinker; Bring It Down; Methodical; Warmaster. Support tree first. Its "Stun Set" preset only if he wears a Stun set.
 
 ## C1b. Mastery order (scrolls are scarce: one champion at a time; re-read from the Dec 20 recording, data/account-snapshots/2026-12-21-masteries.md)
 Already full: **Othorion** (Helmsmasher done), Folan, Ezio, Tin Woodman, Dorothy, Coldheart, Vestele, Teox and nine more. Nothing to do there.
