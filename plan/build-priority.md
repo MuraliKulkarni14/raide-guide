@@ -7,14 +7,14 @@ Work from the top down. Food and silver go to one champion at a time, finished b
 - **XP is solved, silver and food aren't.** 5 Max brews (each = a whole 6★ 1→60, 500k silver) and 633 Magic, 342 Force, 490 Spirit, 504 Void brews (7k silver each). Michinaki, Kro'khad, Tagoar, Armina and Scyl are all Magic and need about 631 brews together. Silver is 278k. Each 5★→6★ also takes five 5★ foods; there are 2 five-star chickens.
 - **Goal (user, 2026-12-31): three Hydra teams ready. 6★ order: Stonebound Thisbe → Mighty Ukko → Inquisitor Shamael → Michinaki → Whisper**, one Max brew each (five foods, about 535k silver apiece; Michinaki also needs 1→50 first). Magic brews then take Kro'khad and Tagoar. Armina and Scyl are off the queue: the Barbarian crypt is done without them at 60.
   - Thisbe: booked; the only Hex + Block Buffs in the second key and its weak spot. Moves to the third key when Michinaki is ready.
-  - Ukko: **6★, level 35 (2027-01-01)**: 41,172 HP, 2,059 DEF, 281 SPD, 269 ACC (329 with Theimios' aura), 54 RES. Gear: level the ring (+0) and amulet (+8), then HP/DEF/RES; finish with Force brews, keep the Max brew for a level-1 6★. Booked; first Legendary to 6★ (Block Buffs, Decrease ATK, team revive).
+  - Ukko: **6★, level 35 (2027-01-01)**: 42,390 HP, 2,161 DEF, 284 SPD, 291 ACC (351 with Theimios' aura), 82 RES, masteries 15/15. Gear: ring +8 and amulet +10 to +12, relic 12 to 15 (unlocks ACC), then HP/DEF/RES; finish with Force brews, keep the Max brew for a level-1 6★. Booked; first Legendary to 6★ (Block Buffs, Decrease ATK, team revive).
   - Shamael: booked; HellHades "premier Hydra champion": A2 ignores 25% DEF plus 25% per buff on him, and his passive removes Fear and True Fear (Torment). Perfect 6★ soul in stock (awakened 3 now).
   - Legendary tomes: Michinaki (11; HellHades book value 10/10, A2 and A3), then Theimios (10).
 - **Tomes left:** Michinaki 11, Theimios 10, Jeroboam 11, Scyl 11, Skeletor 13; Ukko 0, Thisbe 0. Joan 5 and Siegfrund 3, all in the Alternate Form (the user counted Siegfrund as maxed: check that form in game).
-- **Masteries:** Joan 9/15, Siegfrund 8/15, Mithrala 7/15 (Hex Setup part-way, not finished), Scarecrow 11/15, Lion 13/15; Ukko, Armina, Scyl, Theimios 0.
+- **Masteries:** Joan 9/15, Siegfrund 8/15, Mithrala 7/15 (Hex Setup part-way, not finished), Scarecrow 11/15, Lion 13/15; Ukko 15/15 (2027-01-01); Armina, Scyl, Theimios 0.
 - **Relics:** Tin Woodman has Cat's Gaze and Ukko a Wand of Submission. Othorion still wears Malefic Talon; the second Irethi Coronet is on Whisper.
 - **Cheap wins found in the data:**
-  - Relic gems: every socket on all 175 relics reads empty, with about 180 gems owned. Check one relic in game first (could be an export gap).
+  - Relic gems: Ukko's Wand of Submission shows three gems in game (2027-01-01), so the "all sockets empty" reading is an export gap. Gems can't be read from the export; use screenshots.
   - Great Hall: 860 Gold medals unspent, C. DMG at 0 in every affinity, Void at 0 for everything. First three levels cost 125 Gold-equivalent per stat: C. DMG in Force, Spirit and Magic, ACC in Void, RES in Force and Spirit (750 in all).
   - No relic: Maneater, Siegehulk, Frozen Banshee, Pain Keeper, Kael. Spare: Gilded Dragonstone x7, Golden Elixir x3, Demonic Effigy x2, Sporeburst Rod x2, Thunderbolt Spear.
   - Unlevelled gear in use: Pythion ring +0, amulet +0, banner +8; Drath weapon, gloves, boots and ring +0.
